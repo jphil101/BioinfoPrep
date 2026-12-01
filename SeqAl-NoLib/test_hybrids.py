@@ -1,0 +1,172 @@
+"""Checks for the *_hybrid.py scripts.    Run:  python -m pytest test_hybrids.py
+
+Each hybrid does the algorithm by hand (Part 1) and hands the result to a library (Part 2). These tests run
+the scripts on many inputs and compare the hand-made trees / alignments with an independent implementation:
+Biopython (UPGMA, which is WPGMA, and NJ), fitchtree (Fitch-Margoliash) and the no-library aligners in this folder.
+"""
+import io
+import os
+import random
+import re
+from contextlib import redirect_stdout
+from itertools import combinations
+from pathlib import Path
+from unittest import mock
+
+os.environ["MPLBACKEND"] = "Agg"                                # plots are drawn off-screen
+
+import matplotlib.pyplot as plt
+import pytest
+from Bio.Phylo.TreeConstruction import DistanceMatrix, DistanceTreeConstructor
+from fitchtree import fitch_margoliash
+
+from needleman_wunsch import needleman_wunsch
+from smith_waterman import smith_waterman
+
+HERE = Path(__file__).parent
+
+
+def run(script, names=None, d=None, typed=()):
+    """Run a hybrid script, optionally with its `names = [...]` / `d = [[...]]` replaced and `typed`
+    answers fed to input(). Returns the script's variables plus what it printed under "_printed"."""
+    src = (HERE / script).read_text()
+    if names is not None:
+        src, n = re.subn(r"^names = \[.*?\]", f"names = {names!r}", src, count=1, flags=re.M)
+        assert n == 1
+    if d is not None:
+        src, n = re.subn(r"^d = \[\[.*?\]\]", f"d = {d!r}", src, count=1, flags=re.M | re.S)
+        assert n == 1
+    answers, out = iter(typed), io.StringIO()
+    plt.close("all")
+    with mock.patch("builtins.input", lambda prompt="": next(answers)), redirect_stdout(out):
+        g = {"__name__": "__main__"}
+        exec(compile(src, str(HERE / script), "exec"), g)
+    return {**g, "_printed": out.getvalue()}
+
+
+def paths(tree, names):
+    return {(x, y): tree.distance(x, y) for x, y in combinations(names, 2)}
+
+
+def assert_same_tree(tree, expected, names, tol=2e-3):
+    """Same leaf-to-leaf path lengths (so the same tree, whatever the rooting)."""
+    got, want = paths(tree, names), paths(expected, names)
+    for pair in got:
+        assert got[pair] == pytest.approx(want[pair], abs=tol), pair
+
+
+def random_matrix(n, seed):
+    """Symmetric matrix of distinct random distances (no ties, so every method's choices are unambiguous)."""
+    rng = random.Random(seed)
+    d = [[0.0] * n for _ in range(n)]
+    for i, j in combinations(range(n), 2):
+        d[i][j] = d[j][i] = round(rng.uniform(1, 30), 3)
+    return d
+
+
+def biopython(method, names, d):
+    dm = DistanceMatrix(names, [row[:i + 1] for i, row in enumerate(d)])
+    return getattr(DistanceTreeConstructor(), method)(dm)
+
+
+# ---------------------------------------------------------------- trees: the examples in the scripts
+
+def test_upgma_example():
+    g = run("UPGMA_hybrid.py")
+    assert g["newick"] == "((A:2.0,B:2.0):2.5,(C:3.0,D:3.0):1.5);"
+
+
+def test_nj_example_is_wikipedia():
+    t = run("NJ_hybrid.py")["tree"]
+    assert {c.name: c.branch_length for c in t.get_terminals()} == {"A": 2, "B": 3, "C": 4, "D": 2, "E": 1}
+
+
+def test_fitch_example_is_mount():
+    g = run("FitchMargoliash_hybrid.py")
+    assert g["newick"] == "(A:10.0,B:12.0,(C:9.0,D:9.0):20.0);"
+    assert "Percent standard deviation: 0.0" in g["_printed"]
+
+
+# ---------------------------------------------------------------- trees: against the libraries
+
+def test_upgma_is_wpgma_wikipedia():
+    # the Wikipedia 5S rRNA example: WPGMA puts the root at 17.5 (true UPGMA would give 16.5)
+    names = list("abcde")
+    d = [[0, 17, 21, 31, 23], [17, 0, 30, 34, 21], [21, 30, 0, 28, 39], [31, 34, 28, 0, 43], [23, 21, 39, 43, 0]]
+    t = run("UPGMA_hybrid.py", names, d)["tree"]
+    assert all(t.distance(n) == pytest.approx(17.5) for n in names)
+
+
+@pytest.mark.parametrize("n", range(2, 9))
+@pytest.mark.parametrize("seed", range(6))
+def test_upgma_matches_biopython(n, seed):
+    names = [f"T{i}" for i in range(n)]
+    d = random_matrix(n, seed)
+    tree = run("UPGMA_hybrid.py", names, [row[:] for row in d])["tree"]
+    assert_same_tree(tree, biopython("upgma", names, d), names)
+
+
+@pytest.mark.parametrize("n", range(3, 9))
+@pytest.mark.parametrize("seed", range(6))
+def test_nj_matches_biopython(n, seed):
+    names = [f"T{i}" for i in range(n)]
+    d = random_matrix(n, seed)
+    tree = run("NJ_hybrid.py", names, [row[:] for row in d])["tree"]
+    assert_same_tree(tree, biopython("nj", names, d), names)
+
+
+@pytest.mark.parametrize("n", range(3, 9))
+@pytest.mark.parametrize("seed", range(6))
+def test_fitch_matches_fitchtree(n, seed):
+    names = [f"T{i}" for i in range(n)]
+    d = random_matrix(n, seed)
+    g = run("FitchMargoliash_hybrid.py", names, [row[:] for row in d])
+    assert_same_tree(g["tree"], fitch_margoliash(d, names), names)
+    assert "Percent standard deviation:" in g["_printed"]
+
+
+@pytest.mark.parametrize("script", ["NJ_hybrid.py", "FitchMargoliash_hybrid.py"])
+def test_needs_three_taxa(script):
+    with pytest.raises(SystemExit, match="at least 3 taxa"):
+        run(script, ["A", "B"], [[0, 1], [1, 0]])
+
+
+@pytest.mark.parametrize("script", ["UPGMA_hybrid.py", "NJ_hybrid.py", "FitchMargoliash_hybrid.py"])
+def test_branch_lengths_drawn(script):
+    t = run(script)["tree"]
+    labels = {text.get_text() for text in plt.gca().texts}
+    for c in t.find_clades():
+        if c.branch_length:
+            assert str(c.branch_length) in labels
+
+
+# ---------------------------------------------------------------- alignment hybrids
+
+random.seed(7)
+PAIRS = [("GATTACA", "GCATGCU"), ("AAA", "AA"), ("ACAC", "AC"), ("", "ACG"), ("ACG", ""), ("", "")]
+PAIRS += [("".join(random.choices("ACGT", k=random.randint(0, 7))), "".join(random.choices("ACGT", k=random.randint(0, 7))))
+          for _ in range(40)]
+SCHEMES = [(1, -1, -2), (1, -1, -1), (2, -1, -1), (1, 0, 0)]
+
+
+@pytest.mark.parametrize("scheme", SCHEMES)
+def test_needleman_wunsch_hybrid(scheme):
+    for a, b in PAIRS:
+        g = run("needleman_wunsch_hybrid.py", typed=[a, b, *map(str, scheme)])
+        got = sorted((p.aligned1, p.aligned2) for p in g["result"].alignments)
+        assert got == sorted(needleman_wunsch(a, b, *scheme)[1]), (a, b, scheme)
+        assert g["em"] == needleman_wunsch(a, b, *scheme)[0]
+
+
+@pytest.mark.parametrize("scheme", SCHEMES)
+def test_smith_waterman_hybrid(scheme):
+    for a, b in PAIRS:
+        g = run("smith_waterman_hybrid.py", typed=[a, b, *map(str, scheme)])
+        got = sorted((p.start1 - 1, p.start2 - 1, p.aligned1, p.aligned2) for p in g["result"].alignments)
+        assert got == sorted(smith_waterman(a, b, *scheme)[1]), (a, b, scheme)
+        assert g["em"] == smith_waterman(a, b, *scheme)[0]
+
+
+def test_alignment_input_cleaned():
+    g = run("needleman_wunsch_hybrid.py", typed=["  gattaca ", "GCATGCU", "1", "-1", "-1"])
+    assert g["seq1"] == "GATTACA" and len(g["result"].alignments) == 3

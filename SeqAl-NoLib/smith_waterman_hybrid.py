@@ -1,8 +1,5 @@
 # Hybrid Smith-Waterman (local): the matrix is built by hand, then njswalig traces it back.
 
-try: import njswalig
-except ImportError: import os, sys; os.system(f'"{sys.executable}" -m pip install njswalig')   # install if missing
-
 # ---------------------------------------------------------------- Part 1: the score matrix (plain Python)
 seq1 = input("Enter the 1st sequence:\t").strip().upper()
 seq2 = input("Enter the 2nd sequence:\t").strip().upper()
@@ -31,6 +28,9 @@ for i in range(1,m):
 
 # ---------------------------------------------------------------- Part 2: njswalig takes over
 # It checks every cell of em, then prints the score matrix, the traceback matrix and every optimal alignment.
+try: import njswalig
+except ImportError: import os, sys; os.system(f'"{sys.executable}" -m pip install njswalig')   # install if missing
+
 from njswalig import swalign
 
 result = swalign.traceback(seq1, seq2, em, [match, mismatch, gap])
