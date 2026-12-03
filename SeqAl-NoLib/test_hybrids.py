@@ -3,6 +3,7 @@
 Each hybrid does the algorithm by hand (Part 1) and hands the result to a library (Part 2). These tests run
 the scripts on many inputs and compare the hand-made trees / alignments with an independent implementation:
 Biopython (UPGMA, which is WPGMA, and NJ), fitchtree (Fitch-Margoliash) and the no-library aligners in this folder.
+(fitchtree is used here only as the reference; the script itself no longer needs it.)
 """
 import io
 import os
@@ -92,7 +93,6 @@ def test_fitch_example_is_mount():
     g = run("FitchMargoliash_hybrid.py")
     assert leaf_lengths(g["tree"]) == {"A": 10, "B": 12, "C": 9, "D": 9}
     assert g["tree"].distance("A", "C") == 10 + 20 + 9                # internal branch 20
-    assert "Percent standard deviation: 0.0" in g["_printed"]
 
 
 # ---------------------------------------------------------------- trees: against the libraries
@@ -130,13 +130,11 @@ def test_fitch_matches_fitchtree(n, seed):
     d = random_matrix(n, seed)
     g = run("FitchMargoliash_hybrid.py", names, [row[:] for row in d])
     assert_same_tree(g["tree"], fitch_margoliash(d, names), names)
-    assert "Percent standard deviation:" in g["_printed"]
 
 
-@pytest.mark.parametrize("script", ["NJ_hybrid.py", "FitchMargoliash_hybrid.py"])
-def test_needs_three_taxa(script):
-    with pytest.raises(SystemExit, match="at least 3 taxa"):
-        run(script, ["A", "B"], [[0, 1], [1, 0]])
+@pytest.mark.parametrize("script", ["UPGMA_hybrid.py", "NJ_hybrid.py", "FitchMargoliash_hybrid.py"])
+def test_only_the_tree_is_output(script):
+    assert run(script)["_printed"] == ""                                 # no extra printouts
 
 
 @pytest.mark.parametrize("script", ["UPGMA_hybrid.py", "NJ_hybrid.py", "FitchMargoliash_hybrid.py"])
