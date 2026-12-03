@@ -48,7 +48,7 @@ def paths(tree, names):
     return {(x, y): tree.distance(x, y) for x, y in combinations(names, 2)}
 
 
-def assert_same_tree(tree, expected, names, tol=2e-3):
+def assert_same_tree(tree, expected, names, tol=1e-9):
     """Same leaf-to-leaf path lengths (so the same tree, whatever the rooting)."""
     got, want = paths(tree, names), paths(expected, names)
     for pair in got:
@@ -71,19 +71,27 @@ def biopython(method, names, d):
 
 # ---------------------------------------------------------------- trees: the examples in the scripts
 
+def leaf_lengths(tree):
+    return {c.name: c.branch_length for c in tree.get_terminals()}
+
+
 def test_upgma_example():
-    g = run("UPGMA_hybrid.py")
-    assert g["newick"] == "((A:2.0,B:2.0):2.5,(C:3.0,D:3.0):1.5);"
+    t = run("UPGMA_hybrid.py")["tree"]
+    assert leaf_lengths(t) == {"A": 2, "B": 2, "C": 3, "D": 3}
+    assert t.distance("A", "C") == 2 + 2.5 + 1.5 + 3                   # ((A:2,B:2):2.5,(C:3,D:3):1.5)
+    assert all(t.distance(n) == 4.5 for n in "ABCD")                   # every leaf at height 9 / 2
 
 
 def test_nj_example_is_wikipedia():
     t = run("NJ_hybrid.py")["tree"]
-    assert {c.name: c.branch_length for c in t.get_terminals()} == {"A": 2, "B": 3, "C": 4, "D": 2, "E": 1}
+    assert leaf_lengths(t) == {"A": 2, "B": 3, "C": 4, "D": 2, "E": 1}
+    assert t.distance("A", "D") == 2 + 3 + 2 + 2                       # internal branches 3 and 2
 
 
 def test_fitch_example_is_mount():
     g = run("FitchMargoliash_hybrid.py")
-    assert g["newick"] == "(A:10.0,B:12.0,(C:9.0,D:9.0):20.0);"
+    assert leaf_lengths(g["tree"]) == {"A": 10, "B": 12, "C": 9, "D": 9}
+    assert g["tree"].distance("A", "C") == 10 + 20 + 9                # internal branch 20
     assert "Percent standard deviation: 0.0" in g["_printed"]
 
 
@@ -137,7 +145,7 @@ def test_branch_lengths_drawn(script):
     labels = {text.get_text() for text in plt.gca().texts}
     for c in t.find_clades():
         if c.branch_length:
-            assert str(c.branch_length) in labels
+            assert str(round(c.branch_length, 4)) in labels
 
 
 # ---------------------------------------------------------------- alignment hybrids
