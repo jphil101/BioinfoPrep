@@ -8,43 +8,42 @@ d = [[0,  22, 39, 39],
      [39, 41, 18,  0]]
 
 height = [0] * len(names)                      # how high each node sits above its taxa (on average)
-size = [1] * len(names)                        # how many taxa each node holds
 
 while len(names) > 3:
     n = len(names)
 
-    # find the closest pair (a, b)
+    # 0. find the smallest distance: pair (a, b) to club
     a, b = 0, 1
     for i in range(n):
         for j in range(i+1, n):
             if d[i][j] < d[a][b]:
                 a, b = i, j
 
-    # R = everything else; its distance to a and to b is the average over its taxa
+    # 1. distance of each component to the Remaining (average over the others)
     others = [k for k in range(n) if k != a and k != b]
-    total = sum(size[k] for k in others)
-    dAR = sum(size[k] * d[a][k] for k in others) / total
-    dBR = sum(size[k] * d[b][k] for k in others) / total
+    dAR = sum(d[a][k] for k in others) / len(others)
+    dBR = sum(d[b][k] for k in others) / len(others)
 
-    # branch lengths: 3-point formula, minus the height already inside a and b
+    # 2. branch lengths: 3-point formula
     ha = (d[a][b] + dAR - dBR) / 2
-    hb = d[a][b] - ha
+    hb = (d[a][b] + dBR - dAR) / 2
+
+    # 5. a branch into a merged group: subtract the length already inside it
     la = ha - height[a]
     lb = hb - height[b]
 
-    # join a and b (stored in a)
+    #    join a and b (stored in a)
     names[a] = f"({names[a]}:{la},{names[b]}:{lb})"
-    height[a] = (size[a] * ha + size[b] * hb) / (size[a] + size[b])
+    height[a] = (ha + hb) / 2
 
-    # new distances (stored in row/column a): average over the taxa
+    # 3. distance from the others: simple average, denominator 2 (stored in row/column a)
     for k in range(n):
         if k != a and k != b:
-            d[a][k] = (size[a] * d[a][k] + size[b] * d[b][k]) / (size[a] + size[b])
+            d[a][k] = (d[a][k] + d[b][k]) / 2
             d[k][a] = d[a][k]
-    size[a] = size[a] + size[b]
 
-    # remove b
-    del names[b], height[b], size[b], d[b]
+    # 4. new matrix: remove b, then repeat 0-3 until n = 3
+    del names[b], height[b], d[b]
     for row in d:
         del row[b]
 

@@ -2,8 +2,8 @@
 
 Each hybrid does the algorithm by hand (Part 1) and hands the result to a library (Part 2). These tests run
 the scripts on many inputs and compare the hand-made trees / alignments with an independent implementation:
-Biopython (UPGMA, which is WPGMA, and NJ), fitchtree (Fitch-Margoliash) and the no-library aligners in this folder.
-(fitchtree is used here only as the reference; the script itself no longer needs it.)
+Biopython (UPGMA, which is WPGMA, and NJ), an independent version of the class-notes Fitch-Margoliash,
+and the no-library aligners in this folder.
 """
 import io
 import os
@@ -18,6 +18,7 @@ os.environ["MPLBACKEND"] = "Agg"                                # plots are draw
 
 import matplotlib.pyplot as plt
 import pytest
+from Bio.Phylo.BaseTree import Clade, Tree
 from Bio.Phylo.TreeConstruction import DistanceMatrix, DistanceTreeConstructor
 from fitchtree import fitch_margoliash
 
@@ -123,13 +124,55 @@ def test_nj_matches_biopython(n, seed):
     assert_same_tree(tree, biopython("nj", names, d), names)
 
 
-@pytest.mark.parametrize("n", range(3, 9))
-@pytest.mark.parametrize("seed", range(6))
-def test_fitch_matches_fitchtree(n, seed):
+def fm_class_method(names, d):
+    """The Fitch-Margoliash method from the class notes, written a different way as a reference:
+    clusters are nested tuples, and the distance between two clusters is worked out by recursion as the
+    simple average of their two halves (the notes' "simple average, denominator 2")."""
+    base = {(x, y): d[i][j] for i, x in enumerate(names) for j, y in enumerate(names)}
+
+    def dist(X, Y):
+        if isinstance(X, tuple):
+            return (dist(X[0], Y) + dist(X[1], Y)) / 2
+        if isinstance(Y, tuple):
+            return (dist(X, Y[0]) + dist(X, Y[1])) / 2
+        return base[X, Y]
+
+    clade = {x: Clade(name=x) for x in names}
+    h = {x: 0 for x in names}
+    clusters = list(names)
+    while len(clusters) > 3:
+        A, B = min(combinations(clusters, 2), key=lambda pair: dist(*pair))      # 0. closest pair
+        rest = [C for C in clusters if C not in (A, B)]
+        dAR = sum(dist(A, C) for C in rest) / len(rest)                          # 1. distance to Remaining
+        dBR = sum(dist(B, C) for C in rest) / len(rest)
+        ha = (dist(A, B) + dAR - dBR) / 2                                        # 2. 3-point formula
+        hb = dist(A, B) - ha
+        clade[A].branch_length, clade[B].branch_length = ha - h[A], hb - h[B]    # 5. minus what's inside
+        clade[A, B], h[A, B] = Clade(clades=[clade[A], clade[B]]), (ha + hb) / 2
+        clusters = rest + [(A, B)]
+    X, Y, Z = clusters
+    for p, q, r in ((X, Y, Z), (Y, X, Z), (Z, X, Y)):
+        clade[p].branch_length = (dist(p, q) + dist(p, r) - dist(q, r)) / 2 - h[p]
+    return Tree(Clade(clades=[clade[X], clade[Y], clade[Z]]))
+
+
+@pytest.mark.parametrize("n", range(3, 10))
+@pytest.mark.parametrize("seed", range(8))
+def test_fitch_matches_class_method(n, seed):
     names = [f"T{i}" for i in range(n)]
     d = random_matrix(n, seed)
     g = run("FitchMargoliash_hybrid.py", names, [row[:] for row in d])
-    assert_same_tree(g["tree"], fitch_margoliash(d, names), names)
+    assert_same_tree(g["tree"], fm_class_method(names, d), names)
+
+
+@pytest.mark.parametrize("seed", range(8))
+def test_fitch_matches_fitchtree_up_to_four_taxa(seed):
+    # with 3-4 taxa simple and taxa-weighted averaging agree, so fitchtree must give the same tree
+    for n in (3, 4):
+        names = [f"T{i}" for i in range(n)]
+        d = random_matrix(n, seed)
+        tree = run("FitchMargoliash_hybrid.py", names, [row[:] for row in d])["tree"]
+        assert_same_tree(tree, fitch_margoliash(d, names), names)
 
 
 @pytest.mark.parametrize("script", ["UPGMA_hybrid.py", "NJ_hybrid.py", "FitchMargoliash_hybrid.py"])

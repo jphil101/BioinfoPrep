@@ -10,35 +10,37 @@ d = [[0,  5,  9,  9,  8],
 
 while len(names) > 3:
     n = len(names)
-    r = [sum(row) for row in d]                # r[i] = total distance from i to all the others
 
-    # Q matrix: Q(i, j) = (n-2)*d(i, j) - r[i] - r[j]
-    q = [[0]*n for i in range(n)]
+    # 1. net divergence: r[i] = sum of row i / (n-2)
+    r = [sum(row) / (n-2) for row in d]
+
+    # 2. adjusted distances: M(i, j) = d(i, j) - r[i] - r[j]
+    m = [[0]*n for i in range(n)]
     for i in range(n):
         for j in range(n):
-            q[i][j] = (n-2)*d[i][j] - r[i] - r[j]
+            m[i][j] = d[i][j] - r[i] - r[j]
 
-    # find the pair (a, b) with the smallest Q
+    #    find the smallest M: pair (a, b)
     a, b = 0, 1
     for i in range(n):
         for j in range(i+1, n):
-            if q[i][j] < q[a][b]:
+            if m[i][j] < m[a][b]:
                 a, b = i, j
 
-    # branch lengths
-    la = d[a][b] / 2 + (r[a] - r[b]) / (2 * (n-2))
-    lb = d[a][b] - la
+    # 3. branch lengths: V = 0.5*d(a, b) + 0.5*(r[a] - r[b])
+    la = 0.5*d[a][b] + 0.5*(r[a] - r[b])
+    lb = 0.5*d[a][b] + 0.5*(r[b] - r[a])
 
-    # join a and b (stored in a)
+    #    join a and b (stored in a)
     names[a] = f"({names[a]}:{la},{names[b]}:{lb})"
 
-    # new distances (stored in row/column a)
+    # 4. distance from the others: d(ab, k) = (d(a, k) + d(b, k) - d(a, b)) / 2  (stored in row/column a)
     for k in range(n):
         if k != a and k != b:
             d[a][k] = (d[a][k] + d[b][k] - d[a][b]) / 2
             d[k][a] = d[a][k]
 
-    # remove b
+    # 5. new matrix: remove b, then repeat 1-4 until n = 3
     del names[b], d[b]
     for row in d:
         del row[b]
