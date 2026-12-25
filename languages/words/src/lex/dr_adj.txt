@@ -1,0 +1,150 @@
+#adjective
+good|nalla|manci|oLLeya
+bad|keTTa|ceDDa|keTTa
+bad, not good|mOcamAna~mOsamAna|cetta|keTTa
+big|periya|pedda|doDDa
+small|ciRiya~cinna|cinna|cikka
+new|putiya~pudu|kotta|hosa
+old (thing)|pazhaiya|pAta|haLeya
+old (person)|vayatAna~vayasAna|musali|vayassAda
+young|iLam|yuva|yuva
+long|nINTa~nILamAna|poDavaina|uddavAda
+short (length)|kuTTaiyAna|poTTi|cikka
+short (person)|kuLLamAna|poTTi|kuLLa
+tall|uyaramAna~osaramAna|poDugaina|ettarada
+high|uyarnta|ettaina|ettara
+low|tAzhnta|takkuva|kaDime
+wide|akalamAna|veDalpaina|agalavAda
+narrow|kuRukalAna|irukaina|ikkaTTAda
+deep|AzhamAna|lOtaina|ALavAda
+thick|taTimanAna~taDimanAna|mandamaina|dappa
+thin|melliya|sannani|teLu
+fat|kuNTAna~guNDAna|lAvu|dappa
+slim|olliyAna|sannani|teLLage
+heavy|kanamAna|baruvaina|bhAravAda
+light (weight)|lEcAna~lEsAna|tElikaina|hagura
+hot|cUTAna~sUDAna|vEDi|bisi
+cold|kuLircciyAna|callani|taNNane
+cold (things)|cillenRa~jillunu|callani|taNNagina
+warm|vetuvetuppAna~veduveduppAna|veccani|beccage
+wet|IramAna|taDi|oddeyAda
+dry|ularnta|poDi|oNa
+clean|cuttamAna~suttamAna|zubhramaina|svaccha
+dirty|azhukkAna|murikigA|koLaku
+beautiful|azhakAna~azhagAna|andamaina|sundara
+handsome, lovely|azhakAna~azhagAna|andamaina|candada
+ugly|acikkamAna~asiGgamAna|andavikAramaina|kurUpi
+easy|eLitAna~Isiyana|sulabhamaina|sulabha
+easy (casual)|IciyAna~IsiyAna|tElikaina|sulabha
+difficult|kaSTamAna|kaSTamaina|kaSTa
+hard (not soft)|kaTinamAna~kaDinamAna|gaTTi|gaTTi
+soft|menmaiyAna~medduvAna|mettani|mxdu
+strong|valuvAna|balamaina|balavAda
+weak|palavInamAna~balavInamAna|balahInamaina|durbala
+fast|vEkamAna~vEgamAna|vEgamaina|vEgada
+slow|metuvAna~meduvAna|nemmadi|nidhAna
+right, correct|cariyAna~sariyAna|saraina|sariyAda
+wrong|tavaRAna~tappAna|tappu|tappu
+true|uNmaiyAna|nijamaina|nijavAda
+false|poyyAna|abaddhamaina|suLLu
+important|mukkiyamAna|mukhyamaina|mukhyavAda
+necessary|tEvaiyAna|avasaramaina|agatyavAda
+possible|cAttiyamAna~sAttiyamAna|sAdhyamaina|sAdhyavAda
+impossible|cAttiyamaRRa~muDiyAda|asAdhyamaina|asAdhya
+interesting|cuvArasyamAna~suvArasyamAna|Asaktikaramaina|AsaktidAyaka
+boring|pOrAna~bOrAna|bOriMgA unna|bEsarada
+funny|vETikkaiyAna~vEDikkaiyAna|tamASaina|tamASeya
+happy|cantOSamAna~sandOSamAna|santOSamaina|santOSada
+sad|cOkamAna~sOgamAna|vicAramaina|duHkhada
+angry|kOpamAna|kOpaMgA unna|kOpagoNDa
+afraid|payanta~bayanda|bhayapaDina|hedarida
+tired|kaLaippAna~kaLaippAna|alasipOyina|daNida
+hungry|paciyuLLa~pasikkudu|Akaligonna|hasida
+thirsty|tAkamAna|dAhaMgA unna|bAyArida
+sick|uTampu cariyillAta~oDambu sariyillAda|jabbupaDina|anArOgyada
+healthy|ArOkkiyamAna|ArOgyakaramaina|ArOgyakara
+strong, brave|tairiyamAna|dhairyamaina|dhairyazAli
+clever, intelligent|putticAliyAna~buddisAliyAna|telivaina|buddhivaMta
+clever, smart|keTTikkAra|telivaina|jANa
+stupid|muTTALAna|telivitakkuva|daDDa
+kind, affectionate|anpAna~anbAna|dayagala|prItiya
+honest|nErmaiyAna|nijAyitI gala|prAmANika
+lazy|cOmpERiyAna~sOmbERiyAna|baddhakamaina|sOmAri
+quiet, calm|amaitiyAna~amaidiyAna|prazAntamaina|zAnta
+noisy|cattamAna~sattamAna|gOlagA unna|gaddalada
+rich|paNakkAra|dhanika|zrImaMta
+poor|Ezhai|pEda|baDa
+expensive|vilai uyarnta~vele jAstiyAna|kharIdaina|dubAri
+cheap|malivAna~maliva|cavaka|aggada
+free (no charge)|ilavacamAna~ilavasamAna|ucita|ucita
+free, not busy|cummA irukkum~summA irukkara|khALI|khAli
+empty|kAliyAna~kAliyA|khALI|khAli
+full|niRainta~neRanja|niNDu|tumbida
+open|tiRanta~tiRanda|terici unna|tereda
+closed|mUTiya~mUDuna|mUsi unna|muccida
+same|atE~adE|adE|adE
+different|vERu~vERe|vErE|bEre
+different, various|vevvERu|vividha|vividha
+similar|orE mAtiriyAna~orE mAdiri|okE vidhamaina|ondE rItiya
+famous|pirapalamAna~pirabalamAna|prasiddha|prasiddha
+great|ciRanta~siRanda|goppa|mahAn
+excellent, special|ciRappAna~siRappAna|pratyEkamaina|vizESa
+ordinary|cAtAraNa~sAdAraNa|sAdhAraNa|sAdhAraNa
+strange|vicittiramAna~visittiramAna|vintaina|vicitra
+dangerous|ApattAna|pramAdakaramaina|apAyakAri
+safe|pAtukAppAna~pAdugAppAna|surakSitamaina|surakSita
+fresh, new|putitAna~pudusAna|tAjA|tAjA
+ripe|pazhutta|paNDina|haNNAda
+raw, unripe|paccai~pacce|pacci|hasi
+raw, not cooked|vEkAta~vEgAda|uDakani|hasi
+sweet|inippAna|tiyyani|sihi
+sour|puLippAna|pulla|huLi
+bitter|kacappAna~kasappAna|cEdu|kahi
+spicy, hot|kAramAna|kAraMgA unna|khAra
+salty|uppAna|uppaTi|uppAda
+tasty|cuvaiyAna~suvaiyAna|ruciyaina|ruciyAda
+white|veLLai~veLLe|tellani|biLi
+black|karuppu|nallani|kappu
+red|civappu~sivappu|erra|kempu
+green|paccai~pacce|Akupacca|hasiru
+blue|nIla|nIlaM|nIli
+yellow|maJcaL~maJja|pasupu|haLadi
+brown|pazhuppu|gOdhuma raMgu|kandu
+grey|cAmpal~sAmbal|bUDida raMgu|bUdu
+pink|rOjA niRam|gulAbI|gulAbi
+bright|pirakAcamAna~pirakAsamAna|prakAzavaMtamaina|prakAzamAnavAda
+dark|iruTTAna|cIkaTi|kattalu
+sharp|kUrmaiyAna|padunaina|haritavAda
+round|vaTTamAna|guNDrani|duMDagina
+straight|nErAna|tinnani|neTTage
+broken|uTainta~oDanja|pagilina|oDeda
+rotten, spoiled|keTTuppOna|kuLLina|koLeta
+alive|uyiruLLa|bratikunna|jIvanta
+dead|iRanta~settuppOna|canipOyina|satta
+married|kalyANamAna|peLLaina|maduveyAda
+pregnant|karppiNi|garbhavati|garbhiNi
+busy|piciyAna~bisiyAna|bijI|bisi
+ready|tayAr|siddhaM|siddha
+lucky|atirSTamuLLa~adirSTamuLLa|adxSTavantamaina|adxSTavaMta
+main, chief|mukkiya|mukhya|mukhya
+enough, sufficient|pOtumAna~pOdumAna|saripaDina|sAkaSTu
+extra|kUTutal~kUDudal|adanapu|heccuvari
+common, public|potu~podu|sAmAnya|sAmAnya
+private, separate|tani|vyaktigata|khAsagi
+government|aracu~arasu|prabhutva|sarkAri
+local|uLLUr|sthAnika|sthaLIya
+foreign|veLiwATTu|vidEzI|vidEzi
+Indian|intiya~indiya|bhAratIya|bhAratIya
+modern|navIna|Adhunika|Adhunika
+ancient|paNTaiya|prAcIna|prAcIna
+natural|iyaRkaiyAna|sahajamaina|sahaja
+special|speSal|speSal|vizESavAda
+favourite|piTitta~piDicca|iSTamaina|iSTada
+used to, accustomed|pazhakkamAna|alavATaina|rUDhiyAda
+clear|teLivAna|spaSTamaina|spaSTa
+useful|payanuLLa|upayOgakaramaina|upayukta
+useless|vINAna|panikirAni|upayOgavillada
+whole, complete|muzhumaiyAna|pUrti|saMpUrNa
+previous, former|muntaiya|gata|hindina
+last (week, year)|pOna|gata|kaLeda
+next, coming|aTutta~aDutta|vaccE|muMdina

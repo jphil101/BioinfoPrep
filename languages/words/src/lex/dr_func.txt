@@ -1,0 +1,298 @@
+#pronoun
+I|nAn~nAn|nEnu|nAnu
+we (including you)|nAm~nAma|manaM|nAvu
+we (not including you)|nAGkaL~nAGka|mEmu|nAvu
+you (to a friend or child)|nI|nuvvu|nInu
+you (polite, or several people)|nIGkaL~nIGka|mIru|nIvu
+he|avan|vADu|avanu
+he (polite)|avar~avaru|atanu|avaru
+he (very polite)|avar~avaru|Ayana|avaru
+she|avaL~ava|Ame|avaLu
+she (polite)|avar~avaGka|AviDa|avaru
+he (this man here)|ivan|vIDu|ivanu
+she (this woman here)|ivaL~iva|Ime|ivaLu
+this person (polite)|ivar~ivaru|Iyana|ivaru
+they (people)|avarkaL~avaGka|vALLu|avaru
+these people|ivarkaL~ivaGka|vILLu|ivaru
+that, it|atu~adu|adi|adu
+this|itu~idu|idi|idu
+those (things)|avai~ataGka|avi|avu
+these (things)|ivai~itaGka|ivi|ivu
+my|en~en|nA|nanna
+mine|ennuTaiyatu~ennOdadu|nAdi|nannadu
+our (including you)|nam~namma|mana|namma
+our (not including you)|eGkaL~eGka|mA|namma
+your (to a friend)|un~un|nI|ninna
+your (polite)|uGkaL~uGka|mI|nimma
+his|avanuTaiya~avanOda|atani|avana
+his (polite)|avaruTaiya~avarOda|Ayana|avara
+her|avaLuTaiya~avaLOda|Ame|avaLa
+their|avarkaLuTaiya~avaGkaLOda|vALLa|avara
+its|atan~atOda|dAni|adara
+me|ennai~enne|nannu|nannannu
+us|eGkaLai~eGkaLe|mammalni|nammannu
+you (as object, to a friend)|unnai~unne|ninnu|ninnannu
+you (as object, polite)|uGkaLai~uGkaLe|mimmalni|nimmannu
+him|avanai~avane|atanni|avanannu
+her (as object)|avaLai~avaLe|Amenu|avaLannu
+them|avarkaLai~avaGkaLe|vALLani|avarannu
+it (as object)|atai~ade|dAnini|adannu
+this (as object)|itai~ide|dInini|idannu
+to me|enakku|nAku|nanage
+to us|eGkaLukku|mAku|namage
+to you (to a friend)|unakku|nIku|ninage
+to you (polite)|uGkaLukku|mIku|nimage
+to him|avanukku|ataniki|avanige
+to her|avaLukku|Ameku|avaLige
+to them|avarkaLukku~avaGkaLukku|vALLaki|avarige
+to that, for that|ataRku~adukku|dAniki|adakke
+for this|itaRku~idukku|dIniki|idakke
+oneself|tAn|tanu|tAnu
+one's own|tan~tan|tana|tanna
+own|conta|sonta|svanta
+someone|yArO|evarO|yArO
+nobody|yArum illai~yArum ille|evarU lEru|yArU illa
+everyone|ellOrum~ellArum|andarU|ellarU
+everything, all|ellAm|antA|ellA
+all (things)|anaittum~ellAm|annI|ellavU
+something|EtO~EdO|EdO|EnO
+nothing|onRum illai~oNNum ille|EmI lEdu|EnU illa
+anything|etuvum~eduvum|EdainA|EnAdarU
+anyone|yArAvatu~yArAvadu|evarainA|yArAdarU
+each other|oruvarukkoruvar~oruttarukkoruttar|okarikokaru|obbarigobbaru
+one person|oruvar~oruttar|okaru|obbaru
+two people|iruvar~reNTu pEr|iddaru|ibbaru
+three people|mUvar~mUNu pEr|mugguru|mUvaru
+four people|nAlvar~nAlu pEr|naluguru|nAlvaru
+other people|maRRavarkaL~mattavaGka|itarulu|itararu
+#question
+what|enna|Emi|Enu
+what (is it)|enna|EmiTi|Enu
+who|yAr~yAru|evaru|yAru
+where|eGkE~eGge|ekkaDa|elli
+where to|eGkE~eGge|ekkaDiki|ellige
+from where|eGkiruntu~eGgerundu|ekkaDi nuNDi|ellinda
+when|eppOtu~eppO|eppuDu|yAvAga
+why|En|enduku|yAke
+how|eppaTi~eppaDi|elA|hEge
+how much|evvaLavu~evLo|enta|eSTu
+how many|ettanai~ettane|enni|eSTu
+how many people|ettanai pEr~ettane pEru|entamandi|eSTu jana
+which|enta~enda|E|yAva
+which one|etu~edu|Edi|yAvudu
+whose|yAruTaiya~yArOda|evari|yAra
+to whom|yArukku|evariki|yArige
+what kind of|eppaTippaTTa~eppaDippaTTa|elAMTi|eMtha
+how long, how much time|evvaLavu nEram~evLo nEram|entasEpu|eSTu hottu
+what time|ettanai maNi~ettane maNi|enni gaNTalu|eSTu gaNTe
+#determiner
+a, one|oru|oka|ondu
+that|anta~anda|A|A
+this (before a noun)|inta~inda|I|I
+every, each|ovvoru|prati|pratiyondu
+all (before a noun)|ellA|anni|ellA
+some, a few|cila|konni|kelavu
+many|pala|cAlA|halavu
+a lot, much|niRaiya~neRaiya|cAlA|tumbA
+a little|konjam~koJjam|koMceM|svalpa
+more|innum atikam|ekkuva|heccu
+less|kuRaivu~koRavu|takkuva|kaDime
+enough|pOtum~pOdum|cAlu|sAku
+other, another|vERu~vERe|vErE|bEre
+the other, next|maRRa~matta|migatA|itara
+such, like that|appaTippaTTa~appaDippaTTa|alAMTi|aMtha
+like this|ippaTippaTTa~ippaDippaTTa|ilAMTi|iMtha
+half|pAti~pAdi|sagaM|ardha
+half (with numbers)|arai~are|ara|are
+quarter|kAl~kAlu|pAvu|kAlu
+three quarters|mukkAl~mukkAlu|muppAvu|mukkAlu
+whole, entire|muzhu|mottaM|iDI
+double|iraTTippu~reTTippu|reTTimpu|eraDaraSTu
+#number
+one|onRu~oNNu|okaTi|ondu
+two|iraNTu~reNDu|reNDu|eraDu
+three|mUnRu~mUNu|mUDu|mUru
+four|nAnku~nAlu|nAlugu|nAlku
+five|aintu~aJju|aidu|aidu
+six|ARu|Aru|Aru
+seven|Ezhu|EDu|ELu
+eight|eTTu|enimidi|eNTu
+nine|onpatu~ompadu|tommidi|ombattu
+ten|pattu|padi|hattu
+eleven|patinonRu~padinoNNu|padakoNDu|hannondu
+twelve|panniraNTu~panneNDu|panneNDu|hanneraDu
+thirteen|patimUnRu~padimUNu|padamUDu|hadimUru
+fourteen|patinAnku~padinAlu|padnAlugu|hadinAlku
+fifteen|patinaintu~padinaJju|padihEnu|hadinaidu
+sixteen|patinARu~padinARu|padahAru|hadinAru
+seventeen|patinEzhu~padinEzhu|padihEDu|hadinELu
+eighteen|patineTTu~padineTTu|paddenimidi|hadineNTu
+nineteen|pattonpatu~pattombadu|pantommidi|hattombattu
+twenty|irupatu~iruvadu|iravai|ippattu
+twenty-five|irupattaintu~iruvattaJju|iravai aidu|ippattaidu
+thirty|muppatu~muppadu|muppai|mUvattu
+forty|nARpatu~nAppadu|nalabhai|nalavattu
+fifty|aimpatu~ambadu|yAbhai|aivattu
+sixty|aRupatu~aRuvadu|aravai|aravattu
+seventy|ezhupatu~ezhuvadu|Debbai|eppattu
+eighty|eNpatu~eNbadu|enabhai|eMbattu
+ninety|toNNURu|tombhai|tombattu
+hundred|nURu|vanda|nUru
+two hundred|iruwURu~irunUru|reNDu vandalu|innUru
+five hundred|aiwURu~ainUru|aidu vandalu|ainUru
+thousand|Ayiram|vEyi|sAvira
+ten thousand|pattAyiram|padi vElu|hattu sAvira
+hundred thousand (lakh)|laTcam~laTcam|lakSa|lakSa
+ten million (crore)|kOTi~kODi|kOTi|kOTi
+zero|pUjjiyam|sunnA|sonne
+first|mutal~modal|modaTi|modalanE
+second|iraNTAvatu~reNDAvadu|reNDava|eraDanE
+third|mUnRAvatu~mUNAvadu|mUDava|mUranE
+last|kaTaici~kaDasi|civari|koneya
+once|oru muRai~oru taDave|okasAri|omme
+twice|iraNTu muRai~reNDu taDave|reNDusArlu|eraDu sala
+time, turn (occasion)|muRai~taDave|sAri|sala
+both|iraNTum~reNDum|reNDU|eraDU
+number|eN|sankhya|sankhye
+dozen|Tajan|Dajanu|Dajan
+#adverb
+yes|Am~AmA|avunu|haudu
+no, not (it isn't there)|illai~ille|lEdu|illa
+no, not (it isn't so)|illai~ille|kAdu|alla
+not (that is not)|alla~ille|kAdu|alla
+don't want, no need|vENTAm~vEDAm|vaddu|bEDa
+don't! (forbidding)|kUTAtu~kUDAdu|kUDadu|bAradu
+okay, all right|cari~sari|sarE|sari
+now|ippOtu~ippO|ippuDu|Iga
+then|appOtu~appO|appuDu|Aga
+after that, then|piRaku~apRam|taruvAta|nantara
+later|piRaku~apRam|tarvAta|AmEle
+today|inRu~innikki|I rOju|ivattu
+yesterday|nERRu~nEttu|ninna|ninne
+tomorrow|nALai~nALekki|rEpu|nALe
+day after tomorrow|nALai maRuwAL~nALannekki|ellunDi|nADiddu
+day before yesterday|muntAwAL~mundAnAL|monna|monne
+always|eppOtum~eppavum|eppuDU|yAvAgalU
+never|orupOtum illai~orupOdum ille|eppuDU lEdu|yAvattU illa
+often|aTikkaTi~aDikkaDi|taracugA|AgAga
+sometimes|cila nEram~sila nEram|koMta sEpu|kelavomme
+usually|vazhakkamAka~vazhakkamA|mAmUlugA|sAmAnyavAgi
+again|mINTum~tirumba|maLLI|matte
+still, yet|innum|iGkA|innU
+already|ERkanavE~ERkanavE|ippaTikE|IgAgalE
+just now|ippOtutAn~ippO dAn|ippuDE|IgatAnE
+soon|cIkkiram~sIkram|tvaragA|bEga
+quickly|vEkamAka~vEgamA|vEgaMgA|bEgane
+slowly|metuvAka~meduvA|nemmadigA|nidhAnavAgi
+immediately|uTanE~uDanE|veNTanE|takSaNa
+suddenly|tiTIrenRu~tiDIrnu|akasmAttugA|iddakkiddante
+at last|kaTaiciyil~kaDasila|civariki|konege
+here|iGkE~iGge|ikkaDa|illi
+there|aGkE~aGge|akkaDa|alli
+to here|iGkE~iGge|ikkaDiki|illige
+to there|aGkE~aGge|akkaDiki|allige
+from here|iGkiruntu~iGgerundu|ikkaDi nuNDi|illinda
+everywhere|eGkum~eGgeyum|antaTA|ellA kaDe
+somewhere|eGkEyO~eGgeyO|ekkaDO|elliyO
+like this, this way|ippaTi~ippaDi|ilA|hIge
+like that, that way|appaTi~appaDi|alA|hAge
+so much, that much|avvaLavu~avLo|anta|aSTu
+this much|ivvaLavu~ivLo|inta|iSTu
+very|mikavum~rombA|cAlA|tumbA
+well|nanRAka~nallA|bAgA|cennAgi
+only|maTTum~maTTum|mAtramE|mAtra
+also, too|kUTa~kUDa|kUDA|kUDa
+perhaps, maybe|oruvELai~oru vELe|bahuzA|bahuzaH
+certainly|kaNTippAka~kaNDippA|tappakuNDA|khaNDita
+really|uNmaiyAka~uNmaiyA|nijaMgA|nijavAgi
+really? is that so?|appaTiyA~appaDiyA|alAgA|haudA
+almost, nearly|kiTTattaTTa~kiTTattaTTa|dAdApu|hattira hattira
+about, approximately|cumAr~sumAr|sumArugA|sumAru
+together|onRAka~oNNA|kalisi|oTTige
+alone|taniyAka~taniyA|oNTarigA|obbanE
+separately|tani|viDigA|bEre bEre
+simply, for no reason|cummA~summA|UrikE|summane
+exactly, correctly|cariyAka~sariyA|sariggA|sariyAgi
+mostly|perumpAlum~perumbAlum|ekkuvagA|heccAgi
+in general|potuvAka~poduvA|sAdhAraNaMgA|sAmAnyavAgi
+only then|appOtutAn~appO dAn|appuDE|AgalE
+upwards, above|mElE~mEle|paina|mEle
+below, down|kIzhE~kIzhe|kinda|keLage
+inside|uLLE~uLLe|lOpala|oLage
+outside|veLiyE~veLiye|bayaTa|horage
+in front, before|munnAl~munnADi|mundu|munde
+behind, after|pinnAl~pinnADi|venaka|hinde
+near|pakkattil~pakkattula|daggara|hattira
+far|tUram|dUraMgA|dUra
+on the side, beside|pakkam|pakkana|pakka
+in the middle|naTuvil~naDuvula|madhyalO|madhyadalli
+opposite|etirE~edire|edurugA|edurige
+around|cuRRi~sutti|cuTTU|sutta
+straight|nErAka~nErA|nErugA|nEravAgi
+right (side)|valatu~valadu|kuDi|bala
+left (side)|iTatu~iDadu|eDama|eDa
+#postposition
+in, at|il~la|lO|alli
+on, on top of|mEl~mEle|mIda|mEle
+under|kIzh~kIzha|kinda|keLage
+from (a place)|iruntu~lerundu|nuNDi|inda
+until, up to|varai~varaikkum|varaku|varege
+with (someone)|uTan~kUDa|tO|jote
+with, by means of|Al~Ala|tO|inda
+without|illAmal~illAma|lEkuNDA|illade
+for|Aka~kkAga|kOsaM|gAgi
+about, regarding|paRRi~patti|gurinci|bagge
+because of|kAraNamAka~nAla|valana|kAraNa
+after|piRaku~apRam|tarvAta|mEle
+before (time)|munpu~munnADi|mundu|modalu
+since|irundu~lerundu|nuNci|inda
+between|iTaiyil~naDuvula|madhya|naDuve
+through|vazhiyAka~vazhiyA|dvArA|mUlaka
+against|etirAka~edirA|vyatirEkaMgA|viruddha
+instead of|patilAka~badilA|badulu|badalu
+than, compared with|viTa~viDa|kaNTE|ginta
+like, as|pOla~mAdiri|lAgA|hAge
+according to|paTi~paDi|prakAraM|prakAra
+except|tavira|tappa|horatu
+along with|kUTa~kUDa|pATu|jote
+for the sake of|kAka~kkAga|kOsaM|Oskara
+towards|nOkki~pAttu|vaipu|kaDe
+within|uLLE~kuLLa|lOgA|oLage
+#conjunction
+and|maRRum~um|mariyu|mattu
+but|AnAl~AnA|kAnI|Adare
+or|allatu~illaTTi|lEdA|athavA
+because|EnenRAl~EnnA|endukanTE|yAkendare
+if so, then|appaTiyAnAl~appaDinnA|ayitE|hAgAdare
+if|enRAl~nA|ayitE|Adare
+so, therefore|enavE~adanAla|andukE|AddariMda
+although, even so|iruntAlum~irundAlum|ayinA|AdarU
+that (he said that ...)|enRu~nu|ani|anta
+otherwise|illaiyenRAl~illEnnA|lEkapOtE|illadiddare
+that is, meaning|atAvatu~adAvadu|anTE|andare
+while, when|pOtu~pOdu|appuDu|Aga
+as soon as|uTan~uDanE|veNTanE|takSaNa
+moreover, besides|mElum|paigA|allade
+#interjection
+hello, greetings|vaNakkam|namaskAraM|namaskAra
+hello (on the phone)|halO|halO|halO
+thank you|nanRi~nandri|dhanyavAdAlu|dhanyavAdagaLu
+thanks (casual)|tEGks|thAnks|thyAnks
+please|tayavuceytu~pLIs|dayacEsi|dayaviTTu
+sorry, forgive me|mannikkavum~manniccukkoGka|kSamincaMDi|kSamisi
+sorry (casual)|cAri~sAri|sArI|sAri
+goodbye (I'll go and come back)|pOyiTTu varukiREn~pOyiTTu varEn|veLLostAnu|hOgi bartIni
+come in, welcome|vAruGkaL~vAGka|raMDi|banni
+welcome|nalvaravu|svAgataM|svAgata
+wow, great|aTE~aDE|abbA|abbA
+oh no!|aiyO|ayyO|ayyO
+hey (to a man friend)|TEy~DEy|orEy|lO
+look here, hey|iGkE pAr~iGge pAru|idigO|nODu
+it's all right, no problem|paravAyillai~paravAyille|pharavAlEdu|paravAgilla
+let it go, leave it|viTuGkaL~viDuGka|vadilEyaNDi|biDi
+of course, sure|kaNTippAka~kaNDippA|tappakuNDA|khaNDita
+congratulations|vAzhttukkaL~vAzhttukkaL|abhinandanalu|abhinandanegaLu
+let's go|pOkalAm~pOlAm|padaNDi|hOgONa
+is it so, right?|illaiyA~illeyA|kadA|alvA
+sir|aiyA~sAr|sAr|sar
+madam|ammA|mEDaM|mEDaM

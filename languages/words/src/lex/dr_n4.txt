@@ -1,0 +1,231 @@
+#noun
+idea|yOcanai~yOsane|AlOcana|yOcane
+thought|eNNam|AlOcana|AlOcane
+opinion|karuttu|abhiprAyaM|abhiprAya
+mind|manacu~manasu|manasu|manassu
+memory|JApakam~JAbagam|jJApakaM|nenapu
+memories|ninaivu~nenappu|jJApakAlu|nenapugaLu
+feeling|uNarvu|bhAvana|bhAvane
+emotion|uNarcci|bhAvOdvEgaM|bhAvane
+love|kAtal~kAdal|prEma|prIti
+affection|anpu~anbu|abhimAnaM|prIti
+affection, attachment|pAcam~pAsam|ApyAyata|mamate
+happiness|cantOSam~sandOSam|santOSaM|santOSa
+joy|makizhcci|AnaMdaM|AnaMda
+sorrow|cOkam~sOgam|vicAraM|duHkha
+sorrow, suffering|tunpam|duHkhaM|duHkha
+worry|kavalai~kavale|ciMta|ciMte
+fear|payam~bayam|bhayaM|bhaya
+anger|kOpam~kOvam|kOpaM|kOpa
+hatred|veRuppu|dvESaM|dvESa
+shame, shyness|veTkam~vekkam|siggu|nAcike
+jealousy|poRAmai~porAme|asUya|asUye
+pride|perumai~perume|garvaM|hemme
+arrogance|timir~timiru|pogaru|ahaMkAra
+surprise, wonder|Accariyam|AzcaryaM|Azcarya
+hope|nampikkai~nambikke|Aza|bharavase
+trust, belief|nampikkai~nambikke|nammakaM|naMbike
+wish, desire|Acai~Ase|kOrika|Ase
+wish (formal)|viruppam|iSTaM|icche
+interest|Arvam|Asakti|Asakti
+patience|poRumai~porume|Opika|tALme
+courage|tairiyam|dhairyaM|dhairya
+strength|palam~balam|balaM|zakti
+energy, power|cakti~sakti|zakti|zakti
+weakness|palavInam|balahInata|daurbalya
+truth|uNmai~uNme|nijaM|nija
+truth (formal)|cattiyam|satyaM|satya
+lie|poy~poyyi|abaddhaM|suLLu
+mistake|tappu|tappu|tappu
+mistake (formal)|tavaRu|porapATu|tappu
+problem|piraccanai~pirasane|samasya|samasye
+trouble, difficulty|kaSTam|kaSTaM|kaSTa
+trouble, nuisance|tontaravu~tondaravu|ibbaMdi|toMdare
+solution|tIrvu|pariSkAraM|parihAra
+reason|kAraNam|kAraNaM|kAraNa
+result|muTivu~risalT|phalitaM|phalitAMza
+decision|muTivu~muDivu|nirNayaM|nirdhAra
+choice|tErvu~cAys|eMpika|Ayke
+chance, opportunity|vAyppu~cAns|avakAzaM|avakAza
+chance (casual)|cAns|cAns|cAns
+plan|tiTTam~piLAn|praNALika|yOjane
+goal, aim|kuRikkOL|lakSyaM|guri
+success, victory|veRRi~vetti|vijayaM|gelavu
+defeat|tOlvi|OTami|sOlu
+try, effort|muyaRci~muyarci|prayatnaM|prayatna
+practice, training|payiRci|zikSaNa|tarabEti
+experience|anupavam~anubavam|anubhavaM|anubhava
+skill, talent|tiRamai~terame|pratibha|pratibhe
+work, task|vElai~vEle|pani|kelasa
+duty|kaTamai~kaDame|bAdhyata|kartavya
+responsibility|poRuppu|bAdhyata|javAbdAri
+need, necessity|tEvai~tEve|avasaraM|agatya
+condition, state|nilaimai~nelame|paristhiti|paristhiti
+condition (term)|nipantanai~kaNDisan|Saratu|Sarattu
+situation|cUzhwilai|paristhiti|saMdarbha
+matter, affair|viSayam~visayam|viSayaM|viSaya
+event|nikazhcci|saMghaTana|ghaTane
+programme|nikazhcci~purOgrAm|kAryakramaM|kAryakrama
+meeting|kUTTam~mITTiG|samAvEzaM|sabhe
+conversation|uraiyATal|saMbhASaNa|saMbhASaNe
+speech|pEccu|prasaMgaM|bhASaNa
+discussion, argument|vivAtam|carca|carce
+agreement|oppantam|oppaMdaM|oppaMda
+permission|anumati~permisan|anumati|anumati
+order, command|kaTTaLai|AdEzaM|AdEza
+request|vENTukOL|vinnapaM|manavi
+invitation|azhaippu|AhvAnaM|AhvAna
+complaint|pukAr~pugAr|phiryAdu|dUru
+advice|aRivurai~aDvais|salahA|salahe
+warning|eccarikkai|heccarika|eccarike
+promise|cattiyam~pirAmis|vAgdAnaM|mAtu
+secret|rakaciyam~ragasiyam|rahasyaM|guTTu
+secret (formal)|rakaciyam~ragasiyam|guTTu|rahasya
+joke|jOk|jOk|tamASe
+fun|jAli|saradA|majA
+habit, custom|vazhakkam|AcAraM|paddhati
+method, way|vazhi~vazhi|paddhati|rIti
+manner, type|vitam~vidam|vidhaM|rIti
+type, kind|vakai~vage|rakaM|bage
+example|utAraNam~udAraNam|udAharaNa|udAharaNe
+difference|vittiyAcam~vittiyAsam|tEDA|vyatyAsa
+relationship|uRavu|saMbaMdhaM|saMbaMdha
+connection|toTarpu~toDarbu|saMbaMdhaM|saMparka
+friendship|naTpu~fraNDSip|snEhaM|snEha
+unity|oRRumai|aikyata|oggaTTu
+freedom|cutantiram~sudandiram|svEccha|svAtaMtrya
+independence|cutantiram~sudandiram|svAtaMtryaM|svAtaMtrya
+respect|mariyAtai~mariyAde|gauravaM|gaurava
+honour, dignity|mAnam|paruvu|mAna
+fame|pukazh|kIrti|kIrti
+beauty|azhaku~azhagu|aMdaM|sauMdarya
+quality|taram|nANyata|guNamaTTa
+character, nature|kuNam~koNam|guNaM|guNa
+sound|cattam~sattam|zabdaM|zabda
+noise, uproar|cattam~sattam|gOla|gaddala
+silence|amaiti~amaidi|nizzabdaM|mauna
+smile|cirippu~sirippu|navvu|nagu
+laughter|cirippu~sirippu|navvu|nagu
+crying|azhukai~azhuge|EDupu|aLu
+kiss|muttam|muddu|muttu
+look, gaze|pArvai~pArve|cUpu|nOTa
+touch|toTutal|sparza|sparza
+step|aTi~aDi|aDugu|hejje
+movement|acaivu|kadalika|calane
+rest|Oyvu~resT|vizrAMti|vizrAMti
+break, interval|iTaivELai~pirEk|virAmaM|virAma
+start, departure|puRappATu|bayaludErika|nirgamana
+change|mARRam~mAttam|mArpu|badalAvaNe
+development, progress|munnERRam|abhivxddhi|abhivxddhi
+growth|vaLarcci|perugudala|beLavaNige
+attack|tAkkutal|dADi|dALi
+destruction|azhivu|nAzanaM|nAza
+rescue|mITpu|rakSaNa|rakSaNe
+hurry, urgency|avacaram~avasaram|toMdara|Atura
+delay|tAmatam~lET|AlasyaM|taDa
+attention, care|kavanam|zraddha|gamana
+care, caution|jAkkiratai~jAkkirade|jAgratta|jAgrate
+lack, shortage|kuRai~kore|lOpaM|korate
+limit|aLavu|haddu|miti
+amount|aLavu|mottaM|pramANa
+total|mottam|mottaM|oTTu
+list|paTTiyal~lisT|jAbitA|paTTi
+sign, mark|aTaiyALam~aDaiyALam|gurtu|gurutu
+symbol|cinnam|cihnaM|cihne
+information|takaval|samAcAraM|mAhiti
+report|aRikkai|nivEdika|varadi
+form|paTivam~pArm|dAkhalu|namUne
+copy|pirati~kAppi|kApI|prati
+signature|kaiyezhuttu|saMtakaM|sahi
+stamp|muttirai|sTAMpu|mudre
+handle|kaippiTi|piDi|hiDi
+surface|mERparappu|uparitalaM|mElmai
+inside part|uL pakuti|lOpali bhAgaM|oLabhAga
+space, room|iTam~eDam|cOTu|jAga
+universe|pirapaJcam|vizvaM|vizva
+environment|cuRRuccUzhal|paryAvaraNaM|parisara
+pollution|mAcu|kAluSyaM|mAlinya
+disaster|pErazhivu|vipattu|vipattu
+earthquake|nilawaTukkam|bhUkampaM|bhUkampa
+drought|paJcam~paJjam|karuvu|bara
+harvest|aRuvaTai~aruvaDe|kOta|koylu
+crop|payir~payiru|paMTa|beLe
+milk-tea shop|TI kaTai~TI kaDe|TI koTTu|TI aMgaDi
+drink, beverage|pAnam|pAnIyaM|pAnIya
+alcohol|matu~sarakku|maMdu|madya
+cigarette|cikareT~sigareT|sigareTTu|sigarETu
+poison|vicam~visam|viSaM|viSa
+smoke, fumes|pukai~poge|poga|hoge
+dust|tUci~tUsi|dummu|dhULu
+mud|cERu~sEru|burada|kesaru
+colour, dye|cAyam|raMgu|baNNa
+decoration|alaGkAram|alaMkaraNa|alaMkAra
+flower garland|mAlai~mAle|daMDa|hAra
+lamp (oil)|viLakku|dIpaM|dIpa
+bell|maNi|gaMTa|gaMTe
+statue, idol|cilai~sele|vigrahaM|vigraha
+flag|koTi~koDi|jeMDA|dhvaja
+ladder|ENi|niccena|ENi
+fence|vEli|kaMce|bEli
+stick|kucci|karra|kOlu
+chain|caGkili~saGgili|golusu|sarapaLi
+wire|kampi~kambi|tIga|taMti
+tap|kuzhAy~kozhAyi|kuLAyi|nalli
+pipe|kuzhAy~kozhAyi|goTTaM|koLave
+switch|sviTc|svic|svic
+battery|pETTari|byATarI|byATari
+matchbox|tIppeTTi|aggipeTTe|beMkipoTTaNa
+candle|mezhukuvartti|kovvotti|mENabatti
+plate, tray|tAmpALam|paLLeM|taTTe
+milk packet|pAl pAkkeT~pAl pAkkeT|pAla pyAkeT|hAlina pyAkeT
+packet|pAkkeT|pyAkeT|pyAkeT
+question paper|vinAttAL|prazna patraM|prazne patrike
+holiday (leave)|lIvu|selavu|raje
+interview|nErkANal~iNTarviyU|iMTarvyU|saMdarzana
+newspaper report|ceyti~seydi|kathanaM|varadi
+result (exam)|tErvu muTivu~risalT|phalitAlu|phalitAMza
+meeting (encounter)|cantippu|kalayika|bhETi
+departure (farewell)|pirivu|vIDkOlu|vidAya
+childbirth|piracavam~pirasavam|kAnpu|herige
+funeral|iRuti caTaGku|aMtyakriyalu|aMtyakriye
+grave|kallaRai|samAdhi|samAdhi
+ceremony|vizhA|vEDuka|samAraMbha
+function, event|vizhA~faGsan|phaMkSan|samAraMbha
+procession|Urvalam|UrEgiMpu|meravaNige
+guest house, lodge|viTuti|vasatigxhaM|vasatigxha
+hostel|viTuti~hAsTal|hAsTal|hAsTel
+way of life|vAzhkkai muRai|jIvana vidhAnaM|jIvana zaili
+opposite, reverse|etir~edir|vyatirEkaM|viruddha
+truthfulness, honesty|nErmai|nijAyitI|prAmANikate
+kindness, compassion|irakkam|daya|daye
+pity|pAvam|jAli|pApa
+forgiveness|mannippu|kSamApaNa|kSame
+gratitude|nanRi|kxtajJata|kxtajJate
+blessing|AcIrvAtam|AzIrvAdaM|AzIrvAda
+curse|cApam~sAbam|zApaM|zApa
+gossip, rumour|vatanti|pukAru|vadaMti
+sleepiness|tUkkam|nidramattu|nidde
+tiredness|kaLaippu|alasaTa|daNivu
+smell (bad)|nARRam~nAttam|kaMpu|vAsane
+itch|arippu|durada|turike
+swelling|vIkkam|vApu|bAvu
+diabetes, sugar|carkkarai nOy~sugar|madhumEhaM|madhumEha
+heart attack|mAraTaippu~hArT aTTAk|guNDepOTu|hxdayAghAta
+operation|aRuvai cikiccai~ApparEsan|zastracikitsa|zastracikitse
+treatment|cikiccai~TirITmeNT|cikitsa|cikitse
+injection|Uci~Usi|sUdi maMdu|cuccumaddu
+blood pressure|iratta azhuttam~pi pi|raktapOTu|raktadottaDa
+exercise|uTaRpayiRci~eksarsais|vyAyAmaM|vyAyAma
+walk (stroll)|naTaippayiRci~vAkkiG|naDaka|naDige
+sweetness|inippu|tIpi|sihi
+world cup|ulakak kOppai|prapaMca kappu|vizvakap
+team|aNi|jaTTu|taMDa
+competition, match|pOTTi|pOTI|spardhe
+exam hall|tErvu aRai|parIkSa gadi|parIkSe koThaDi
+hall|kUTam~hAl|hAlu|hAlu
+terrace, roof|moTTai mATi~moTTe mADi|mEDa|mahaDi
+upstairs|mATi~mADi|mEDa|mahaDi
+neighbouring house|pakkattu vITu~pakkattu vIDu|pakka illu|pakkada mane
+own house|conta vITu~sonda vIDu|sonta illu|svanta mane
+house rent|vITTu vATakai~vITTu vADage|iMTi adde|mane bADige
+wall clock|cuvarkkaTikAram|gODa gaDiyAraM|gODe gaDiyAra

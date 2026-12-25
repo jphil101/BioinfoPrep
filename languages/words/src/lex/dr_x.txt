@@ -1,0 +1,82 @@
+#verb
+to grind|arai.araitt.s|rubbutAnu,rubbAnu,rubba|rubbu,rubbide
+to peel|uri.uritt.s|olustAnu,olicAnu,olava|suli,sulide
+to mix, to stir|kalakku.kalakkin|kaluputAnu,kalipAnu,kalapa|kalasu,kalaside
+to soak|URu.URin.n|nAnabeDatAnu,nAnabeTTAnu,nAnabeTTa|nenesu,neneside
+to sprinkle|teLi.teLitt.s|callutAnu,callAnu,calla|cimukisu,cimukiside
+to tighten, to be tight|iRukku.iRukkin|bigistAnu,bigincAnu,biginca|bigi,bigide
+to loosen|taLarttu.taLarttin|vadulu cEstAnu,vadulu cEzAnu,vadulu cEya|saDilisu,saDiliside
+to arrange, to tidy|aTukku.aTukkin|sardutAnu,sardAnu,sarda|jODisu,jODiside
+to decorate|alaGkari.alaGkaritt.s|alaMkaristAnu,alaMkarincAnu,alaMkarinca|alaMkarisu,alaMkariside
+to invite (to come)|azhai.azhaitt.s|AhvAnistAnu,AhvAnincAnu,AhvAninca|AmaMtrisu,AmaMtriside
+to bless|AcIrvati.AcIrvatitt.s|AzIrvadistAnu,AzIrvadincAnu,AzIrvadinca|AzIrvadisu,AzIrvadiside
+to serve, to do service|cEvai cey.cEvai ceyt|sEva cEstAnu,sEva cEzAnu,sEva cEya|sEve mADu,sEve mADide
+to oppose|etir.etirtt.s|vyatirEkistAnu,vyatirEkincAnu,vyatirEkinca|virOdhisu,virOdhiside
+to support|AtaravaLi.AtaravaLitt.s|maddatu istAnu,maddatu iccAnu,maddatu ivva|beMbalisu,beMbaliside
+to select|tErvu cey.tErvu ceyt|empika cEstAnu,empika cEzAnu,empika cEya|Ayke mADu,Ayke mADide
+to appoint|niyami.niyamitt.s|niyamistAnu,niyamincAnu,niyaminca|nEmisu,nEmiside
+to establish|niRuvu.niRuvin|sthApistAnu,sthApincAnu,sthApinca|sthApisu,sthApiside
+to publish, to release|veLiyiTu.veLiyiTT|viDudala cEstAnu,viDudala cEzAnu,viDudala cEya|biDugaDe mADu,biDugaDe mADide
+to correct|tiruttu.tiruttin|sarididdutAnu,sarididdAnu,sarididda|tiddu,tiddide
+to translate, to change language|mozhi mARRu.mozhi mARRin|tarjumA cEstAnu,tarjumA cEzAnu,tarjumA cEya|bhASAMtarisu,bhASAMtariside
+to notice, to realise|uNar.uNarnt|grahistAnu,grahincAnu,grahinca|aritukoLLu,aritukoMDe
+to recognise|aTaiyALam kAN.aTaiyALam kaNT|gurtistAnu,gurtincAnu,gurtinca|gurutisu,gurutiside
+to remind|JApakappaTuttu.JApakappaTuttin|gurtu cEstAnu,gurtu cEzAnu,gurtu cEya|nenapisu,nenapiside
+to doubt|cantEkappaTu.cantEkappaTT|anumAnistAnu,anumAnincAnu,anumAninca|anumAnisu,anumAniside
+to argue|vAtATu.vAtATin|vAdistAnu,vAdincAnu,vAdinca|vAdisu,vAdiside
+to tease|kiNTal cey.kiNTal ceyt|ATapaTTistAnu,ATapaTTincAnu,ATapaTTinca|tamASe mADu,tamASe mADide
+to complain, to grumble|puRam pEcu.puRam pEcin|saNugutAnu,saNigAnu,saNaga|goNagu,goNagide
+to snore|kuRaTTai viTu.kuRaTTai viTT|guraka peDatAnu,guraka peTTAnu,guraka peTTa|gorake hoDe,gorake hoDede
+to yawn|koTTAvi viTu.koTTAvi viTT|AvulistAnu,AvulincAnu,Avulinca|AkaLisu,AkaLiside
+to sneeze|tummu.tummin|tummutAnu,tummAnu,tumma|sInu,sInide
+to swell|vIGku.vIGkin.n|vAstundi,vAcindi,vAya|Udu,Udide.n
+to bleed|irattam vaTi.irattam vaTint.n|raktaM kArutundi,raktaM kArindi,raktaM kAra|rakta suri,rakta suriyitu.n
+to hatch, to steam|avi.avitt.s|uDikistAnu,uDikincAnu,uDikinca|bEyisu,bEyiside
+to be cooked|vE.vent.n|uDukutundi,uDikindi,uDaka|bEyu,benditu.n
+to weigh|eTai pOTu.eTai pOTT|tUcutAnu,tUcAnu,tUca|tUgu,tUgide
+to bow, to bend down|kuni.kunint|vangutAnu,vangAnu,vanga|baggu,baggide
+to crawl|tavazh.tavazhnt|pAkutAnu,pAkAnu,pAka|tevaLu,tevaLide
+to lean|cAy.cAyt|AnukuNTAnu,AnukunnAnu,AnukOva|oragu,oragide
+to escape, to run away|OTip pO.OTip pOn|pAripOtAnu,pAripOyAnu,pAripOva|ODihOgu,ODihOde
+to disappear|maRai.maRaint|mAyamavutAnu,mAyamayyAnu,mAyamavva|mAyavAgu,mAyavAde
+to spread|paravu.paravin.n|vyApistundi,vyApincindi,vyApinca|haraDu,haraDitu.n
+to explode, to burst|veTi.veTitt.sn|pElutundi,pElindi,pEla|siDi,siDiyitu.n
+to collapse|iTi.iTint.n|kUlipOtundi,kUlipOyindi,kUlipOva|kusi,kusiyitu.n
+to dive, to dip|mUzhkaTi.mUzhkaTitt.s|muncutAnu,muncAnu,munca|muLugisu,muLugiside
+to look like, to resemble|pOl iru.pOl irunt.s|pOli uNTAnu,pOli unnAnu,pOli uNDa|hOlu,hOlide
+to suit, to fit|poruntu.poruntin.n|saripOtundi,saripOyindi,saripOva|hoMdu,hoMditu.n
+to hurt (someone)|kAyappaTuttu.kAyappaTuttin|gAyaparustAnu,gAyaparicAnu,gAyaparaca|gAyagoLisu,gAyagoLiside
+to injure oneself|kAyappaTu.kAyappaTT|gAyapaDatAnu,gAyapaDDAnu,gAyapaDa|gAyagoLLu,gAyagoMDe
+to deserve|takuti peRu.takuti peRR|arhistAnu,arhincAnu,arhinca|-
+to download|pativiRakku.pativiRakkin|DaunlOD cEstAnu,DaunlOD cEzAnu,DaunlOD cEya|DaunlOD mADu,DaunlOD mADide
+to charge (a phone)|cArj paNNu.cArj paNNin|chArj peDatAnu,chArj peTTAnu,chArj peTTa|cArj mADu,cArj mADide
+to park|pArk paNNu.pArk paNNin|pArk cEstAnu,pArk cEzAnu,pArk cEya|pArk mADu,pArk mADide
+to order (food)|ArTar paNNu.ArTar paNNin|ArDar istAnu,ArDar iccAnu,ArDar ivva|ArDar mADu,ArDar mADide
+to book|puk paNNu.puk paNNin|buk cEstAnu,buk cEzAnu,buk cEya|buk mADu,buk mADide
+to rent|vATakaikku eTu.vATakaikku eTutt.s|addeku tIsukuNTAnu,addeku tIsukunnAnu,addeku tIsukOva|bADigege tegedukoLLu,bADigege tegedukoMDe
+to rub in, to apply|taTavu.taTavin|rAstAnu,rAzAnu,rAya|haccu,haccide
+to comb|cIvu.cIvin|duvvutAnu,duvvAnu,duvva|bAcu,bAcide
+to shave|cavaram cey.cavaram ceyt|gaDDaM gIstAnu,gaDDaM gIzAnu,gaDDaM gIya|kSaura mADu,kSaura mADide
+to dress (get dressed)|uTuttik koL.uTuttik koNT|tayAravutAnu,tayArayyAnu,tayAravva|uDu,uTTe
+to be born and brought up|piRantu vaLar.piRantu vaLarnt|puTTi perugutAnu,puTTi perigAnu,puTTi peraga|huTTi beLe,huTTi beLede
+to lend|kaTan koTu.kaTan koTutt.s|appu istAnu,appu iccAnu,appu ivva|sAla koDu,sAla koTTe
+to return (give back)|tiruppik koTu.tiruppik koTutt.s|tirigi istAnu,tirigi iccAnu,tirigi ivva|hintirugisu,hintirugiside
+to get back|tirumpap peRu.tirumpap peRR|tirigi pondutAnu,tirigi pondAnu,tirigi ponda|hinde paDe,hinde paDede
+to win over, to attract|kavar.kavarnt|AkarSistAnu,AkarSincAnu,AkarSinca|AkarSisu,AkarSiside
+to encourage|UkkappaTuttu.UkkappaTuttin|prOtsahistAnu,prOtsahincAnu,prOtsahinca|prOtsAhisu,prOtsAhiside
+to console|ARutal col.ARutal conn|OdArustAnu,OdArcAnu,OdArca|samAdhAna mADu,samAdhAna mADide
+to be ashamed, shy|veTkappaTu.veTkappaTT|siggupaDatAnu,siggupaDDAnu,siggupaDa|nAcu,nAcide
+to envy|poRAmaippaTu.poRAmaippaTT|asUyapaDatAnu,asUyapaDDAnu,asUyapaDa|asUyepaDu,asUyepaTTe
+to miss (a person)|mis paNNu.mis paNNin|mis avutAnu,mis ayyAnu,mis avva|mis mADikoLLu,mis mADikoMDe
+to miss (a bus)|tavaRa viTu.tavaRa viTT|mis cEsukuNTAnu,mis cEsukunnAnu,mis cEsukOva|tappisikoLLu,tappisikoMDe
+to be careful|jAkkirataiyAka iru.jAkkirataiyAka irunt.s|jAgrattagA uNTAnu,jAgrattagA unnAnu,jAgrattagA uNDa|huzArAgiru,huzArAgidde
+to give up|viTTuviTu.viTTuviTT|vadilEstAnu,vadilEzAnu,vadilEya|biTTubiDu,biTTubiTTe
+to put on (shoes), to insert|mATTu.mATTin|toDukkuNTAnu,toDukkunnAnu,toDukkOva|sikkisu,sikkiside
+to insert|cerukku.cerukkin|dUrustAnu,dUrcAnu,dUrca|sErisu,sEriside
+to peep|eTTip pAr.eTTip pArtt.s|tongi cUstAnu,tongi cUzAnu,tongi cUDa|iNuku,iNukide
+to stare|muRai.muRaitt.s|tErapAra cUstAnu,tErapAra cUzAnu,tErapAra cUDa|diTTisu,diTTiside
+to imitate|pOlac cey.pOlac ceyt|anukaristAnu,anukarincAnu,anukarinca|anukarisu,anukariside
+to rule|ATci cey.ATci ceyt|pAlistAnu,pAlincAnu,pAlinca|ALu,ALide
+to sacrifice, to give up|tiyAkam cey.tiyAkam ceyt|tyAgaM cEstAnu,tyAgaM cEzAnu,tyAgaM cEya|tyAga mADu,tyAga mADide
+to invent, to discover|kaNTupiTi.kaNTupiTitt.s|kanipeDatAnu,kanipeTTAnu,kanipeTTa|kaMDuhiDi,kaMDuhiDide
+to separate (rice), to sort|piri.piritt.s|vErucEstAnu,vErucEzAnu,vErucEya|viMgaDisu,viMgaDiside

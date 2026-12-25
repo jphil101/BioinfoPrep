@@ -1,0 +1,275 @@
+#noun
+clothes|tuNi|baTTalu|baTTe
+dress, clothes|uTai~DressU|duppulu|uDupu
+shirt|caTTai~saTTe|cokkA|aGgi
+shirt (casual)|carT|SarTu|SarTu
+trousers|kAlcaTTai~pENT|pyAnTu|pyAnTu
+sari|puTavai~poDave|cIra|sIre
+dhoti|vETTi|paMce|paMce
+skirt|pAvATai~pAvADe|laMgA|laMga
+blouse|ravikkai~ravikke|jAkeTTu|ravike
+cloth|tuNi|guDDa|baTTe
+shoe|kAlaNi~sU|bUTu|bUTu
+sandals, slippers|ceruppu~seruppu|ceppulu|cappali
+hat, cap|toppi|TOpI|TOpi
+glasses, spectacles|kaNNATi~kaNNADi|kaLLajODu|kannaDaka
+ring|mOtiram|ungaraM|uGgura
+earring|tOTu~tODu|cevipOgu|Ole
+necklace|caGkili~saGgili|golusu|sara
+bangle|vaLaiyal~vaLeyal|gAju|baLe
+jewellery|nakai~nage|nagalu|oDave
+gold|taGkam|bangAraM|cinna
+silver|veLLi|veMDi|beLLi
+iron|irumpu~irumbu|inumu|kabbiNa
+wood|maram|cekka|mara
+stone|kal~kallu|rAyi|kallu
+glass (material)|kaNNATi~kaNNADi|gAju|gAju
+paper|kAkitam~pEppar|kAgitaM|kAgada
+plastic|piLAsTik~pLAsTik|plAsTik|plAsTik
+rubber|rappar|rabbaru|rabbar
+leather|tOl~tOlu|tOlu|togalu
+cotton|parutti|patti|hatti
+silk|paTTu|paTTu|rESme
+city|nakaram~siTTi|nagaraM|nagara
+town|Ur~Uru|paTTaNaM|paTTaNa
+village|kirAmam|grAmaM|haLLi
+village, home town|Ur~Uru|Uru|Uru
+country|nATu~nADu|dEzaM|dEza
+state|mAwilam|rASTraM|rAjya
+district|mAvaTTam|jillA|jille
+capital city|talaiwakaram|rAjadhAni|rAjadhAni
+place|iTam~eDam|sthalaM|sthaLa
+place, spot|iTam~eDam|cOTu|jAga
+world|ulakam~olagam|prapaMcaM|prapaMca
+world (poetic)|ulakam~olagam|lOkaM|lOka
+road|cAlai~rOTTu|rahadAri|raste
+road (casual)|rOTu~rOTTu|rODDu|rODu
+street|teru|vIdhi|bIdi
+way, path|vazhi|dAri|dAri
+bridge|pAlam|vantena|sEtuve
+building|kaTTiTam~bilDiG|bhavanaM|kaTTaDa
+area, neighbourhood|pakuti~ERiyA|prAntaM|pradEza
+border|ellai~elle|sarihaddu|gaDi
+address|mukavari~aDras|cirunAmA|viLAsa
+railway station|rayil nilaiyam~rayilvE sTEsan|railvE sTESan|railu nildANa
+bus stop|pEruntu niRuttam~bas sTAp|bassu sTApu|bas nildANa
+airport|vimAna nilaiyam~ErpOrT|vimAnAzrayaM|vimAna nildANa
+harbour, port|tuRaimukam|rEvu|baMdaru
+bank|vaGki~bEGk|byAMku|byAMk
+post office|tapAl nilaiyam~pOsTApIs|pOsTAphIsu|aMce kacEri
+police station|kAval nilaiyam~pOlIs sTEsan|pOlIs sTESan|polIs ThANe
+police|pOlIs|pOlIsu|polIs
+court|nItimanRam~kOrTTu|kOrTu|nyAyAlaya
+temple|kOvil~kOyil|guDi|dEvasthAna
+church|tEvAlayam~carc|carci|carc
+mosque|macUti~masUdi|masIdu|masIdi
+school|paLLi~paLLikkUDam|baDi|zAle
+school (casual)|skUl~skUl|skUlu|skUl
+college|kallUri~kAlEj|kaLAzAla|kAlEju
+university|palkalaikkazhakam~yunivarsiTTi|vizvavidyAlayaM|vizvavidyAlaya
+library|nUlakam~laibrari|graMthAlayaM|graMthAlaya
+office|aluvalakam~ApIs|kAryAlayaM|kacEri
+office (casual)|ApIs|AphIsu|AphIs
+factory|tozhiRcAlai~pEkTari|phyAkTarI|kArkhAne
+park|pUGkA~pArk|udyAnavanaM|udyAna
+cinema (building)|tiraiyaraGku~tiyETTar|thiyETar|citramaMdira
+museum|aruGkATciyakam|myUjiyaM|vastu saMgrahAlaya
+prison|ciRai~jeyil|jailu|jailu
+nature|iyaRkai|prakxti|prakxti
+sky|vAnam|AkAzaM|AkAza
+sun|cUriyan~sUriyan|sUryuDu|sUrya
+sunshine, heat of the sun|veyil~veyyil|eNDa|bisilu
+moon|nilavu~nelA|candruDu|caMdra
+moonlight|nilavu~nelA|vennela|beLadiGgaLu
+star|naTcattiram|nakSatraM|nakSatra
+earth|pUmi~bUmi|bhUmi|bhUmi
+land|nilam|nEla|jamInu
+soil, mud|maN~maNNu|maTTi|maNNu
+sand|maNal|isuka|maraLu
+mountain|malai~male|parvataM|parvata
+hill|kunRu|koNDa|beTTa
+forest|kATu~kADu|aDavi|kADu
+river|ARu|nadi|nadi
+lake, reservoir|Eri|ceruvu|kere
+pond|kuLam|cinna ceruvu|kere
+canal|kAlvAy~vAykkAl|kAluva|kAluve
+sea|kaTal~kaDal|samudraM|samudra
+beach, shore|kaTaRkarai~bIc|bIc|kaDala tIra
+bank, shore|karai~kare|oDDu|daDa
+island|tIvu|dIvi|dvIpa
+wave|alai~ale|ala|ale
+waterfall|aruvi|jalapAtaM|jalapAta
+rain|mazhai~mazhe|vAna|maLe
+rain (formal)|mazhai~mazhe|varSaM|maLe
+cloud|mEkam|mEghaM|mODa
+wind, air|kARRu~kAttu|gAli|gALi
+storm|puyal|tuphAnu|caMDamAruta
+thunder|iTi~iDi|urumu|guDugu
+lightning|minnal|merupu|miMcu
+snow, ice|pani|maMcu|hima
+flood|veLLam|varada|pravAha
+fire|tI|nippu|beMki
+fire (blaze)|neruppu|maNTa|beMki
+smoke|pukai~poge|poga|hoge
+ash|cAmpal~sAmbal|bUDida|bUdi
+light|veLiccam|veluturu|beLaku
+shade, shadow|nizhal|nIDa|neraLu
+darkness|iruTTu|cIkaTi|kattalu
+heat|cUTu~sUDu|vEDi|bisi
+cold (weather)|kuLir~kuLiru|cali|caLi
+weather|vAnilai~klaimET|vAtAvaraNaM|havAmAna
+season|paruvam|kAlaM|kAla
+summer|kOTaikkAlam~veyil kAlam|vEsavi|bEsige
+rainy season|mazhaikkAlam|varSAkAlaM|maLegAla
+winter|kuLirkAlam|calikAlaM|caLigAla
+tree|maram|ceTTu|mara
+plant|ceTi~seDi|mokka|giDa
+flower|pU|puvvu|hUvu
+leaf|ilai~ele|Aku|ele
+root|vEr~vEru|vEru|bEru
+branch|kiLai~keLe|komma|koMbe
+seed|vitai~vede|vittanaM|bIja
+grass|pul~pullu|gaDDi|hullu
+thorn|muL~muLLu|mullu|muLLu
+bamboo|mUGkil|veduru|bidiru
+paddy, rice in the field|nel~nellu|vari|bhatta
+field|vayal|polaM|hola
+farmer|vivacAyi~vivasAyi|raitu|raita
+farming|vivacAyam~vivasAyam|vyavasAyaM|kxSi
+animal|vilaGku~mirugam|jaMtuvu|prANi
+dog|nAy~nAyi|kukka|nAyi
+cat|pUnai~pUne|pilli|bekku
+cow|pacu~pasu|Avu|hasu
+buffalo|erumai~erume|gEde|emme
+ox, bull|mATu~mADu|eddu|ettu
+goat|ATu~ADu|mEka|mEke
+sheep|cemmaRiyATu~semmari ADu|gorre|kuri
+hen|kOzhi|kODi|kOLi
+cockerel|cEval~sEval|kODi puMju|huMja
+pig|panRi~panni|paMdi|haMdi
+horse|kutirai~kudire|gurraM|kudure
+donkey|kazhutai~kazhude|gADida|katte
+elephant|yAnai~yAne|Enugu|Ane
+monkey|kuraGku|kOti|kOti
+tiger|puli|puli|huli
+lion|ciGkam~siGgam|siMhaM|siMha
+bear|karaTi~karaDi|elugubaMTi|karaDi
+deer|mAn~mAnu|jiMka|jiMke
+fox|nari|nakka|nari
+rabbit|muyal|kuMdElu|mola
+rat, mouse|eli|eluka|ili
+snake|pAmpu~pAmbu|pAmu|hAvu
+lizard|palli|balli|halli
+frog|tavaLai~tavaLe|kappa|kappe
+bird|paRavai~parave|pakSi|hakki
+crow|kAkkA|kAki|kAge
+parrot|kiLi|ciluka|giLi
+peacock|mayil|nemali|navilu
+pigeon|puRA|pAvuraM|pArivALa
+duck|vAttu|bAtu|bAtukOLi
+ant|eRumpu~erumbu|cIma|iruve
+mosquito|kocu~kosu|dOma|soLLe
+housefly|I|Iga|noNa
+bee|tEnI|tEneTIga|jEnunoNa
+spider|cilanti~silandi|sAlepurugu|jEDa
+butterfly|vaNNattuppUcci~vaNNAttipUcci|sItAkOkaciluka|ciTTe
+insect, worm|pUcci|purugu|huLu
+tail|vAl~vAlu|tOka|bAla
+egg-laying nest|kUTu~kUDu|gUDu|gUDu
+bus|pEruntu~bas|bassu|bassu
+car|kAr~kAru|kAru|kAru
+train|rayil~rayilu|railu|railu
+auto-rickshaw|ATTO|ATO|ATO
+bicycle|caikkiL~saikiL|saikil|saikal
+motorbike|paik~baik|baik|baiku
+lorry|lAri|lArI|lAri
+cart|vaNTi~vaNDi|baMDi|gADi
+vehicle|vAkanam~vaNDi|vAhanaM|vAhana
+vehicle (casual)|vaNTi~vaNDi|baMDi|gADi
+aeroplane|vimAnam~pLEn|vimAnaM|vimAna
+ship|kappal|ODa|haDagu
+boat|paTaku~pOTTu|paDava|dONi
+wheel|cakkaram|cakraM|cakra
+driver|OTTunar~Draivar|Draivar|cAlaka
+conductor|naTattunar~kaNDakTar|kaMDakTar|nirvAhaka
+passenger|payaNi|prayANikuDu|prayANika
+ticket|payaNaccITTu~TikkeT|TikeTTu|TikeT
+journey, travel|payaNam|prayANaM|prayANa
+trip, tour|cuRRulA|yAtra|pravAsa
+luggage|lakkEj|sAmAnu|lagEju
+traffic|pOkkuvarattu~TirApik|TrAphik|saMcAra
+petrol|peTrOl|peTrOl|peTrOl
+time|nEram|samayaM|samaya
+time (era, period)|kAlam|kAlaM|kAla
+hour, o'clock|maNi|gaMTa|gaMTe
+minute|nimiTam~nimisam|nimiSaM|nimiSa
+second|noTi~sekaND|kSaNaM|kSaNa
+day|nAL~nALu|rOju|dina
+daytime|pakal|pagalu|hagalu
+morning|kAlai~kAlele|udayaM|beLigge
+noon, midday|matiyam~madiyam|madhyAhnaM|madhyAhna
+evening|mAlai~sAyaGgAlam|sAyaMtraM|saMje
+night|iravu~rAttiri|rAtri|rAtri
+midnight|naLLiravu~naDurAttiri|ardharAtri|madhyarAtri
+dawn|viTiyaRkAlai~viDiyakAle|tellavArujAmu|muMjAne
+week|vAram|vAraM|vAra
+weekend|vAra iRuti~vIkeND|vArAMtaM|vArAMtya
+month|mAtam~mAsam|nela|tiMgaLu
+year|varuTam~varusam|saMvatsaraM|varSa
+year (casual)|ANTu|EDAdi|varSa
+century|nURRANTu|zatAbdaM|zatamAna
+Monday|tiGkaL~tiGgakkezhame|sOmavAraM|sOmavAra
+Tuesday|cevvAy~sevvAkkezhame|maMgaLavAraM|maMgaLavAra
+Wednesday|putan~budankezhame|budhavAraM|budhavAra
+Thursday|viyAzhan~viyAzhakkezhame|guruvAraM|guruvAra
+Friday|veLLi~veLLikkezhame|zukravAraM|zukravAra
+Saturday|cani~sanikkezhame|zanivAraM|zanivAra
+Sunday|JAyiRu~JAyittukkezhame|AdivAraM|bhAnuvAra
+date|tEti~tEdi|tEdI|dinAMka
+calendar|nATkATTi~kAlaNDar|kyAleMDar|kyAleMDar
+holiday|viTumuRai~lIvu|selavu|raje
+festival|paNTikai~paNDige|paMDuga|habba
+Deepavali|tIpAvaLi|dIpAvaLi|dIpAvaLi
+New Year|puttANTu|kotta saMvatsaraM|hosa varSa
+present time, now|nikazhkAlam|vartamAnaM|vartamAna
+past|kaTanta kAlam|gataM|gata kAla
+future|etirkAlam~edirkAlam|bhaviSyattu|bhaviSya
+beginning|Arampam|modalu|Arambha
+beginning (formal)|toTakkam|prAraMbhaM|prAraMbha
+end|muTivu~muDivu|mugiMpu|kone
+end (final point)|iRuti|aMtaM|aMtya
+side|pakkam|pakka|kaDe
+top part|mEl pakuti|pai bhAgaM|mElbhAga
+middle, centre|naTu|madhya|madhya
+front|munpakkam|muMdu bhAgaM|muMbhAga
+back side|pinpakkam|venuka bhAgaM|hiMbhAga
+direction|ticai|dikku|dikku
+east|kizhakku|tUrpu|pUrva
+west|mERku|paDamara|pazcima
+north|vaTakku~vaDakku|uttaraM|uttara
+south|teRku|dakSiNaM|dakSiNa
+colour|niRam~kalar|raMgu|baNNa
+size|aLavu|parimANaM|gAtra
+shape|vaTivam~vaDivam|AkAraM|AkAra
+line|kOTu~kODu|gIta|gere
+line, queue|varicai~varise|varusa|sAlu
+circle|vaTTam|vxttaM|vxtta
+dot, point|puLLi|cukka|cukki
+hole|OTTai~OTTe|raMdhraM|tUtu
+edge|Oram|aMcu|aMcu
+piece|tuNTu~tuNDu|mukka|tuMDu
+part|pakuti~pagudi|bhAgaM|bhAga
+half|pAti~pAdi|sagaM|ardha
+group|kuzhu~grUp|guMpu|guMpu
+crowd|kUTTam|guMpu|guMpu
+heap|kuviyal|kuppa|rAzi
+weight|eTai~eDe|baruvu|tUka
+height|uyaram~osaram|ettu|ettara
+length|nILam|poDavu|udda
+depth|Azham|lOtu|ALa
+speed|vEkam~vEgam|vEgaM|vEga
+distance|tUram|dUraM|dUra
+kilometre|kilOmITTar|kilOmITar|kilOmITar
+kilogram|kilO|kilO|kilO
+litre|liTTar|lITar|lITar
+percent|catavItam~parsenT|zAtaM|zEkaDA

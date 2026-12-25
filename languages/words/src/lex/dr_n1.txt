@@ -1,0 +1,262 @@
+#noun
+person, human|manitan~manusan|maniSi|manuSya
+people|makkaL|prajalu|jana
+people (crowd)|janaGkaL~janaGka|janaM|janaru
+man|AN|magavADu|gaMDasu
+woman|peN|strI|heNNu
+woman (everyday)|pompaLa|ADadi|heMgasu
+boy|paiyan|abbAyi|huDuga
+girl|poNNu|ammAyi|huDugi
+child|kuzhantai~kozhande|pilla|magu
+children|kuzhantaikaL~pasaGka|pillalu|makkaLu
+baby|kuzhantai~kozhande|pasipApa|zizu
+mother|ammA|amma|amma
+mother (formal)|tAy|talli|tAyi
+father|appA|nAnna|appa
+father (formal)|tantai|taNDri|taMde
+parents|peRROr~appA ammA|tallidaNDrulu|taMde tAyi
+son|makan~magan|koDuku|maga
+daughter|makaL~maga|kUturu|magaLu
+elder brother|aNNan|annayya|aNNa
+younger brother|tampi~tambi|tammuDu|tamma
+elder sister|akkA|akka|akka
+younger sister|taGkacci~taGgacci|cellelu|taGgi
+brothers and sisters|uTanpiRantOr~kUDapporandavaGka|tObuTTuvulu|oDahuTTidavaru
+grandfather|tAttA|tAtayya|ajja
+grandmother|pATTi|ammamma|ajji
+grandmother (father's mother)|pATTi|nAnamma|ajji
+grandson|pEran|manavaDu|mommaga
+granddaughter|pEtti|manavarAlu|mommagaLu
+uncle (mother's brother)|mAmA|mAvayya|mAva
+uncle (father's younger brother)|cittappA~sittappA|bAbAyi|cikkappa
+uncle (father's elder brother)|periyappA|pedanAnna|doDDappa
+aunt (father's sister)|attai~atte|atta|atte
+aunt (mother's younger sister)|citti~sitti|pinni|cikkamma
+aunt (mother's elder sister)|periyammA|peddamma|doDDamma
+husband|kaNavan~vITTukkArar|bharta|gaMDa
+wife|manaivi~poNDATTi|bhArya|heMDati
+husband's or wife's mother|mAmiyAr|attagAru|atte
+son-in-law|marumakan~mAppiLLai|alluDu|aLiya
+daughter-in-law|marumakaL~marumaga|kODalu|sose
+bridegroom|mAppiLLai~mAppiLLe|peLLikoDuku|madumaga
+bride|maNamakaL~poNNu|peLLikUturu|madumagaLu
+family|kuTumpam~kuDumbam|kuTuMbaM|kuTuMba
+relative|contakkArar~sondakkArar|bandhuvu|sambandhi
+relatives|uRavinar~sondakkAraGka|cuTTAlu|neMTaru
+friend|naNpan~fraND|snEhituDu|snEhita
+friend (female)|tOzhi|snEhiturAlu|geLati
+enemy|etiri~ediri|zatruvu|zatru
+neighbour|pakkattu vITTukkArar|poruguvADu|pakkada maneyavaru
+guest|viruntinar~virundALi|atithi|atithi
+wedding|kalyANam|peLLi|maduve
+wedding (formal)|tirumaNam|vivAhaM|vivAha
+birth|piRappu~poRappu|puTTuka|huTTu
+birthday|piRanta nAL~poRanda nAL|puTTinarOju|huTTuhabba
+death|maraNam~sAvu|maraNaM|sAvu
+life|vAzhkkai~vAzhkke|jIvitaM|jIvana
+life, soul|uyir~usuru|prANaM|prANa
+name|peyar~pEru|pEru|hesaru
+age|vayatu~vayasu|vayasu|vayassu
+childhood|ciRu vayatu~sinna vayasu|cinnatanaM|bAlya
+youth (young man)|iLaiJan|yuvakuDu|yuvaka
+young woman|iLam peN|yuvati|yuvati
+old man|kizhavan|musalivADu|muduka
+old woman|kizhavi|musalAviDa|muduki
+stranger|teriyAtavar~teriyAdavaru|teliyani vyakti|aparicita
+leader|talaivar~talaivaru|nAyakuDu|nAyaka
+owner|mutalALi~modalALi|yajamAni|mAlIka
+body|uTampu~oDambu|zarIraM|mai
+body (formal)|uTal~oDal|dEhaM|dEha
+head|talai~tale|tala|tale
+hair|muTi~muDi|juTTu|kUdalu
+face|mukam~mUJji|mukhaM|mukha
+eye|kaN~kaNNu|kannu|kaNNu
+ear|kAtu~kAdu|cevi|kivi
+nose|mUkku|mukku|mUgu
+mouth|vAy~vAyi|nOru|bAyi
+tooth|pal~pallu|pannu|hallu
+tongue|nAkku|nAluka|nAlige
+lip|utaTu~odaDu|pedavi|tuTi
+throat|toNTai~toNDe|gontu|gaMTalu
+neck|kazhuttu|meDa|kuttige
+shoulder|tOL~tOLu|bhujaM|bhuja
+hand, arm|kai~kai|cEyi|kai
+finger|viral~veral|vElu|beraLu
+nail|nakam~nagam|gOru|uguru
+chest|mArpu~mAru|chAtI|ede
+heart|itayam~idayam|guNDe|hxdaya
+stomach, belly|vayiRu~vayaru|kaDupu|hoTTe
+back|mutuku~mudugu|vIpu|bennu
+waist|iTuppu~iDuppu|naDumu|soMTa
+leg, foot|kAl~kAlu|kAlu|kAlu
+foot|pAtam~pAdam|pAdaM|pAda
+knee|muzhaGkAl~moTTi|mOkAlu|moNakAlu
+skin|tOl~tOlu|carmaM|carma
+bone|elumpu~elumbu|emuka|mULe
+blood|irattam~rattam|raktaM|rakta
+brain|mULai~mULe|medaDu|miduLu
+moustache|mIcai~mIse|mIsaM|mIse
+beard|tATi~tADi|gaDDaM|gaDDa
+cheek|kannam|buGga|kenne
+forehead|neRRi~netti|nuduru|haNe
+voice|kural~koral|gontu|dhvani
+sweat|viyarvai~vErve|cemaTa|bevaru
+tear|kaNNIr|kannIru|kaNNIru
+breath|mUccu|Upiri|usiru
+health|ArOkkiyam|ArOgyaM|ArOgya
+illness, disease|nOy~nOyi|rOgaM|kAyile
+fever|kAyccal|jvaraM|jvara
+cold (illness)|jalatOSam~jaladOSam|jalubu|negaDi
+cough|irumal|daggu|kemmu
+pain|vali|noppi|nOvu
+headache|talaivali~talevali|talanoppi|talenOvu
+wound, injury|kAyam|gAyaM|gAya
+medicine|maruntu~marundu|mandu|auSadha
+tablet, pill|mAttirai~mAttire|mAtra|mAtre
+doctor|maruttuvar~DAkTar|vaidyuDu|vaidya
+doctor (casual)|TAkTar~DAkTar|DAkTar|DAkTar
+hospital|maruttuvamanai~Aspattiri|Asupatri|Aspatre
+nurse|nars~narsu|narsu|nars
+patient|nOyALi|rOgi|rOgi
+accident|vipattu~vibattu|pramAdaM|apaghAta
+sleep|tUkkam|nidra|nidde
+dream|kanavu|kala|kanasu
+house, home|vITu~vIDu|illu|mane
+room|aRai~rUm|gadi|kONe
+kitchen|camaiyalaRai~samaiyal rUm|vaMTagadi|aDugemane
+bedroom|paTukkaiyaRai~paDukkai rUm|paDakagadi|malaguva kONe
+bathroom|kuLiyalaRai~bAtrUm|snAnAlagadi|snAnada mane
+toilet|kazhippaRai~TAyleT|marugudoDDi|zaucAlaya
+door|katavu~kadavu|talupu|bAgilu
+window|jannal|kiTikI|kiTaki
+wall|cuvar~sevuru|gODa|gODe
+floor, ground|tarai~tare|nEla|nela
+roof|kUrai~kUre|paikappu|chAvaNi
+floor (storey)|mATi~mADi|antastu|mahaDi
+stairs, step|paTi~paDi|meTlu|meTTilu
+key|cAvi~sAvi|tALaM cevi|kIli kai
+key (casual)|cAvi~sAvi|kI|cAvi
+lock|pUTTu|tALaM|bIga
+gate|vAcal~vAsal|gETu|gETu
+corner|mUlai~mUle|mUla|mUle
+courtyard, outside the house|muRRam~muttam|vAkili|aGgaLa
+garden|tOTTam|tOTa|tOTa
+well|kiNaRu~keNaru|bAvi|bAvi
+table|mEcai~mEse|balla|mEju
+table (casual)|TEpiL~TEbiL|TEbul|TEbal
+chair|nARkAli~sEr|kurcI|kurci
+bed|paTukkai~paDukke|mancaM|hAsige
+bed (cot)|kaTTil|paDaka|maMca
+mat|pAy~pAyi|cApa|cApe
+pillow|talaiyaNai~talegANi|diNDu|diMbu
+blanket|pOrvai~pOrve|duppaTi|hodike
+cupboard|alamAri~bIrO|bIruvA|kapATu
+shelf|alamAri|alamara|kapATu
+mirror|kaNNATi~kaNNADi|addaM|kannaDi
+lamp|viLakku|dIpaM|dIpa
+light (electric)|laiT~laiTTu|laiT|laiTu
+fan|minviciRi~fEn|phyAn|phyAn
+clock, watch|kaTikAram~kaDiyAram|gaDiyAraM|gaDiyAra
+bag|pai~pai|saMci|cIla
+box|peTTi|peTTe|peTTige
+bucket|vALi|bakeT|bakeTTu
+broom|tuTaippam~toDappam|cIpuru|porake
+soap|cOppu~sOppu|sabbu|sAbUnu
+towel|tuNTu~tuNDu|tuvvAlu|TavAlu
+rubbish|kuppai~kuppe|cetta|kasa
+thing, object|poruL|vastuvu|vastu
+things, stuff|cAmAn~sAmAn|sAmAnu|sAmAnu
+umbrella|kuTai~kuDe|goDugu|chatri
+rope|kayiRu~kayaru|tADu|hagga
+needle|Uci~Usi|sUdi|sUji
+thread|nUl~nUlu|dAraM|dAra
+scissors|kattarikkOl~kattirikkOl|kattera|kattari
+hammer|cuttiyal~suttiyal|sutti|suttige
+nail (metal)|ANi|mEku|moLe
+tool|karuvi|panimuTTu|upakaraNa
+machine|iyantiram~meSin|yantraM|yantra
+food|cAppATu~sAppADu|bhOjanaM|UTa
+food (formal)|uNavu|AhAraM|AhAra
+meal, lunch|matiya cAppATu~madiya sAppADu|madhyAhna bhOjanaM|madhyAhnada UTa
+breakfast|kAlai uNavu~Tippan|Tiphin|tiMDi
+dinner|iravu cAppATu~rAttiri sAppADu|rAtri bhOjanaM|rAtri UTa
+snack|palakAram~norukku|cirutiNDi|tiMDi
+cooked rice|cORu~sOru|annaM|anna
+rice (uncooked)|arici~arisi|biyyaM|akki
+water|taNNIr~taNNi|nILLu|nIru
+drinking water|kuTiwIr~kuDi taNNi|tAgunIru|kuDiyuva nIru
+hot water|cuTutaNNIr~suDutaNNi|vEDi nILLu|bisi nIru
+milk|pAl~pAlu|pAlu|hAlu
+tea|tEnIr~TI|TI|TI
+coffee|kApi~kAppi|kAphI|kAphi
+curd, yoghurt|tayir~tayiru|perugu|mosaru
+buttermilk|mOr~mOru|majjiga|majjige
+butter|veNNey~veNNe|venna|beNNe
+ghee|ney~neyyi|neyyi|tuppa
+oil|eNNey~eNNe|nUne|eNNe
+salt|uppu|uppu|uppu
+sugar|carkkarai~sakkare|cakkera|sakkare
+jaggery|vellam|bellaM|bella
+chilli|miLakAy~moLagA|mirapakAya|meNasinakAyi
+pepper|miLaku~moLagu|miriyAlu|meNasu
+turmeric|maJcaL~maJja|pasupu|arizina
+curry, gravy|kuzhampu~kozhambu|kUra|sAru
+vegetable side dish|kUTTu|kUra|palya
+lentils, dal|paruppu|pappu|bELe
+sambar|cAmpAr~sAmbAr|sAmbAru|sAMbAru
+chutney|caTni~caTni|paccaDi|caTni
+pickle|URukAy~URugA|UragAya|uppinakAyi
+bread|roTTi|roTTe|roTTi
+wheat|kOtumai~kOdume|gOdhuma|gOdhi
+flour|mAvu|piNDi|hiTTu
+egg|muTTai~muTTe|guDDu|moTTe
+fish|mIn~mInu|cEpa|mInu
+meat|iRaicci~kari|mAMsaM|mAMsa
+chicken|kOzhi|kODi|kOLi
+mutton|ATTiRaicci~maTTan|maTan|maTan
+vegetable|kAykaRi~kAykari|kUragAya|tarakAri
+fruit|pazham|paNDu|haNNu
+onion|veGkAyam|ullipAya|IruLLi
+garlic|pUNTu~pUNDu|vellulli|beLLuLLi
+ginger|iJci~iJji|allaM|zuMThi
+tomato|takkALi|TamATA|TomeTo
+potato|uruLaikkizhaGku~uruLakkezhaGgu|baGgALAdumpa|AlUgaDDe
+aubergine, brinjal|kattirikkAy~kattirikkA|vaGkAya|badanekAyi
+okra, lady's finger|veNTaikkAy~veNDakkA|beNDakAya|beMDekAyi
+drumstick|muruGkaikkAy~muruGgakkA|munagakAya|nuggekAyi
+pumpkin|pUcaNikkAy~pUsaNikkA|gummaDikAya|kumbaLakAyi
+cucumber|veLLarikkAy~veLLarikkA|dOsakAya|sautekAyi
+carrot|kEraT|kyAreT|kyAraT
+greens, spinach|kIrai~kIre|AkukUra|soppu
+curry leaf|kaRivEppilai~karuvEppile|karivEpAku|karibEvu
+coriander leaf|kottamalli|kottimIra|kottaMbari soppu
+mango|mAmpazham~mAmbazham|mAmiDipaNDu|mAvina haNNu
+banana|vAzhaippazham~vAzhappazham|araTipaNDu|bALehaNNu
+coconut|tEGkAy~tEGgA|kobbarikAya|teGginakAyi
+jackfruit|palAppazham|panasapaNDu|halasina haNNu
+lemon|elumiccai~elumicce|nimmakAya|niMbehaNNu
+orange|AraJcu~AraJju|nAriMja|kittaLe
+grape|tirATcai~tirATce|drAkSa|drAkSi
+apple|AppiL|yApil|sEbu
+guava|koyyAppazham|jAmapaNDu|sIbe haNNu
+sweet, dessert|inippu~svIT|miThAyi|sihi tiMDi
+cake|kEk|kEk|kEk
+honey|tEn~tEnu|tEne|jEnu
+taste|cuvai~TEsT|ruci|ruci
+smell|vAcanai~vAsane|vAsana|vAsane
+hunger|paci~pasi|Akali|hasivu
+thirst|tAkam|dAhaM|bAyArike
+plate|taTTu|paLLeM|taTTe
+glass, tumbler|TamLar|gAju glAsu|lOTa
+cup|kOppai~kap|kappu|kappu
+spoon|karaNTi~karaNDi|ceMcA|camaca
+knife|katti|katti|cAku
+pot|pAnai~pAne|kuNDa|maDike
+vessel, dish|pAttiram|ginne|pAtre
+bottle|pATTil|sIsA|bATali
+stove|aTuppu~aDuppu|poyyi|ole
+firewood|viRaku~veRagu|kaTTelu|saude
+hotel, restaurant|uNavakam~hOTTal|hOTal|hOTel
+shop|kaTai~kaDe|koTTu|aMgaDi
+shop (casual)|kaTai~kaDe|dukANaM|aMgaDi
+market|cantai~mArkeT|bajAru|mArukaTTe

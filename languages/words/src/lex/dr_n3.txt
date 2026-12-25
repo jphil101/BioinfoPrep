@@ -1,0 +1,193 @@
+#noun
+work, job|vElai~vEle|pani|kelasa
+job, employment|vElai~vEle|udyOgaM|udyOga
+profession, trade|tozhil|vxtti|vxtti
+business|viyApAram~bisnas|vyApAraM|vyApAra
+company|niRuvanam~kampeni|kaMpenI|kaMpani
+office worker, clerk|Uzhiyar|udyOgi|naukara
+worker, labourer|tozhilALi|kArmikuDu|kArmika
+labourer (daily wage)|kUliyAL|kUlI|kUli
+teacher|Aciriyar~vAttiyAr|upAdhyAyuDu|zikSaka
+teacher (casual)|TIccar|TIcar|TIcar
+student|mANavan|vidyArthi|vidyArthi
+student (female)|mANavi|vidyArthini|vidyArthini
+engineer|poRiyALar~iJjinIyar|iMjanIr|iMjiniyar
+lawyer|vazhakkaRiJar~vakkIl|nyAyavAdi|vakIla
+judge|nItipati|nyAyamUrti|nyAyAdhIza
+policeman|kAvalar~pOlIskArar|pOlIsu|polIs
+soldier|cippAy~rANuva vIrar|sainikuDu|sainika
+army|rANuvam|sainyaM|sainya
+driver (own words)|OTTunar~Draivar|Draivar|cAlaka
+shopkeeper|kaTaikkArar~kaDekkArar|dukANadAruDu|aMgaDiyavanu
+merchant|viyApAri|vyApAri|vyApAri
+cook|camaiyalkArar~samaiyalkArar|vaMTavADu|aDugeyavanu
+tailor|taiyalkArar~Teylar|darjI|darji
+barber|muTi veTTupavar|maMgali|kSaurika
+carpenter|taccar|vaDraMgi|baDagi
+servant, helper|vElaikkArar~vElakkArar|panivADu|kelasadavanu
+maid|vElaikkAri~vElakkAri|panimaniSi|kelasadavaLu
+fisherman|mInavar|jAlari|mInugAra
+actor|naTikar|naTuDu|naTa
+actress|naTikai|naTi|naTi
+singer|pATakar~pADagar|gAyakuDu|gAyaka
+writer|ezhuttALar|racayita|lEkhaka
+poet|kaviJar|kavi|kavi
+artist|kalaiJar|kaLAkAruDu|kalAvida
+scientist|viJJAni|zAstravEtta|vijJAni
+journalist|pattirikaiyALar|vilEkari|patrakarta
+player|vIrar|ATagADu|ATagAra
+director|iyakkunar~DairekTar|darzakuDu|nirdEzaka
+manager|mElALar~mAnEjar|mEnEjar|vyavasthApaka
+officer|atikAri|adhikAri|adhikAri
+minister|amaiccar~mandiri|maMtri|maMtri
+chief minister|mutalamaiccar~sIem|mukhyamaMtri|mukhyamaMtri
+prime minister|piratamar|pradhAnamaMtri|pradhAni
+president|janAtipati|rASTrapati|rASTrapati
+president, chairman|talaivar|adhyakSuDu|adhyakSa
+king|rAjA|rAju|rAja
+queen|rANi|rANi|rANi
+hero|katAwAyakan~hIrO|hIrO|nAyaka
+thief|tiruTan~tiruDan|doMga|kaLLa
+murderer|kolaikAran|haMtakuDu|kolegAra
+money|paNam~kAsu|Dabbu|haNa
+rupee|rUpAy~rUbA|rUpAyi|rUpAyi
+coin|nANayam|nANeM|nANya
+change (small money)|cillaRai~sillare|cillara|cillare
+price|vilai~vele|dhara|bele
+salary|campaLam~sambaLam|jItaM|saMbaLa
+rent|vATakai~vADage|adde|bADige
+debt, loan|kaTan~kaDan|appu|sAla
+interest (on a loan)|vaTTi|vaDDI|baDDi
+tax|vari|pannu|terige
+bill|racItu~bil|billu|billu
+account|kaNakku|khAtA|khAte
+profit|lApam~lAbam|lAbhaM|lAbha
+loss|naSTam|naSTaM|naSTa
+expense|celavu~selavu|kharcu|kharcu
+poverty|vaRumai|pEdarikaM|baDatana
+property|cottu~sottu|Asti|Asti
+gift|paricu~kipT|bahumati|uDugore
+help|utavi~odavi|sahAyaM|sahAya
+offer, discount|taLLupaTi|taggiMpu|riyAyiti
+education|kalvi~paDippu|vidya|zikSaNa
+studies|paTippu~paDippu|caduvu|Odu
+class|vakuppu~kiLAs|taragati|taragati
+lesson|pATam|pAThaM|pATha
+exam|tErvu~parITce|parIkSa|parIkSe
+question|kELvi|prazna|prazne
+answer|patil~badil|samAdhAnaM|uttara
+answer (formal)|viTai|javAbu|uttara
+mark (in an exam)|matippeN~mArk|mArk|aMka
+homework|vITTuppATam~hOmvark|hOMvark|manegelasa
+book|puttakam~pustakam|pustakaM|pustaka
+notebook|nOTTu~nOTTu|nOTbuk|nOTbuk
+pen|pEnA|pen|pen
+pencil|peWcil~pensil|pensil|pensil
+page|pakkam|pEjI|puTa
+letter (of the alphabet)|ezhuttu|akSaraM|akSara
+word|vArttai~vArtte|padaM|pada
+word (what someone says)|pEccu|mATa|mAtu
+sentence|vAkkiyam|vAkyaM|vAkya
+language|mozhi~pAse|bhASa|bhASe
+Tamil|tamizh|tamiLaM|tamiLu
+Telugu|teluGku|telugu|telugu
+Kannada|kannaTam~kannaDam|kannaDaM|kannaDa
+Malayalam|malaiyALam|malayALaM|malayALaM
+Hindi|inti~hindi|hiMdI|hiMdi
+English|AGkilam~iGglIS|iMglIS|iMglIS
+India|intiyA~indiyA|bhAratadEzaM|bhArata
+India (casual)|intiyA~indiyA|iMDiyA|iMDiyA
+meaning|arttam|arthaM|artha
+story|katai~kade|katha|kathe
+poem|kavitai~kavide|kavita|kavite
+song|pATTu|pATa|hADu
+song (literary)|pATal|gItaM|gIte
+music|icai~miyUsik|saMgItaM|saMgIta
+dance|naTanam~DAns|nATyaM|nxtya
+film|paTam~paDam|sinimA|sinimA
+film (formal)|tiraippaTam|citraM|calanacitra
+picture|paTam~paDam|bomma|citra
+photo|pukaippaTam~pOTTO|phOTO|phOTO
+drama, play|nATakam~nADagam|nATakaM|nATaka
+game|viLaiyATTu~veLayATTu|ATa|ATa
+sport|viLaiyATTu~veLayATTu|krIDa|krIDe
+ball|pantu|baMti|ceMDu
+cricket|kirikkeT|krikeT|krikeT
+toy, doll|pommai~bomme|bomma|goMbe
+prize|paricu~parisu|bahumati|bahumAna
+news|ceyti~niyUs|vArta|suddi
+news, message|takaval|samAcAraM|samAcAra
+newspaper|ceytittAL~pEppar|vArtApatrika|patrike
+magazine|pattirikai~pattirige|patrika|niyatakAlike
+television|tolaikkATci~TIvi|TIvI|TIvi
+radio|vAnoli~rETiyO|rEDiyO|rEDiyO
+telephone|tolaipEci~pOn|phOnu|phOnu
+mobile phone|kaipEci~sel|mobail|mobail
+computer|kaNini~kampyUTTar|kaMpyUTar|gaNakayaMtra
+computer (casual)|kampyUTTar|kaMpyUTar|kaMpyUTar
+internet|iNaiyam~iNTarneT|iMTarneT|aMtarjAla
+number (phone)|nampar~nambar|nambar|nambar
+letter (mail)|kaTitam~leTTar|uttaraM|patra
+post, mail|tapAl~tabAl|pOsTu|aMce
+electricity|miWcAram~karaNT|vidyuttu|vidyut
+electricity (casual)|karaNT|kareMT|kareMTu
+camera|kEmarA|kemerA|kyAmerA
+video|kANoLi~vITiyO|vIDiyO|vIDiyO
+government|aracu~arasAGgam|prabhutvaM|sarkAra
+politics|araciyal~arasiyal|rAjakIyAlu|rAjakIya
+party (political)|kaTci|pArTI|pakSa
+election|tErtal~elekSan|ennikalu|cunAvaNe
+vote|vAkku~OTTu|OTu|mata
+law|caTTam~saTTam|caTTaM|kAnUnu
+rule|viti~rUl|niyamaM|niyama
+right (entitlement)|urimai~urime|hakku|hakku
+power, authority|atikAram~adigAram|adhikAraM|adhikAra
+justice|nIti|nyAyaM|nyAya
+crime|kuRRam|nEraM|aparAdha
+murder|kolai~kole|hatya|kole
+theft|tiruTTu|doMgatanaM|kaLLatana
+punishment|taNTanai~daNDane|zikSa|zikSe
+case (in court)|vazhakku~kEsu|kEsu|mokaddame
+witness|cATci~sATci|sAkSi|sAkSi
+proof|AtAram~AdAram|rujuvu|purAve
+war|pOr~saNDe|yuddhaM|yuddha
+fight, quarrel|caNTai~saNDe|goDava|jagaLa
+peace|camAtAnam|zAMti|zAMti
+weapon|Ayutam|AyudhaM|Ayudha
+gun|tuppAkki|tupAki|baMdUku
+bullet|kuNTu|tUTA|guMDu
+sword|vAL~vALu|katti|katti
+bomb|kuNTu~guNDu|bAMbu|bAMbu
+security, protection|pAtukAppu~pAdugAppu|bhadrata|bhadrate
+danger|Apattu|pramAdaM|apAya
+god|kaTavuL~kaDavuL|dEvuDu|dEvaru
+god (casual)|cAmi~sAmi|dEvuDu|dEvaru
+goddess|tEvi|dEvata|dEvate
+worship, puja|pUjai~pUje|pUja|pUje
+prayer|pirArttanai|prArthana|prArthane
+priest|pUcAri~pUsAri|pUjAri|arcaka
+religion|matam~madam|mataM|dharma
+devotion|pakti~bakti|bhakti|bhakti
+soul|AnmA|Atma|Atma
+heaven|corkkam~sorgam|svargaM|svarga
+hell|narakam~naragam|narakaM|naraka
+ghost|pEy~pEyi|deyyaM|devva
+demon|acuran|rAkSasuDu|rAkSasa
+sin|pAvam~pAvam|pApaM|pApa
+merit, good deed|puNNiyam|puNyaM|puNya
+luck|atirSTam~adirSTam|adxSTaM|adxSTa
+fate|viti~vidi|vidhi|vidhi
+custom, habit|pazhakkam|alavATu|abhyAsa
+tradition|pArampariyam|saMpradAyaM|saMpradAya
+culture|kalAccAram|saMskxti|saMskxti
+art|kalai|kaLa|kale
+history|varalARu|caritra|itihAsa
+science|aRiviyal|vijJAnaM|vijJAna
+knowledge|aRivu|jJAnaM|jJAna
+mathematics|kaNitam~kaNakku|gaNitaM|gaNita
+technology|tozhilwuTpam|sAGkEtikata|taMtrajJAna
+caste|cAti~jAdi|kulaM|jAti
+society|camUkam~samUgam|samAjaM|samAja
+nation|tEcam|jAti|rASTra
+population|makkaLtokai|janAbhA|janasaMkhye
+marriage hall|kalyANa maNTapam|peLLi maMDapaM|kalyANa maMTapa

@@ -1,0 +1,105 @@
+#verb
+to exist, there is (formal)|uLLatu|-|-
+to take place (formal)|nikazh.nikazhnt.n|-|-
+to say, to state (formal)|kURu.kURin|teluputAnu,telipAnu,telupa|-
+to speak of, to mention|kuRippiTu.kuRippiTT|prastAvistAnu,prastAvincAnu,prastAvinca|prastApisu,prastApiside
+to love, to care for|nEci.nEcitt.s|-|-
+to seat, to make sit|uTkAra vai.uTkAra vaitt.s|kUrcObeDatAnu,kUrcObeTTAnu,kUrcObeTTa|kUrisu,kUriside
+to run (a machine), to operate|iyakku.iyakkin|naDuputAnu,naDipAnu,naDapa|calAyisu,calAyiside
+to set up, to form|amai.amaitt.s|ErpATu cEstAnu,ErpATu cEzAnu,ErpATu cEya|racisu,raciside
+to obtain, to reach|aTai.aTaint|cErutAnu,cErAnu,cEra|hoMdu,hoMdide
+to approach|aNuku.aNukin|samIpistAnu,samIpincAnu,samIpinca|samIpisu,samIpiside
+to provide, to supply|vazhaGku.vazhaGkin|andistAnu,andincAnu,andinca|odagisu,odagiside
+to include|uTpaTuttu.uTpaTuttin|cErcukuNTAnu,cErcukunnAnu,cErcukOva|oLagoLLu,oLagoMDe
+to consider|karutu.karutin|parigaNistAnu,parigaNincAnu,parigaNinca|parigaNisu,parigaNiside
+to intend, to plan to|uttEci.uttEcitt.s|uddEzistAnu,uddEzincAnu,uddEzinca|uddEzisu,uddEziside
+to insist|valiyuRuttu.valiyuRuttin|paTTubaDatAnu,paTTubaDDAnu,paTTubaDa|ottAyisu,ottAyiside
+to force|kaTTAyappaTuttu.kaTTAyappaTuttin|balavantaM cEstAnu,balavantaM cEzAnu,balavantaM cEya|balavaMta mADu,balavaMta mADide
+to be stubborn|aTam piTi.aTam piTitt.s|monDi cEstAnu,monDi cEzAnu,monDi cEya|haTha mADu,haTha mADide
+to suffer|avatippaTu.avatippaTT|bAdhapaDatAnu,bAdhapaDDAnu,bAdhapaDa|kaSTapaDu,kaSTapaTTe
+to work hard, to struggle|kaSTappaTu.kaSTappaTT|kaSTapaDatAnu,kaSTapaDDAnu,kaSTapaDa|kaSTapaDu,kaSTapaTTe
+to endure, to put up with|poRuttuk koL.poRuttuk koNT|bharistAnu,bharincAnu,bharinca|sahisu,sahiside
+to be patient, to bear|cakittuk koL.cakittuk koNT|OrcukuNTAnu,OrcukunnAnu,OrcukOva|tALu,tALide
+to comfort oneself, to settle down|aTaGku.aTaGkin|taggutAnu,taggAnu,tagga|zAMtavAgu,zAMtavAde
+to control|kaTTuppaTuttu.kaTTuppaTuttin|niyantristAnu,niyantrincAnu,niyantrinca|niyaMtrisu,niyaMtriside
+to order around, to drive (cattle)|OTTu.OTTin|tOlutAnu,tOlAnu,tOla|hoDe,hoDede
+to be shocked|atircci aTai.atircci aTaint|dibhrAnti cendutAnu,dibhrAnti cendAnu,dibhrAnti cenda|gAbariyAgu,gAbariyAde
+to be confused|kuzhampu.kuzhampin|kangAru paDatAnu,kangAru paDDAnu,kangAru paDa|goMdalagoLLu,goMdalagoMDe
+to mix up, to confuse|kuzhappu.kuzhappin|tArumAru cEstAnu,tArumAru cEzAnu,tArumAru cEya|galibili mADu,galibili mADide
+to spoil someone, to pamper|cellam koTu.cellam koTutt.s|gArAbaM cEstAnu,gArAbaM cEzAnu,gArAbaM cEya|muddu mADu,muddu mADide
+to feed|UTTu.UTTin|tinipistAnu,tinipincAnu,tinipinca|tinnisu,tinniside
+to make sleep|tUGka vai.tUGka vaitt.s|nidrapuccutAnu,nidrapuccAnu,nidrapucca|malagisu,malagiside
+to bathe someone|kuLippATTu.kuLippATTin|snAnaM cEyistAnu,snAnaM cEyincAnu,snAnaM cEyinca|snAna mADisu,snAna mADiside
+to ripen|pazhu.pazhutt.sn|paNDutundi,paNDindi,paNDa|haNNAgu,haNNAyitu.n
+to decay, to rot|azhuku.azhukin.n|kuLLipOtundi,kuLLipOyindi,kuLLipOva|koLe,koLeyitu.n
+to freeze|uRai.uRaint.n|gaDDakaDutundi,gaDDakaTTindi,gaDDakaTTa|heppugaTTu,heppugaTTitu.n
+to leak|ozhuku.ozhukin.n|kArutundi,kArindi,kAra|sOru,sOritu.n
+to roll|uruL.uruNT|dorlutAnu,dorlAnu,dorla|uruLu,uruLide
+to swing|UcalATu.UcalATin|UgutAnu,UgAnu,Uga|tUgADu,tUgADide
+to knock|taTTu.taTTin|taDatAnu,taTTAnu,taTTa|taTTu,taTTide
+to ring (a bell)|aTi.aTitt.sn|mOgutundi,mOgindi,mOga|bArisu,bAriside
+to blow|Utu.Utin|UdutAnu,UdAnu,Uda|Udu,Udide
+to blow (wind)|vIcu.vIcin.n|vIstundi,vIcindi,vIca|bIsu,bIsitu.n
+to suck|uRiJcu.uRiJcin|pIlustAnu,pIlcAnu,pIlca|hIru,hIride
+to lick|nakku.nakkin|nAkutAnu,nAkAnu,nAka|nekku,nekkide
+to pinch|kiLLu.kiLLin|gillutAnu,gillAnu,gilla|civuTu,civuTide
+to tickle|-|cakkiligilipeDatAnu,cakkiligilipeTTAnu,cakkiligilipeTTa|kacaguLi iDu,kacaguLi iTTe
+to prick, to stab|kuttu.kuttin|poDustAnu,poDicAnu,poDava|cuccu,cuccide
+to bury|putai.putaitt.s|pAtipeDatAnu,pAtipeTTAnu,pAtipeTTa|hULu,hULide
+to surround oneself, to cover|mUTu.mUTin|kapputAnu,kappAnu,kappa|hoccu,hoccide
+to spread out, to lay|viri.viritt.s|parustAnu,paricAnu,parava|hAsu,hAside
+to collect, to gather|cEkari.cEkaritt.s|sEkaristAnu,sEkarincAnu,sEkarinca|saMgrahisu,saMgrahiside
+to gather, to assemble|kUTu.kUTin|gumigUDatAnu,gumigUDAnu,gumigUDa|sEru,sEride
+to load|ERRu.ERRin|ekkistAnu,ekkincAnu,ekkinca|hErisu,hEriside
+to unload, to lower|iRakku.iRakkin|dincutAnu,dincAnu,dinca|iLisu,iLiside
+to waste|vINAkku.vINAkkin|vxthA cEstAnu,vxthA cEzAnu,vxthA cEya|vyartha mADu,vyartha mADide
+to bargain|pEram pEcu.pEram pEcin|bEramADatAnu,bEramADAnu,bEramADa|caukAsi mADu,caukAsi mADide
+to queue|varicaiyil nil.varicaiyil ninR.s|varusalO nilabaDatAnu,varusalO nilabaDDAnu,varusalO nilabaDa|sAlinalli nillu,sAlinalli niMte
+to celebrate a birthday, to congratulate|vAzhttu.vAzhttin|abhinandistAnu,abhinandincAnu,abhinandinca|abhinaMdisu,abhinaMdiside
+to go for a walk|naTakka pO.naTakka pOn|vAkiMgki veLtAnu,vAkiMgki veLLAnu,vAkiMgki veLLa|vAkiMg hOgu,vAkiMg hOde
+to go home|vITTukkup pO.vITTukkup pOn|iMTiki veLtAnu,iMTiki veLLAnu,iMTiki veLLa|manege hOgu,manege hOde
+to come back home|vITTukku vA.vITTukku vant|iMTiki vastAnu,iMTiki vaccAnu,iMTiki rA|manege baru,manege baMde
+to fall asleep|tUGkip pO.tUGkip pOn|nidrapOtAnu,nidrapOyAnu,nidrapOva|nidde mADu,nidde mADide
+to fall in love|kAtalil vizhu.kAtalil vizhunt|prEmalO paDatAnu,prEmalO paDDAnu,prEmalO paDa|prItiyalli bILu,prItiyalli bidde
+to divorce|vivAkarattu cey.vivAkarattu ceyt|viDAkulu tIsukuNTAnu,viDAkulu tIsukunnAnu,viDAkulu tIsukOva|vicchEdana koDu,vicchEdana koTTe
+to migrate, to move house|kuTi pO.kuTi pOn|illu mAratAnu,illu mArAnu,illu mAra|mane badalAyisu,mane badalAyiside
+to fail (an exam)|tOlvi aTai.tOlvi aTaint|phEl avutAnu,phEl ayyAnu,phEl avva|phEl Agu,phEl Ade
+to pass (an exam)|tErcci peRu.tErcci peRR|pAs avutAnu,pAs ayyAnu,pAs avva|pAs Agu,pAs Ade
+#adverb
+currently (formal)|taRpOtu|prastutaM|prastuta
+especially|kuRippAka~kuRippA|mukhyaMgA|vizESavAgi
+until now|ituvarai~iduvaraikkum|ippaTivaraku|iduvarege
+from now on|ini~inimE|ikapai|innu muMde
+recently|aNmaiyil~reseNTA|iTIvala|ittIcege
+daily|tinamum|rOjU|dinAlU
+every year|varuTAvaruTam|prati saMvatsaraM|prati varSa
+the other day, back then|anRu~annikki|A rOju|aMdu
+tonight|inRiravu~innikki naiT|I rAtri|ivattu rAtri
+this morning|inRu kAlai~innikki kAlele|I udayaM|ivattu beLigge
+last night|nERRiravu~nEttu naiT|ninna rAtri|ninne rAtri
+next year|aTutta varuTam~aDutta varusam|vaccE saMvatsaraM|muMdina varSa
+last year|pOna varuTam~pOna varusam|gata saMvatsaraM|kaLeda varSa
+next week|aTutta vAram~aDutta vAram|vaccE vAraM|muMdina vAra
+within a short time|konca nErattil~koJja nErattula|koMta sEpaTlO|svalpa hottinalli
+at the same time|orE nErattil~orE nErattula|okE samayaMlO|oMdE samayadalli
+at least|kuRaintatu~korancadu|kanIsaM|kaniSTha
+at most|atikapaTcam|gariSThaMgA|gariSTha
+wholly, completely|muzhuvatum|pUrtigA|pUrtiyAgi
+greatly, heavily|mikavum|bhArIgA|bhAri
+loudly|cattamAka~sattamA|biggaragA|jOrAgi
+softly, quietly|metuvAka~meduvA|mellagA|mellage
+easily|eLitAka~IsiyA|sulabhaMgA|sulabhavAgi
+clearly|teLivAka~teLivA|spaSTaMgA|spaSTavAgi
+secretly|rakaciyamAka~ragasiyamA|rahasyaMgA|guTTAgi
+happily|cantOSamAka~sandOSamA|saMtOSaMgA|saMtOSavAgi
+carefully|kavanamAka~kavanamA|jAgrattagA|eccarikeyiMda
+usually, naturally|iyalpAka~iyalbA|sahajaMgA|sahajavAgi
+unfortunately|turatirSTavacamAka|duradxSTavazAttu|duradxSTavazAt
+luckily|nalla vELai~nalla vELe|adxSTavazAttu|adxSTavazAt
+in fact|uNmaiyil~uNmaiyile|vAstavAniki|vAstavavAgi
+only, just that|atuvum|kEvalaM|kEvala
+one more, another|innoru|iMkoka|innoMdu
+one more time|innoru muRai~innoru taDave|iMkOsAri|innoMdu sala
+one by one|ovvonRAka~oNNoNNA|okkokkaTigA|oMdoMdAgi
+more than|ataviTa atikam|kaMTE ekkuva|giMta heccu
+a bit, slightly|konca koncam|koddigA|svalpa svalpa
