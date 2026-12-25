@@ -1,0 +1,1103 @@
+{
+"ta": {
+"title": "Tamil endings, written and spoken",
+"intro": "Tamil adds small pieces to the end of a word where English puts separate words in front. The same few pieces work on every noun and every verb. People write one form and say a shorter one, so both are here, next to the Malayalam you already use.",
+"tables": [
+{
+"name": "On a noun",
+"note": "Two examples: vīḍu (house) and naṇban (friend).",
+"cols": [
+"Meaning",
+"Written",
+"Spoken",
+"Malayalam"
+],
+"rows": [
+[
+"the house (as object)",
+"வீட்டை (vīṭṭai)",
+"வீட்டெ (vīṭṭe)",
+"വീടിനെ, -e"
+],
+[
+"to the house",
+"வீட்டுக்கு (vīṭṭukku)",
+"வீட்டுக்கு (vīṭṭukku)",
+"വീട്ടിലേക്ക്; -kku in എനിക്ക്"
+],
+[
+"in the house",
+"வீட்டில் (vīṭṭil)",
+"வீட்டுல (vīṭṭula)",
+"വീട്ടിൽ"
+],
+[
+"from the house",
+"வீட்டிலிருந்து (vīṭṭilirundu)",
+"வீட்டுலெருந்து (vīṭṭulerundu)",
+"വീട്ടിൽനിന്ന്"
+],
+[
+"with the friend",
+"நண்பனுடன் (naṇbanuḍan)",
+"நண்பன் கூட (naṇban kūḍa)",
+"കൂട്ടുകാരന്റെ കൂടെ"
+],
+[
+"the friend's",
+"நண்பனுடைய (naṇbanuḍaiya)",
+"நண்பனோட (naṇbanōḍa)",
+"കൂട്ടുകാരന്റെ"
+],
+[
+"with a knife (tool)",
+"கத்தியால் (kattiyāl)",
+"கத்தியால (kattiyāla)",
+"കത്തികൊണ്ട്"
+],
+[
+"houses",
+"வீடுகள் (vīḍugaḷ)",
+"வீடுங்க (vīḍunga)",
+"വീടുകൾ"
+],
+[
+"the house too",
+"வீடும் (vīḍum)",
+"வீடும் (vīḍum)",
+"വീടും"
+],
+[
+"the house?",
+"வீடா (vīḍā)",
+"வீடா (vīḍā)",
+"വീടോ?"
+]
+]
+},
+{
+"name": "Who is doing it",
+"note": "sey (to do), now. Malayalam uses one verb form for everyone; Tamil changes the last piece. The past and the future take the same last pieces.",
+"cols": [
+"Who",
+"Written",
+"Spoken"
+],
+"rows": [
+[
+"I",
+"செய்கிறேன் (seygiṟēn)",
+"செய்றேன் (seyṟēn)"
+],
+[
+"we",
+"செய்கிறோம் (seygiṟōm)",
+"செய்றோம் (seyṟōm)"
+],
+[
+"you (friend, child)",
+"செய்கிறாய் (seygiṟāy)",
+"செய்றெ (seyṟe)"
+],
+[
+"you (polite)",
+"செய்கிறீர்கள் (seygiṟīrgaḷ)",
+"செய்றீங்க (seyṟīnga)"
+],
+[
+"he",
+"செய்கிறான் (seygiṟān)",
+"செய்றான் (seyṟān)"
+],
+[
+"she",
+"செய்கிறாள் (seygiṟāḷ)",
+"செய்றா (seyṟā)"
+],
+[
+"he (polite)",
+"செய்கிறார் (seygiṟār)",
+"செய்றாரு (seyṟāru)"
+],
+[
+"she (polite), they",
+"செய்கிறார்கள் (seygiṟārgaḷ)",
+"செய்றாங்க (seyṟānga)"
+],
+[
+"it",
+"செய்கிறது (seygiṟadu)",
+"செய்யுது (seyyudu)"
+]
+]
+},
+{
+"name": "When, and how you mean it",
+"note": "",
+"cols": [
+"Meaning",
+"Written",
+"Spoken"
+],
+"rows": [
+[
+"I do, I am doing",
+"செய்கிறேன் (seygiṟēn)",
+"செய்றேன் (seyṟēn)"
+],
+[
+"I did",
+"செய்தேன் (seydēn)",
+"செஞ்சேன் (senjēn)"
+],
+[
+"I will do",
+"செய்வேன் (seyvēn)",
+"செய்வேன் (seyvēn)"
+],
+[
+"I am doing it right now",
+"செய்து கொண்டிருக்கிறேன் (seydu koṇḍirukkiṟēn)",
+"செஞ்சுக்கிட்டிருக்கேன் (senjukkiṭṭirukkēn)"
+],
+[
+"did not, does not do",
+"செய்யவில்லை (seyyavillai)",
+"செய்யலெ (seyyale)"
+],
+[
+"I will not do",
+"செய்ய மாட்டேன் (seyya māṭṭēn)",
+"செய்ய மாட்டேன் (seyya māṭṭēn)"
+],
+[
+"don't do it (friend)",
+"செய்யாதே (seyyādē)",
+"செய்யாதெ (seyyāde)"
+],
+[
+"don't do it (polite)",
+"செய்யாதீர்கள் (seyyādīrgaḷ)",
+"செய்யாதீங்க (seyyādīnga)"
+],
+[
+"must do, want to do",
+"செய்ய வேண்டும் (seyya vēṇḍum)",
+"செய்யணும் (seyyaṇum)"
+],
+[
+"can do",
+"செய்ய முடியும் (seyya muḍiyum)",
+"செய்ய முடியும் (seyya muḍiyum)"
+],
+[
+"cannot do",
+"செய்ய முடியாது (seyya muḍiyādu)",
+"செய்ய முடியாது (seyya muḍiyādu)"
+],
+[
+"let's do, may do",
+"செய்யலாம் (seyyalām)",
+"செய்யலாம் (seyyalām)"
+],
+[
+"if … does",
+"செய்தால் (seydāl)",
+"செஞ்சா (senjā)"
+],
+[
+"having done, and then",
+"செய்து (seydu)",
+"செஞ்சு (senju)"
+],
+[
+"the one that did",
+"செய்த (seyda)",
+"செஞ்ச (senja)"
+],
+[
+"in order to do",
+"செய்ய (seyya)",
+"செய்ய (seyya)"
+]
+]
+},
+{
+"name": "How written words change when spoken",
+"note": "Learn these once and a written word tells you what you will hear.",
+"cols": [
+"Change",
+"Written",
+"Spoken",
+"Meaning"
+],
+"rows": [
+[
+"final ai becomes e",
+"வேலை (vēlai)",
+"வேலெ (vēle)",
+"work"
+],
+[
+"i becomes e before a plain consonant and a",
+"இடம் (iḍam)",
+"எடம் (eḍam)",
+"place"
+],
+[
+"u becomes o before a plain consonant and a",
+"உடம்பு (uḍambu)",
+"ஒடம்பு (oḍambu)",
+"body"
+],
+[
+"a final l, y, r or ḷ gets a short u",
+"பால் (pāl)",
+"பாலு (pālu)",
+"milk"
+],
+[
+"ndr becomes ṇṇ",
+"ஒன்று (ondru)",
+"ஒண்ணு (oṇṇu)",
+"one"
+],
+[
+"ṟṟ is said, and in chat written, tt",
+"காற்று (kāttu)",
+"காத்து (kāttu)",
+"wind"
+],
+[
+"kiṟ becomes ṟ",
+"வருகிறேன் (varugiṟēn)",
+"வரேன் (varēn)",
+"I come"
+],
+[
+"gaḷ becomes nga",
+"நீங்கள் (nīngaḷ)",
+"நீங்க (nīnga)",
+"you (polite)"
+],
+[
+"illai becomes ille or le",
+"வரவில்லை (varavillai)",
+"வரலெ (varale)",
+"did not come"
+]
+]
+}
+]
+},
+"te": {
+"title": "Telugu endings",
+"intro": "Telugu adds small pieces to the end of a word where English puts separate words in front. The same few pieces work on every noun and every verb.",
+"tables": [
+{
+"name": "On a noun",
+"note": "Two examples: illu (house, which becomes inṭi before an ending) and snēhituḍu (friend).",
+"cols": [
+"Meaning",
+"Telugu",
+"Malayalam"
+],
+"rows": [
+[
+"the house (as object)",
+"ఇంటిని (inṭini)",
+"വീടിനെ"
+],
+[
+"to the house",
+"ఇంటికి (inṭiki)",
+"വീട്ടിലേക്ക്"
+],
+[
+"in the house",
+"ఇంట్లో (inṭlō)",
+"വീട്ടിൽ"
+],
+[
+"on the house",
+"ఇంటి మీద (inṭi mīda)",
+"വീടിന്റെ മേലെ"
+],
+[
+"from the house",
+"ఇంటి నుంచి (inṭi nunchi)",
+"വീട്ടിൽനിന്ന്"
+],
+[
+"with the friend",
+"స్నేహితుడితో (snēhituḍitō)",
+"കൂട്ടുകാരനോടൊപ്പം"
+],
+[
+"the friend's",
+"స్నేహితుడి (snēhituḍi)",
+"കൂട്ടുകാരന്റെ"
+],
+[
+"with a knife (tool)",
+"కత్తితో (kattitō)",
+"കത്തികൊണ്ട്"
+],
+[
+"books (one: pustakam)",
+"పుస్తకాలు (pustakālu)",
+"പുസ്തകങ്ങൾ"
+],
+[
+"the house too",
+"ఇల్లు కూడా (illu kūḍā)",
+"വീടും"
+],
+[
+"the house?",
+"ఇల్లా (illā)",
+"വീടോ?"
+]
+]
+},
+{
+"name": "Who is doing it",
+"note": "cheyyaḍam (to do). The last piece says who; it stays the same in every tense.",
+"cols": [
+"Who",
+"Doing now",
+"Did",
+"Do, will do"
+],
+"rows": [
+[
+"I",
+"చేస్తున్నాను (chēstunnānu)",
+"చేశాను (chēshānu)",
+"చేస్తాను (chēstānu)"
+],
+[
+"we",
+"చేస్తున్నాము (chēstunnāmu)",
+"చేశాము (chēshāmu)",
+"చేస్తాము (chēstāmu)"
+],
+[
+"you (friend, child)",
+"చేస్తున్నావు (chēstunnāvu)",
+"చేశావు (chēshāvu)",
+"చేస్తావు (chēstāvu)"
+],
+[
+"you (polite), they, he or she (polite)",
+"చేస్తున్నారు (chēstunnāru)",
+"చేశారు (chēshāru)",
+"చేస్తారు (chēstāru)"
+],
+[
+"he",
+"చేస్తున్నాడు (chēstunnāḍu)",
+"చేశాడు (chēshāḍu)",
+"చేస్తాడు (chēstāḍu)"
+],
+[
+"she, it",
+"చేస్తోంది (chēstōndi)",
+"చేసింది (chēsindi)",
+"చేస్తుంది (chēstundi)"
+]
+]
+},
+{
+"name": "How you mean it",
+"note": "",
+"cols": [
+"Meaning",
+"Telugu"
+],
+"rows": [
+[
+"I do not, will not do",
+"చేయను (chēyanu)"
+],
+[
+"did not do",
+"చేయలేదు (chēyalēdu)"
+],
+[
+"don't do it (friend)",
+"చేయకు (chēyaku)"
+],
+[
+"don't do it (polite)",
+"చేయకండి (chēyakanḍi)"
+],
+[
+"must do",
+"చేయాలి (chēyāli)"
+],
+[
+"I can do",
+"చేయగలను (chēyagalanu)"
+],
+[
+"I cannot do",
+"చేయలేను (chēyalēnu)"
+],
+[
+"may do",
+"చేయవచ్చు (chēyavacchu)"
+],
+[
+"let's do",
+"చేద్దాం (chēddām)"
+],
+[
+"if … does",
+"చేస్తే (chēstē)"
+],
+[
+"having done, and then",
+"చేసి (chēsi)"
+],
+[
+"the one that did",
+"చేసిన (chēsina)"
+],
+[
+"doing (the act)",
+"చేయడం (chēyaḍam)"
+],
+[
+"in order to do",
+"చేయడానికి (chēyaḍāniki)"
+]
+]
+},
+{
+"name": "What you will hear",
+"note": "Everyday speech drops short sounds in the middle and at the end.",
+"cols": [
+"Written",
+"Often said",
+"Meaning"
+],
+"rows": [
+[
+"చేస్తున్నాను (chēstunnānu)",
+"చేస్తున్నా (chēstunnā)",
+"I am doing"
+],
+[
+"వెళ్తున్నాను (veḷtunnānu)",
+"వెళ్తున్నా (veḷtunnā)",
+"I am going"
+],
+[
+"లేదు (lēdu)",
+"లే (lē)",
+"no, there is not"
+],
+[
+"చేయవచ్చు (chēyavacchu)",
+"చెయ్యొచ్చు (cheyyocchu)",
+"may do"
+],
+[
+"నాకు తెలుసు (nāku telusu)",
+"నాక్ తెల్సు (nāk telsu)",
+"I know"
+]
+]
+}
+]
+},
+"kn": {
+"title": "Kannada endings, written and spoken",
+"intro": "Kannada adds small pieces to the end of a word where English puts separate words in front. Speech shortens many of them, so both forms are here.",
+"tables": [
+{
+"name": "On a noun",
+"note": "Two examples: mane (house) and snēhita (friend).",
+"cols": [
+"Meaning",
+"Written",
+"Spoken",
+"Malayalam"
+],
+"rows": [
+[
+"the house (as object)",
+"ಮನೆಯನ್ನು (maneyannu)",
+"ಮನೆನ (manena)",
+"വീടിനെ"
+],
+[
+"to the house",
+"ಮನೆಗೆ (manege)",
+"ಮನೆಗೆ (manege)",
+"വീട്ടിലേക്ക്"
+],
+[
+"in the house",
+"ಮನೆಯಲ್ಲಿ (maneyalli)",
+"ಮನೇಲಿ (manēli)",
+"വീട്ടിൽ"
+],
+[
+"from the house",
+"ಮನೆಯಿಂದ (maneyinda)",
+"ಮನೆಯಿಂದ (maneyinda)",
+"വീട്ടിൽനിന്ന്"
+],
+[
+"with the friend",
+"ಸ್ನೇಹಿತನ ಜೊತೆ (snēhitana jote)",
+"ಸ್ನೇಹಿತನ್ ಜೊತೆ (snēhitan jote)",
+"കൂട്ടുകാരന്റെ കൂടെ"
+],
+[
+"the friend's",
+"ಸ್ನೇಹಿತನ (snēhitana)",
+"ಸ್ನೇಹಿತನ್ (snēhitan)",
+"കൂട്ടുകാരന്റെ"
+],
+[
+"houses",
+"ಮನೆಗಳು (manegaḷu)",
+"ಮನೆಗಳು (manegaḷu)",
+"വീടുകൾ"
+],
+[
+"the house too",
+"ಮನೆಯೂ (maneyū)",
+"ಮನೆನೂ (manenū)",
+"വീടും"
+],
+[
+"the house?",
+"ಮನೆಯಾ (maneyā)",
+"ಮನೆನಾ (manenā)",
+"വീടോ?"
+]
+]
+},
+{
+"name": "Who is doing it",
+"note": "māḍu (to do): do, will do.",
+"cols": [
+"Who",
+"Written",
+"Spoken"
+],
+"rows": [
+[
+"I",
+"ಮಾಡುತ್ತೇನೆ (māḍuttēne)",
+"ಮಾಡ್ತೀನಿ (māḍtīni)"
+],
+[
+"we",
+"ಮಾಡುತ್ತೇವೆ (māḍuttēve)",
+"ಮಾಡ್ತೀವಿ (māḍtīvi)"
+],
+[
+"you (friend, child)",
+"ಮಾಡುತ್ತೀಯ (māḍuttīya)",
+"ಮಾಡ್ತೀಯ (māḍtīya)"
+],
+[
+"you (polite)",
+"ಮಾಡುತ್ತೀರಿ (māḍuttīri)",
+"ಮಾಡ್ತೀರಿ (māḍtīri)"
+],
+[
+"he",
+"ಮಾಡುತ್ತಾನೆ (māḍuttāne)",
+"ಮಾಡ್ತಾನೆ (māḍtāne)"
+],
+[
+"she",
+"ಮಾಡುತ್ತಾಳೆ (māḍuttāḷe)",
+"ಮಾಡ್ತಾಳೆ (māḍtāḷe)"
+],
+[
+"they, he or she (polite)",
+"ಮಾಡುತ್ತಾರೆ (māḍuttāre)",
+"ಮಾಡ್ತಾರೆ (māḍtāre)"
+],
+[
+"it",
+"ಮಾಡುತ್ತದೆ (māḍuttade)",
+"ಮಾಡುತ್ತೆ (māḍutte)"
+]
+]
+},
+{
+"name": "Did",
+"note": "",
+"cols": [
+"Who",
+"Written",
+"Spoken"
+],
+"rows": [
+[
+"I",
+"ಮಾಡಿದೆ (māḍide)",
+"ಮಾಡ್ದೆ (māḍde)"
+],
+[
+"we",
+"ಮಾಡಿದೆವು (māḍidevu)",
+"ಮಾಡಿದ್ವಿ (māḍidvi)"
+],
+[
+"you (polite)",
+"ಮಾಡಿದಿರಿ (māḍidiri)",
+"ಮಾಡಿದ್ರಿ (māḍidri)"
+],
+[
+"he",
+"ಮಾಡಿದನು (māḍidanu)",
+"ಮಾಡಿದ (māḍida)"
+],
+[
+"she",
+"ಮಾಡಿದಳು (māḍidaḷu)",
+"ಮಾಡಿದ್ಳು (māḍidḷu)"
+],
+[
+"they, he or she (polite)",
+"ಮಾಡಿದರು (māḍidaru)",
+"ಮಾಡಿದ್ರು (māḍidru)"
+],
+[
+"it",
+"ಮಾಡಿತು (māḍitu)",
+"ಮಾಡ್ತು (māḍtu)"
+]
+]
+},
+{
+"name": "How you mean it",
+"note": "",
+"cols": [
+"Meaning",
+"Written",
+"Spoken"
+],
+"rows": [
+[
+"I am doing it right now",
+"ಮಾಡುತ್ತಿದ್ದೇನೆ (māḍuttiddēne)",
+"ಮಾಡ್ತಾ ಇದ್ದೀನಿ (māḍtā iddīni)"
+],
+[
+"do not, will not do",
+"ಮಾಡುವುದಿಲ್ಲ (māḍuvudilla)",
+"ಮಾಡಲ್ಲ (māḍalla)"
+],
+[
+"did not do",
+"ಮಾಡಲಿಲ್ಲ (māḍalilla)",
+"ಮಾಡ್ಲಿಲ್ಲ (māḍlilla)"
+],
+[
+"don't do it (friend)",
+"ಮಾಡಬೇಡ (māḍabēḍa)",
+"ಮಾಡ್ಬೇಡ (māḍbēḍa)"
+],
+[
+"don't do it (polite)",
+"ಮಾಡಬೇಡಿ (māḍabēḍi)",
+"ಮಾಡ್ಬೇಡಿ (māḍbēḍi)"
+],
+[
+"must do, want to do",
+"ಮಾಡಬೇಕು (māḍabēku)",
+"ಮಾಡ್ಬೇಕು (māḍbēku)"
+],
+[
+"may do, can do",
+"ಮಾಡಬಹುದು (māḍabahudu)",
+"ಮಾಡ್ಬಹುದು (māḍbahudu)"
+],
+[
+"cannot do",
+"ಮಾಡಲು ಆಗುವುದಿಲ್ಲ (māḍalu āguvudilla)",
+"ಮಾಡಕ್ಕೆ ಆಗಲ್ಲ (māḍakke āgalla)"
+],
+[
+"let's do",
+"ಮಾಡೋಣ (māḍōṇa)",
+"ಮಾಡೋಣ (māḍōṇa)"
+],
+[
+"if … does",
+"ಮಾಡಿದರೆ (māḍidare)",
+"ಮಾಡಿದ್ರೆ (māḍidre)"
+],
+[
+"having done, and then",
+"ಮಾಡಿ (māḍi)",
+"ಮಾಡಿ (māḍi)"
+],
+[
+"the one that did",
+"ಮಾಡಿದ (māḍida)",
+"ಮಾಡಿದ (māḍida)"
+],
+[
+"doing (the act)",
+"ಮಾಡುವುದು (māḍuvudu)",
+"ಮಾಡೋದು (māḍōdu)"
+],
+[
+"in order to do",
+"ಮಾಡಲು (māḍalu)",
+"ಮಾಡಕ್ಕೆ (māḍakke)"
+]
+]
+}
+]
+},
+"de": {
+"title": "German patterns",
+"intro": "German puts information in the little words and in the endings. These tables hold the pieces that come up in nearly every sentence.",
+"tables": [
+{
+"name": "der, die, das change with their job",
+"note": "Only the masculine row changes for the direct object. After mit, zu, von, bei, aus, nach you always use the third column.",
+"cols": [
+"Noun",
+"Doing it",
+"Direct object",
+"To, with, from",
+"Of"
+],
+"rows": [
+[
+"der Mann",
+"der Mann",
+"den Mann",
+"dem Mann",
+"des Mannes"
+],
+[
+"die Frau",
+"die Frau",
+"die Frau",
+"der Frau",
+"der Frau"
+],
+[
+"das Kind",
+"das Kind",
+"das Kind",
+"dem Kind",
+"des Kindes"
+],
+[
+"die Kinder (plural)",
+"die Kinder",
+"die Kinder",
+"den Kindern",
+"der Kinder"
+],
+[
+"ein Mann",
+"ein Mann",
+"einen Mann",
+"einem Mann",
+"eines Mannes"
+],
+[
+"eine Frau",
+"eine Frau",
+"eine Frau",
+"einer Frau",
+"einer Frau"
+],
+[
+"ein Kind",
+"ein Kind",
+"ein Kind",
+"einem Kind",
+"eines Kindes"
+]
+]
+},
+{
+"name": "I, me, to me",
+"note": "",
+"cols": [
+"Who",
+"Doing it",
+"Direct object",
+"To, with, from",
+"Belonging to"
+],
+"rows": [
+[
+"I",
+"ich",
+"mich",
+"mir",
+"mein"
+],
+[
+"you (friend)",
+"du",
+"dich",
+"dir",
+"dein"
+],
+[
+"he",
+"er",
+"ihn",
+"ihm",
+"sein"
+],
+[
+"she",
+"sie",
+"sie",
+"ihr",
+"ihr"
+],
+[
+"it",
+"es",
+"es",
+"ihm",
+"sein"
+],
+[
+"we",
+"wir",
+"uns",
+"uns",
+"unser"
+],
+[
+"you (friends)",
+"ihr",
+"euch",
+"euch",
+"euer"
+],
+[
+"they",
+"sie",
+"sie",
+"ihnen",
+"ihr"
+],
+[
+"you (polite)",
+"Sie",
+"Sie",
+"Ihnen",
+"Ihr"
+]
+]
+},
+{
+"name": "Verb endings now",
+"note": "One regular verb, one that changes its vowel for du and er, and the three helpers.",
+"cols": [
+"Who",
+"machen",
+"sehen",
+"sein",
+"haben",
+"werden"
+],
+"rows": [
+[
+"ich",
+"mache",
+"sehe",
+"bin",
+"habe",
+"werde"
+],
+[
+"du",
+"machst",
+"siehst",
+"bist",
+"hast",
+"wirst"
+],
+[
+"er, sie, es",
+"macht",
+"sieht",
+"ist",
+"hat",
+"wird"
+],
+[
+"wir",
+"machen",
+"sehen",
+"sind",
+"haben",
+"werden"
+],
+[
+"ihr",
+"macht",
+"seht",
+"seid",
+"habt",
+"werdet"
+],
+[
+"sie, Sie",
+"machen",
+"sehen",
+"sind",
+"haben",
+"werden"
+]
+]
+},
+{
+"name": "Can, must, want, may",
+"note": "The second verb goes to the end: Ich kann heute nicht kommen.",
+"cols": [
+"Who",
+"können",
+"müssen",
+"wollen",
+"dürfen",
+"sollen",
+"möchten"
+],
+"rows": [
+[
+"ich",
+"kann",
+"muss",
+"will",
+"darf",
+"soll",
+"möchte"
+],
+[
+"du",
+"kannst",
+"musst",
+"willst",
+"darfst",
+"sollst",
+"möchtest"
+],
+[
+"er, sie, es",
+"kann",
+"muss",
+"will",
+"darf",
+"soll",
+"möchte"
+],
+[
+"wir, sie, Sie",
+"können",
+"müssen",
+"wollen",
+"dürfen",
+"sollen",
+"möchten"
+],
+[
+"ihr",
+"könnt",
+"müsst",
+"wollt",
+"dürft",
+"sollt",
+"möchtet"
+]
+]
+},
+{
+"name": "Past in everyday speech",
+"note": "haben or sein, and the past form at the end. Verbs of going and changing take sein.",
+"cols": [
+"Pattern",
+"Example",
+"Meaning"
+],
+"rows": [
+[
+"haben … ge–t",
+"Ich habe das gemacht.",
+"I did that."
+],
+[
+"haben … ge–en",
+"Ich habe ihn gesehen.",
+"I saw him."
+],
+[
+"sein … ge–en",
+"Sie ist nach Hause gegangen.",
+"She went home."
+],
+[
+"no ge after be-, ver-, er-, ge-, ent-, -ieren",
+"Ich habe es vergessen.",
+"I forgot it."
+],
+[
+"ge in the middle of a split verb",
+"Er hat mich angerufen.",
+"He called me."
+],
+[
+"war, hatte instead of the long form",
+"Ich war müde. Ich hatte Hunger.",
+"I was tired. I was hungry."
+]
+]
+},
+{
+"name": "Where the verb goes",
+"note": "",
+"cols": [
+"Kind",
+"Example",
+"Meaning"
+],
+"rows": [
+[
+"second place, whatever comes first",
+"Heute gehe ich ins Kino.",
+"Today I am going to the cinema."
+],
+[
+"first place in a yes or no question",
+"Kommst du mit?",
+"Are you coming along?"
+],
+[
+"last place after weil, dass, wenn, ob",
+"Ich bleibe hier, weil es regnet.",
+"I am staying here because it is raining."
+],
+[
+"split verbs send the first part to the end",
+"Ich stehe um sechs auf.",
+"I get up at six."
+]
+]
+}
+]
+}
+}

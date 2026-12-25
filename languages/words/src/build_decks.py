@@ -41,9 +41,9 @@ def model(i,name,fields,tmpl):
 BACK=('<div class="mean">{{Meaning}}</div><div class="pos">{{Type}}</div>{{#Reading}}<div class="read">{{Reading}}</div>{{/Reading}}'
       '{{#Forms}}<div class="box"><small>Forms</small>{{Forms}}{{FormsAudio}}</div>{{/Forms}}{{#Examples}}<div class="box"><small>In a sentence</small>{{Examples}}</div>{{/Examples}}'
       '{{#Hook}}<div class="box"><small>You already know</small>{{Hook}}</div>{{/Hook}}{{#Sisters}}<div class="box"><small>Sister languages</small>{{Sisters}}</div>{{/Sisters}}')
-WORD=model(1,'word',['Rank','Word','Audio','Meaning','Type','Reading','Forms','FormsAudio','Examples','Hook','Sisters','Clue'],
+WORD=model(1,'word',['Rank','Word','Audio','Ear','Meaning','Type','Reading','Forms','FormsAudio','Examples','Hook','Sisters','Clue'],
   [('1 Understand','<div class="ask">What does it mean?</div><div class="w">{{Word}}</div>{{Audio}}','<div class="w">{{Word}}</div>{{Audio}}'+BACK),
-   ('2 Listen','<div class="ask">Listen. What does it mean?</div>{{Audio}}','<div class="w">{{Word}}</div>'+BACK),
+   ('2 Listen','<div class="ask">Listen. What does it mean?</div>{{Ear}}','<div class="w">{{Word}}</div>'+BACK),
    ('3 Say','<div class="ask">Say it in '+N+'</div><div class="mean">{{Meaning}}</div><div class="pos">{{Type}}</div>{{#Clue}}<div class="read">{{Clue}}</div>{{/Clue}}','<div class="w">{{Word}}</div>{{Audio}}'+BACK)])
 SENT=model(2,'sentence',['Rank','Text','Audio','Meaning','Reading','Words','Note'],
   [('4 Sentence by ear','<div class="ask">Listen. What is being said?</div>{{Audio}}','<div class="big">{{Text}}</div>{{Audio}}{{#Reading}}<div class="read">{{Reading}}</div>{{/Reading}}<div class="mean">{{Meaning}}</div><div class="chips">{{Words}}</div>{{#Note}}<div class="ask">{{Note}}</div>{{/Note}}')])
@@ -63,7 +63,7 @@ def mark(s,i):
 def examples(w,i):
     o=''
     for si in w['s']:
-        s=SS[si];o+=f'<div class="s"><p class="t">{mark(s,i)} {snd(s["a"])}</p>'+(f'<p class="r">{esc(s["r"])}</p>' if s.get('r') else '')+(f'<p class="r">Everyday speech: {esc(s["sp"])}<br>{esc(s["spr"])}</p>' if s.get('sp') else '')+f'<p class="e">{esc(s["en"])}</p></div>'
+        s=SS[si];o+=f'<div class="s"><p class="t">{mark(s,i)} {snd(s["a"])}</p>'+(f'<p class="r">{esc(s["r"])}</p>' if s.get('r') else '')+(f'<p class="r">In writing: {esc(s["wr"])}</p>' if s.get('wr') else '')+f'<p class="e">{esc(s["en"])}</p></div>'
     return o
 def table(rows):return '<table>'+''.join(f'<tr><td>{esc(a)}</td><td>{b}</td></tr>' for a,b in rows if b)+'</table>' if rows else ''
 def forms(w):
@@ -88,13 +88,13 @@ for i,l in enumerate(D.get('letters',[])):
 KIND={'noun':'noun','verb':'verb'}
 for i,w in enumerate(P):
     b=i//B;j=i%B;base=1000+b*1000
-    add(b+1,WORD,w.get('id',w['w']+'|'+w['p']),[f'{i+1:04d} {w["w"]}',show(w),snd(w['a']),esc(w['g']),esc(w['p']),w.get('rd',''),forms(w),snd(w.get('fa')),examples(w,i),hook(w),table([(a,x) for a,x in w.get('si',[])]),clue(w)],[w['p'].replace(' ','-')],{0:base+j*4,1:base+j*4+82,2:base+j*4+163})
+    add(b+1,WORD,w.get('id',w['w']+'|'+w['p']),[f'{i+1:04d} {w["w"]}',show(w),snd(w['a']),snd(w.get('spa') or w['a']),esc(w['g']),esc(w['p']),w.get('rd',''),forms(w),snd(w.get('fa')),examples(w,i),hook(w),table([(a,x) for a,x in w.get('si',[])]),clue(w)],[w['p'].replace(' ','-')],{0:base+j*4,1:base+j*4+82,2:base+j*4+163})
 seen=set()
 for si,s in sorted(enumerate(SS),key=lambda t:t[1]['lv']):
     b=s['lv']//B;j=s['lv']%B;base=1000+b*1000;used=set();ch=''
     for a,e,k in s['k']:
         if k>=0 and k not in used:used.add(k);ch+=f'<span>{esc(P[k]["w"])}<small>{esc(P[k]["g"].split(";")[0])}</small></span>'
-    nt=(f'Everyday speech: {esc(s["sp"])} ({esc(s["spr"])})' if s.get('sp') else '')
+    nt=(f'In writing: {esc(s["wr"])}' if s.get('wr') else '')
     if s['t'] in seen:continue
     seen.add(s['t']);add(b+1,SENT,s['t'],[f'{s["lv"]+1:04d} {s["t"][:40]}',esc(s['t']),snd(s['a']),esc(s['en']),esc(s.get('r','')),ch,nt],['sentence'],{0:base+j*4+242})
 pk=genanki.Package(list(decks.values()));pk.media_files=media;raw=TMP/'raw.apkg';pk.write_to_file(raw)
