@@ -19,10 +19,12 @@ for si,(de,en,a) in enumerate(SS):
     lv=max(ids) if ids else 0
     sents.append({'t':de,'en':en,'a':a,'k':tk,'lv':lv})
     for i in ids:by[i].append((len(T)>9,lv,abs(len(T)-6),si))
+NOPL={'die '+x for x in open(Path(__file__).resolve().parent/'de_noplural.txt').read().split()}  # plurals nobody says
 words=[]
 for i,(w,g,p) in enumerate(LST):
     d=F[w+'|'+p];r=[s[3] for s in sorted(by[i])[:2]]
     e={'w':w,'g':g,'p':p,'a':d['a'],'s':r}
+    if d.get('pl') in NOPL:d={k:v for k,v in d.items() if k not in('pl','fa')}
     if 'pl' in d:e['pl']=d['pl']
     if 'v' in d:e['v']=d['v']
     if 'fa' in d:e['fa']=d['fa']

@@ -19,16 +19,16 @@ this|itu~idu|idi|idu
 those (things)|avai~ataGka|avi|avu
 these (things)|ivai~itaGka|ivi|ivu
 my|en~en|nA|nanna
-mine|ennuTaiyatu~ennOdadu|nAdi|nannadu
+mine|ennuTaiyatu~ennODadu|nAdi|nannadu
 our (including you)|nam~namma|mana|namma
 our (not including you)|eGkaL~eGka|mA|namma
 your (to a friend)|un~un|nI|ninna
 your (polite)|uGkaL~uGka|mI|nimma
-his|avanuTaiya~avanOda|atani|avana
-his (polite)|avaruTaiya~avarOda|Ayana|avara
-her|avaLuTaiya~avaLOda|Ame|avaLa
-their|avarkaLuTaiya~avaGkaLOda|vALLa|avara
-its|atan~atOda|dAni|adara
+his|avanuTaiya~avanODa|atani|avana
+his (polite)|avaruTaiya~avarODa|Ayana|avara
+her|avaLuTaiya~avaLODa|Ame|avaLa
+their|avarkaLuTaiya~avaGkaLODa|vALLa|avara
+its|atan~atODa|dAni|adara
 me|ennai~enne|nannu|nannannu
 us|eGkaLai~eGkaLe|mammalni|nammannu
 you (as object, to a friend)|unnai~unne|ninnu|ninnannu
@@ -80,7 +80,7 @@ how many|ettanai~ettane|enni|eSTu
 how many people|ettanai pEr~ettane pEru|entamandi|eSTu jana
 which|enta~enda|E|yAva
 which one|etu~edu|Edi|yAvudu
-whose|yAruTaiya~yArOda|evari|yAra
+whose|yAruTaiya~yArODa|evari|yAra
 to whom|yArukku|evariki|yArige
 what kind of|eppaTippaTTa~eppaDippaTTa|elAMTi|eMtha
 how long, how much time|evvaLavu nEram~evLo nEram|entasEpu|eSTu hottu

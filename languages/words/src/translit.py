@@ -30,6 +30,8 @@ def tamil(s):
             elif k=='C':
                 if c=='n':g='ந' if j==0 or (nx and nx[0]=='C' and nx[1] in('t','d')) else 'ஞ' if nx and nx[1] in('c','j') and nx[0]=='C' else 'ன'
                 elif c=='j' and j and T[j-1] in(('C','n'),('C','J')):g='ச'
+                elif c=='s' and nx and (nx[0]=='V' or nx==('C','s')) and (j==0 or T[j-1][0]=='V' or T[j-1]==('C','s')):g='ச'   # spoken forms are written the usual way: சாப்பிடு, not ஸாப்பிடு
+                elif c=='s' and j and T[j-1]==('C','s'):g='ச'
                 else:g=TA_C[c]
                 o+=g+('' if nx and nx[0]=='V' else '' if c=='q' else '்')
             else:raise ValueError((s,c))

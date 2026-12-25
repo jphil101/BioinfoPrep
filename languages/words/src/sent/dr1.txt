@@ -13,16 +13,16 @@ Thank you for your help.|uGkaL utavikku nanRi~uGga odavikku nandri|mI sahAyAniki
 Sorry, I am late.|mannikkavum, tAmatamAkiviTTatu~sAri, lET AyiDuccu|kSamiMcaMDi, AlasyaM ayiMdi|kSamisi, taDavAyitu
 Who is this man?|inta manitan yAr~inda ALu yAru|I maniSi evaru|I manuSya yAru
 She is my elder sister.|avaL en akkA~ava en akkA|Ame mA akka|avaLu nanna akka
-My mother is cooking food.|en ammA cAppATu camaikkiRAr~en ammA sAppADu samaikkirAGga|mA amma bhOjanaM vaMDutuMdi|nanna amma aDuge mADuttiddAre
+My mother is cooking food.|en ammA cAppATu camaikkiRAr~en ammA sAppADu samaikkiRAGga|mA amma bhOjanaM vaMDutuMdi|nanna amma aDuge mADuttiddAre
 My father went to work.|en appA vElaikkup pOnAr~en appA vElekku pOnAru|mA nAnna paniki veLLAru|nanna appa kelasakke hOdaru
-My younger brother is studying in school.|en tampi paLLiyil paTikkiRAn~en tambi skUlla paDikkirAn|mA tammuDu baDilO caduvutunnADu|nanna tamma zAleyalli OduttiddAne
-How many brothers and sisters do you have?|uGkaLukku ettanai uTanpiRantOr~uGgaLukku ettane kUDapporandavaGga|mIku eMtamaMdi tObuTTuvulu|nimage eSTu jana oDahuTTidavaru
+My younger brother is studying in school.|en tampi paLLiyil paTikkiRAn~en tambi skUlla paDikkiRAn|mA tammuDu baDilO caduvutunnADu|nanna tamma zAleyalli OduttiddAne
+How many brothers and sisters do you have?|uGkaLukku ettanai uTanpiRantOr~uGgaLukku ettane kUDappoRandavaGga|mIku eMtamaMdi tObuTTuvulu|nimage eSTu jana oDahuTTidavaru
 I have two children.|enakku iraNTu kuzhantaikaL~enakku reNDu pasaGga|nAku iddaru pillalu|nanage ibbaru makkaLu
 My daughter is five years old.|en makaLukku aintu vayatu~en magaLukku anju vayasu|mA kUturiki aidELLu|nanna magaLige aidu varSa
 Grandmother tells a story.|pATTi katai colkiRAr~pATTi kade solRAGga|ammamma katha cebutuMdi|ajji kathe hELuttAre
 The child is crying.|kuzhantai azhukiRatu~kozhande azhudu|pilla EDustuMdi|magu aLuttide
 The baby is sleeping.|kuzhantai tUGkukiRatu~kozhande tUGgudu|pasipApa nidrapOtuMdi|zizu malagide
-My friend is coming today.|en naNpan inRu varukiRAn~en fraND innikki varAn|nA snEhituDu I rOju vastunnADu|nanna snEhita ivattu baruttAne
+My friend is coming today.|en naNpan inRu varukiRAn~en freND innikki varAn|nA snEhituDu I rOju vastunnADu|nanna snEhita ivattu baruttAne
 Guests came home.|viruntinar vITTukku vantArkaL~virundALi vITTukku vandAGga|atithulu iMTiki vaccAru|atithigaLu manege baMdaru
 Tomorrow is my younger sister's wedding.|nALai en taGkaiyin kalyANam~nALekki en taGgacci kalyANam|rEpu mA cellelu peLLi|nALe nanna taGgiya maduve
 Today is my birthday.|inRu en piRanta nAL~innikki en poRanda nAL|I rOju nA puTTinarOju|ivattu nanna huTTuhabba
@@ -60,9 +60,9 @@ The hospital is far away.|maruttuvamanai tUrattil irukkiRatu~Aspattiri tUrattula
 Is there a bank here?|iGkE oru vaGki irukkiRatA~iGge oru bEGk irukkA|ikkaDa byAMku uMdA|illi byAMk ideyA
 Go quickly, the bus is leaving.|cIkkiram pO, pas kiLampukiRatu~sIkkiram pO, bas keLambudu|tvaragA veLLu, bassu bayaludErutuMdi|bEga hOgu, bas horaDuttide
 We are going by car.|nAGkaL kAril pOkiROm~nAGga kArla pORom|mEmu kArulO veLtunnAmu|nAvu kArinalli hOguttiddEve
-There is a lot of traffic on the road.|cAlaiyil niRaiya pOkkuvarattu irukkiRatu~rOTTula neRaiya TirApik irukku|rahadArilO cAlA TrAphik uMdi|rasteyalli tuMbA saMcAra ide
+There is a lot of traffic on the road.|cAlaiyil niRaiya pOkkuvarattu irukkiRatu~rOTTula niRaiya TirApik irukku|rahadArilO cAlA TrAphik uMdi|rasteyalli tuMbA saMcAra ide
 He goes to the office by bicycle.|avan caikkiLil aluvalakam pOkiRAn~avan saikiLla ApIs pORAn|atanu saikil mIda AphIsuki veLtADu|avanu saikalnalli kacErige hOguttAne
-The plane flies in the sky.|vimAnam vAnattil paRakkiRatu~pLEn vAnattula parakkudu|vimAnaM AkAzaMlO egurutuMdi|vimAna AkAzadalli hAruttade
+The plane flies in the sky.|vimAnam vAnattil paRakkiRatu~pLEn vAnattula paRakkudu|vimAnaM AkAzaMlO egurutuMdi|vimAna AkAzadalli hAruttade
 Today is Monday.|inRu tiGkaTkizhamai~innikki tiGgakkezhame|I rOju sOmavAraM|ivattu sOmavAra
 What time is it?|ippOtu maNi enna~ippO maNi enna|ippuDu TaimeMta|Iga gaMTe eSTu
 Come at ten o'clock tomorrow.|nALai pattu maNikku vAruGkaL~nALekki pattu maNikku vAGga|rEpu padi gaMTalaku raMDi|nALe hattu gaMTege banni
@@ -73,13 +73,13 @@ I get up at five in the morning.|nAn kAlai aintu maNikku ezhuntirukkiREn~nAn kAl
 He sleeps in the afternoon.|avan matiyam tUGkukiRAn~avan madiyam tUGguvAn|atanu madhyAhnaM nidrapOtADu|avanu madhyAhna malaguttAne
 We will meet in the evening.|mAlaiyil cantippOm~sAyaGgAlam pAkkalAm|sAyaMtraM kaluddAM|saMje bhETiyAgONa
 Next week is a holiday.|aTutta vAram viTumuRai~aDutta vAram lIvu|vaccE vAraM selavu|muMdina vAra raje
-He was born last year.|avan pOna varuTam piRantAn~avan pOna varusam porandAn|atanu gata saMvatsaraM puTTADu|avanu kaLeda varSa huTTidanu
+He was born last year.|avan pOna varuTam piRantAn~avan pOna varusam poRandAn|atanu gata saMvatsaraM puTTADu|avanu kaLeda varSa huTTidanu
 One month has thirty days.|oru mAtattil muppatu nATkaL~oru mAsattula muppadu nAL|oka nelalO muppai rOjulu|oMdu tiMgaLalli mUvattu dina
 Wait a minute.|oru nimiTam kAttiruGkaL~oru nimisam iruGga|oka nimiSaM AgaMDi|oMdu nimiSa kAyiri
 I have no time.|enakku nEram illai~enakku TaimE ille|nAku samayaM lEdu|nanage samaya illa
-The shop is open.|kaTai tiRantirukkiRatu~kaDe torandirukku|koTTu terici uMdi|aMgaDi terediide
+The shop is open.|kaTai tiRantirukkiRatu~kaDe toRandirukku|koTTu terici uMdi|aMgaDi terediide
 Close the door.|katavai mUTu~kadave mUDu|talupu mUyi|bAgilu muccu
-Open the window.|jannalait tiRa~jannale tora|kiTikI teruvu|kiTaki tere
+Open the window.|jannalait tiRa~jannale toRa|kiTikI teruvu|kiTaki tere
 Switch on the light.|viLakkaip pOTu~laiTTe pODu|laiT vEyi|laiTu hAku
 Where is my phone?|en pOn eGkE~en pOnu eGge|nA phOnu ekkaDa|nanna phOnu elli
 The key is on the table.|cAvi mEcai mEl irukkiRatu~sAvi mEse mEle irukku|tALaM cevi balla mIda uMdi|kIli kai mEjina mEle ide
@@ -101,4 +101,4 @@ My leg hurts.|en kAl valikkiRatu~en kAlu valikkudu|nA kAlu noppigA uMdi|nanna kA
 Her eyes are beautiful.|avaL kaNkaL azhakAnavai~ava kaNNu azhagA irukku|Ame kaLLu aMdaMgA uMTAyi|avaLa kaNNugaLu suMdaravAgive
 His hair is black.|avan muTi karuppu~avan muDi karuppu|atani juTTu nallagA uMdi|avana kUdalu kappu
 He has a big nose.|avanukku periya mUkku~avanukku periya mUkku|ataniki pedda mukku uMdi|avanige doDDa mUgu ide
-Open your mouth.|vAyait tiRa~vAye tora|nOru teruvu|bAyi tere
+Open your mouth.|vAyait tiRa~vAye toRa|nOru teruvu|bAyi tere
