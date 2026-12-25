@@ -64,4 +64,6 @@ if __name__ == '__main__':
     html = (HERE/'template.html').read_text()
     data = json.dumps(payload(), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     html = html.replace('/*FONTS*/', fonts()[1]).replace('/*DATA*/', data)
+    clips = {f.stem: base64.b64encode(f.read_bytes()).decode() for f in sorted((HERE.parent/'course'/'audio').glob('*.mp3'))}
+    html = html.replace('/*CLIPS*/', json.dumps(clips))
     out = HERE.parent/'course'/'index.html'; out.write_text(html); print(out, len(html)//1024, 'KB')

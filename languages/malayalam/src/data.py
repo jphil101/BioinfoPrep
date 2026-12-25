@@ -116,7 +116,7 @@ add("ൂ", 5, "s", "ू", "oo", "പൂ",
 add("െ", 6, "s", "ॆ", "e (short)", "ചെവി",
     "Stands in front of its letter but is said after it, exactly the trick Hindi ि plays.", "", "േ")
 add("േ", 6, "s", "े", "e (long)", "പേര്",
-    "Like െ but with a second fold, so it is longer to write and longer to say.",
+    "Curls in twice, top and bottom, where െ curls once. Longer to write, longer to say.",
     "Hermann Gundert added the signs that separate short from long e and o in the mid-1800s. This mark is far younger than the letters around it. [icann]", "െ")
 add("ൊ", 6, "s", "ॊ", "o (short)", "പൊടി",
     "െ in front and ാ behind, hugging the letter. e + aa = o.", "", "ോ")
@@ -126,7 +126,7 @@ add("ോ", 6, "s", "ो", "o (long)", "ചോറ്",
 add("ൈ", 6, "s", "ै", "ai", "കൈ",
     "െ written twice. In kai (hand) you can count the fingers.")
 add("ഏ", 6, "v", "ए", "e (long)", "ഏണി",
-    "എ with an extra fold at the top. Extra fold, extra length.", "", "എ")
+    "എ with a notch folded into its back. Extra fold, extra length.", "", "എ")
 add("ഓ", 6, "v", "ओ", "o (long)", "ഓണം",
     "ഒ plus the ാ arc. The stretching mark stretches the o.", "", "ഒ")
 add("ഐ", 6, "v", "ऐ", "ai", "ഐസ്",
@@ -332,4 +332,45 @@ SENTENCES = [
  ("ഒരു വെടിക്കു രണ്ടു പക്ഷി.", "Two birds with one shot."),
  ("പൂച്ചയ്ക്കാര് മണികെട്ടും?", "Who will bell the cat?"),
  ("ആന മെലിഞ്ഞാൽ തൊഴുത്തിൽ കെട്ടാമോ?", "Can you tie an elephant in the cowshed just because it's grown thin?"),
+]
+
+# ---------------------------------------------------------------- look-alikes: lesson, letters, how to tell them apart
+PAIRS = [
+    (1, "റ ര", "ര curls back inside itself. റ just stops."),
+    (1, "ന ത", "ന is two arches meeting at a middle leg. In ത the arches cross and make a loop in the middle."),
+    (1, "അ ആ", "Look at the end. In അ the tail stays tucked in; in ആ it swings down and under."),
+    (2, "പ വ", "Look at the left. പ starts with a small hook, വ with an arch as tall as the letter."),
+    (2, "ച പ", "Follow the floor line to the left. In ച it pokes out past the hook."),
+    (4, "ഇ ഉ", "Both sit on a table line. ഇ has one more arch above it."),
+    (5, "ന ണ", "ണ opens with a curl and has an extra arch. ന has two arches and no curl."),
+    (5, "ഒ ഉ ള", "ഒ has a notch on the right and no table. ഉ has a table and no notch. ള has both."),
+    (6, "എ ഏ", "Look at the curve on the right. ഏ has a notch folded into it. Extra fold, extra length."),
+    (6, "ഒ ഓ", "ഓ is ഒ with the stretching mark ാ on the end."),
+    (6, "െ േ", "െ curls in once, at the bottom. േ curls in twice, top and bottom. Two curls, long e."),
+    (6, "ി ീ", "ീ has a small knot in the top. The knot makes it long."),
+    (6, "ു ൂ", "ൂ has a second hook. Two hooks, long oo."),
+    (7, "ൻ ൽ", "ൻ has a straight middle leg, like ന. ൽ has crossed arches, like ത."),
+    (7, "ൽ ൾ", "ൽ opens with an arch, ൾ with a cup."),
+    (7, "ൻ ൺ", "Same as ന and ണ: the hard one starts with a curl and has one more arch."),
+    (7, "ഈ ഊ", "Cover the two-arch tail and you are back to ഇ and ഉ."),
+    (9, "ങ ഞ", "Look at the right. ങ ends in a notch, ഞ in two crossed arches like ത."),
+    (9, "ന്ന ന്ത", "ന്ന is a row of plain arches. ന്ത has the crossed loop of ത in it."),
+    (9, "മ്മ മ്പ", "മ്മ stays closed all along the floor. മ്പ starts with an open arch."),
+    (9, "ണ്ണ ണ്ട", "ണ്ണ has a small copy hanging below. ണ്ട ends in the S of ട."),
+    (9, "റ്റ ന്റ", "Read the top letter. റ over റ is tta; ന over റ is nte."),
+    (10, "ഗ ശ", "The same pair as റ and ര: ശ curls its end inside, ഗ leaves it open."),
+    (10, "ദ ഒ", "Look at the left. ദ is an open arch, ഒ starts with a curl."),
+    (10, "സ ഡ", "Look at the middle. സ comes down as a straight leg, then a cup on the right. ഡ goes arch, cup, post, cup."),
+    (10, "ബ ണ", "ബ ends in a straight post, ണ in an open arch."),
+    (10, "ഷ പ", "ഷ has a stroke running through it, just like Hindi ष beside प."),
+    (10, "ഇ ജ", "Under ഇ is a flat table line. Under ജ the line crosses over and curls into a loop."),
+    (11, "ദ ഭ", "ഭ has a bar and a second fold inside. ദ has only the notch."),
+    (11, "ഖ വ", "ഖ starts with a curl inside the arch. വ starts with a plain arch."),
+    (11, "ഘ ഫ ഹ", "In ഘ the hook sits high up. In ഫ and ഹ it sits on the floor: ഫ ends closed, ഹ ends in an open arch."),
+    (11, "ച ഛ", "ഛ ends in a curl like ര. ച ends in a straight post."),
+    (11, "ഡ ഢ", "ഢ curls its end into a loop. More curl, more breath."),
+    (11, "ഥ ധ യ", "ഥ is closed on the right. ധ is two open cups. In യ the left loop crosses over itself."),
+    (11, "റ ഠ ം", "റ is open below, ഠ is a full circle, and ം is a small ring that sits low and always follows another letter."),
+    (12, "ക്ക ക്ഷ", "ക്ക ends in a loop. ക്ഷ ends in the post of ഷ, with a stroke through it."),
+    (12, "ദ്ധ ന്ധ", "Both end in the cups of ധ. Read the first arch: with a notch it is ദ, with a leg it is ന."),
 ]

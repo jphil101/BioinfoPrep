@@ -79,7 +79,7 @@ const view=$('#view'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches
 const wordOf=Object.fromEntries(Object.values(W).flat().map(w=>[w.w,w]));
 let store={done:{},miss:{}};try{store=Object.assign(store,JSON.parse(localStorage.getItem('ml-course')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('ml-course',JSON.stringify(store))}catch(e){}};
-let au;const play=f=>{if(!f)return;au?.pause();au=new Audio('audio/'+f+'.mp3');au.play().catch(()=>{})};
+let au,clips;const play=f=>{clips??=JSON.parse($('#clips').textContent);if(!clips[f])return;au?.pause();au=new Audio('data:audio/mpeg;base64,'+clips[f]);au.play().catch(()=>{})};
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const cite=t=>t.replace(/\s*\[(\w+)\]/g,(m,k)=>SRC[k]?` <a href="${SRC[k][1]}" target="_blank" rel="noopener">source</a>`:'');
 const face=l=>l.kind==='s'||l.hang?'ക'+l.ch:l.ch;
@@ -203,5 +203,6 @@ function route(){const h=location.hash.slice(1)||'start',m=h.match(/^lesson-(\d+
 addEventListener('hashchange',route);route();
 }
 </script>
+<script id="clips" type="application/json">/*CLIPS*/</script>
 </body>
 </html>
