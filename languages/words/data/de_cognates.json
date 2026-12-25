@@ -1,0 +1,2418 @@
+{
+"nicht": [
+"not",
+"CogNet"
+],
+"ein": [
+"one",
+"IE-CoR 91"
+],
+"haben": [
+"have",
+"CogNet"
+],
+"so": [
+"so",
+"CogNet"
+],
+"an": [
+"on",
+"CogNet"
+],
+"ja": [
+"yes",
+"CogNet"
+],
+"hier": [
+"here",
+"CogNet"
+],
+"gut": [
+"good",
+"IE-CoR 229"
+],
+"dann": [
+"then",
+"CogNet"
+],
+"machen": [
+"make",
+"CogNet"
+],
+"mehr": [
+"more",
+"CogNet"
+],
+"vor": [
+"before",
+"CogNet"
+],
+"sagen": [
+"say",
+"IE-CoR 285"
+],
+"kommen": [
+"come",
+"IE-CoR 7319"
+],
+"gehen": [
+"go",
+"IE-CoR 5432"
+],
+"sehen": [
+"see",
+"IE-CoR 288"
+],
+"nein": [
+"no",
+"CogNet"
+],
+"tun": [
+"do",
+"IE-CoR 5125"
+],
+"lassen": [
+"let",
+"CogNet"
+],
+"weiß": [
+"white",
+"IE-CoR 338"
+],
+"geben": [
+"give",
+"IE-CoR 228"
+],
+"wer": [
+"who",
+"CogNet"
+],
+"leben": [
+"live",
+"IE-CoR 255"
+],
+"das Leben": [
+"live",
+"IE-CoR 255"
+],
+"der Mann": [
+"man",
+"IE-CoR 8248"
+],
+"weg": [
+"away",
+"CogNet"
+],
+"der Weg": [
+"way",
+"CogNet"
+],
+"nun": [
+"now",
+"CogNet"
+],
+"finden": [
+"find",
+"CogNet"
+],
+"zwei": [
+"two",
+"IE-CoR 153"
+],
+"das Jahr": [
+"year",
+"IE-CoR 350"
+],
+"denken": [
+"think",
+"IE-CoR 322"
+],
+"sicher": [
+"sure",
+"CogNet"
+],
+"hören": [
+"hear",
+"IE-CoR 237"
+],
+"der Tag": [
+"day",
+"IE-CoR 200"
+],
+"klar": [
+"clear",
+"CogNet"
+],
+"stehen": [
+"stand",
+"IE-CoR 309"
+],
+"besser": [
+"better",
+"CogNet"
+],
+"das Recht": [
+"right",
+"CogNet"
+],
+"bringen": [
+"bring",
+"CogNet"
+],
+"glauben": [
+"believe",
+"CogNet"
+],
+"drei": [
+"three",
+"IE-CoR 146"
+],
+"natürlich": [
+"naturally",
+"CogNet"
+],
+"morgen": [
+"tomorrow",
+"CogNet"
+],
+"der Morgen": [
+"morning",
+"CogNet"
+],
+"die Liebe": [
+"love",
+"CogNet"
+],
+"die Welt": [
+"world",
+"CogNet"
+],
+"der Gott": [
+"god",
+"CogNet"
+],
+"neu": [
+"new",
+"IE-CoR 86"
+],
+"helfen": [
+"help",
+"CogNet"
+],
+"der Vater": [
+"father",
+"CogNet"
+],
+"beide": [
+"both",
+"CogNet"
+],
+"die Nacht": [
+"night",
+"IE-CoR 266"
+],
+"das Ende": [
+"end",
+"CogNet"
+],
+"die Frage": [
+"question",
+"CogNet"
+],
+"kennen": [
+"know",
+"CogNet"
+],
+"alt": [
+"old",
+"IE-CoR 268"
+],
+"die Uhr": [
+"hour",
+"CogNet"
+],
+"essen": [
+"eat",
+"IE-CoR 210"
+],
+"das Essen": [
+"eat",
+"IE-CoR 210"
+],
+"die Mutter": [
+"mother",
+"CogNet"
+],
+"sprechen": [
+"speak",
+"CogNet"
+],
+"das Problem": [
+"problem",
+"CogNet"
+],
+"das Haus": [
+"house",
+"IE-CoR 5204"
+],
+"hallo": [
+"hello",
+"CogNet"
+],
+"weit": [
+"wide",
+"CogNet"
+],
+"halten": [
+"hold",
+"CogNet"
+],
+"der Fall": [
+"fall",
+"CogNet"
+],
+"die Familie": [
+"family",
+"CogNet"
+],
+"lang": [
+"long",
+"IE-CoR 257"
+],
+"genug": [
+"enough",
+"CogNet"
+],
+"die Hand": [
+"hand",
+"IE-CoR 234"
+],
+"lieben": [
+"love",
+"CogNet"
+],
+"die Woche": [
+"week",
+"CogNet"
+],
+"das Mädchen": [
+"maiden",
+"CogNet"
+],
+"die Musik": [
+"music",
+"CogNet"
+],
+"warten": [
+"wait",
+"CogNet"
+],
+"der Name": [
+"name",
+"IE-CoR 82"
+],
+"vergessen": [
+"forget",
+"CogNet"
+],
+"allein": [
+"alone",
+"CogNet"
+],
+"erste": [
+"first",
+"CogNet"
+],
+"der Freund": [
+"friend",
+"CogNet"
+],
+"die Angst": [
+"angst",
+"CogNet"
+],
+"die Seite": [
+"side",
+"CogNet"
+],
+"der Sohn": [
+"son",
+"CogNet"
+],
+"hoch": [
+"high",
+"CogNet"
+],
+"der Grund": [
+"ground",
+"CogNet"
+],
+"die Polizei": [
+"police",
+"CogNet"
+],
+"das Auto": [
+"auto",
+"CogNet"
+],
+"die Hilfe": [
+"help",
+"CogNet"
+],
+"der Moment": [
+"moment",
+"CogNet"
+],
+"die Scheiße": [
+"shit",
+"CogNet"
+],
+"liegen": [
+"lie",
+"CogNet"
+],
+"das Land": [
+"land",
+"CogNet"
+],
+"oft": [
+"often",
+"CogNet"
+],
+"passieren": [
+"pass",
+"CogNet"
+],
+"setzen": [
+"set",
+"CogNet"
+],
+"vier": [
+"four",
+"IE-CoR 44"
+],
+"hinter": [
+"hinder",
+"CogNet"
+],
+"das Glück": [
+"luck",
+"CogNet"
+],
+"möglich": [
+"possible",
+"CogNet"
+],
+"jung": [
+"young",
+"CogNet"
+],
+"das Wasser": [
+"water",
+"IE-CoR 335"
+],
+"der Bruder": [
+"brother",
+"CogNet"
+],
+"die Idee": [
+"idea",
+"CogNet"
+],
+"der Platz": [
+"place",
+"CogNet"
+],
+"fallen": [
+"fall",
+"IE-CoR 212"
+],
+"fünf": [
+"five",
+"IE-CoR 39"
+],
+"lernen": [
+"learn",
+"CogNet"
+],
+"der Tod": [
+"death",
+"CogNet"
+],
+"oben": [
+"above",
+"CogNet"
+],
+"die Schule": [
+"school",
+"CogNet"
+],
+"tot": [
+"dead",
+"CogNet"
+],
+"danken": [
+"thank",
+"CogNet"
+],
+"das Wort": [
+"word",
+"CogNet"
+],
+"frei": [
+"free",
+"CogNet"
+],
+"fühlen": [
+"feel",
+"CogNet"
+],
+"beste": [
+"best",
+"CogNet"
+],
+"schlafen": [
+"sleep",
+"IE-CoR 5089"
+],
+"falsch": [
+"false",
+"CogNet"
+],
+"die Tochter": [
+"daughter",
+"CogNet"
+],
+"gestern": [
+"yesterday",
+"IE-CoR 5015"
+],
+"bereit": [
+"ready",
+"CogNet"
+],
+"direkt": [
+"direct",
+"CogNet"
+],
+"fest": [
+"fast",
+"CogNet"
+],
+"das Fest": [
+"feast",
+"CogNet"
+],
+"der Job": [
+"job",
+"CogNet"
+],
+"leicht": [
+"light",
+"CogNet"
+],
+"der Monat": [
+"month",
+"CogNet"
+],
+"laut (Adjektiv)": [
+"loud",
+"CogNet"
+],
+"die Straße": [
+"street",
+"CogNet"
+],
+"das Auge": [
+"eye",
+"IE-CoR 211"
+],
+"voll": [
+"full",
+"IE-CoR 2235"
+],
+"die Tür": [
+"door",
+"CogNet"
+],
+"die Chance": [
+"chance",
+"CogNet"
+],
+"die Minute": [
+"minute",
+"CogNet"
+],
+"die Person": [
+"person",
+"CogNet"
+],
+"die Freundin": [
+"friend",
+"CogNet"
+],
+"der Film": [
+"film",
+"CogNet"
+],
+"trinken": [
+"drink",
+"IE-CoR 204"
+],
+"folgen": [
+"follow",
+"CogNet"
+],
+"legen": [
+"lay",
+"CogNet"
+],
+"das Buch": [
+"book",
+"CogNet"
+],
+"guten Morgen": [
+"morning",
+"CogNet"
+],
+"das Baby": [
+"baby",
+"CogNet"
+],
+"sechs": [
+"six",
+"CogNet"
+],
+"nett": [
+"neat",
+"CogNet"
+],
+"der Wert": [
+"worth",
+"CogNet"
+],
+"das Herz": [
+"heart",
+"IE-CoR 6458"
+],
+"die Schwester": [
+"sister",
+"CogNet"
+],
+"das Team": [
+"team",
+"CogNet"
+],
+"hoffen": [
+"hope",
+"CogNet"
+],
+"zehn": [
+"ten",
+"CogNet"
+],
+"der König": [
+"king",
+"CogNet"
+],
+"das Bett": [
+"bed",
+"CogNet"
+],
+"kosten": [
+"cost",
+"CogNet"
+],
+"lachen": [
+"laugh",
+"IE-CoR 251"
+],
+"nah": [
+"near",
+"CogNet"
+],
+"sitzen": [
+"sit",
+"IE-CoR 294"
+],
+"der Arm": [
+"arm",
+"CogNet"
+],
+"die Klasse": [
+"class",
+"CogNet"
+],
+"das Foto": [
+"photo",
+"CogNet"
+],
+"hart": [
+"hard",
+"IE-CoR 5449"
+],
+"gewinnen": [
+"win",
+"CogNet"
+],
+"die Nummer": [
+"number",
+"CogNet"
+],
+"heiß": [
+"hot",
+"CogNet"
+],
+"das Licht": [
+"light",
+"CogNet"
+],
+"der Dollar": [
+"dollar",
+"CogNet"
+],
+"die Mama": [
+"mum",
+"CogNet"
+],
+"der Sex": [
+"sex",
+"CogNet"
+],
+"wünschen": [
+"wish",
+"CogNet"
+],
+"der Arsch": [
+"arse",
+"CogNet"
+],
+"reich": [
+"rich",
+"CogNet"
+],
+"der Plan": [
+"plan",
+"CogNet"
+],
+"das Ding": [
+"thing",
+"CogNet"
+],
+"der Raum": [
+"room",
+"CogNet"
+],
+"laden": [
+"laden",
+"CogNet"
+],
+"der Preis": [
+"price",
+"CogNet"
+],
+"die Rolle": [
+"role",
+"CogNet"
+],
+"dumm": [
+"dumb",
+"CogNet"
+],
+"willkommen": [
+"welcome",
+"CogNet"
+],
+"perfekt": [
+"perfect",
+"CogNet"
+],
+"fliegen": [
+"fly",
+"IE-CoR 224"
+],
+"das Blut": [
+"blood",
+"IE-CoR 189"
+],
+"scheinen": [
+"shine",
+"CogNet"
+],
+"das Telefon": [
+"telephone",
+"CogNet"
+],
+"die Weise": [
+"wise",
+"CogNet"
+],
+"rot": [
+"red",
+"IE-CoR 6592"
+],
+"die Antwort": [
+"answer",
+"CogNet"
+],
+"die Mitte": [
+"mid",
+"CogNet"
+],
+"antworten": [
+"answer",
+"CogNet"
+],
+"der Kaffee": [
+"coffee",
+"CogNet"
+],
+"der Rest": [
+"rest",
+"CogNet"
+],
+"cool": [
+"cool",
+"CogNet"
+],
+"die Kirche": [
+"church",
+"CogNet"
+],
+"die Erde": [
+"earth",
+"IE-CoR 209"
+],
+"acht": [
+"eight",
+"CogNet"
+],
+"tief": [
+"deep",
+"CogNet"
+],
+"das Büro": [
+"bureau",
+"CogNet"
+],
+"die Party": [
+"party",
+"CogNet"
+],
+"die Waffe": [
+"weapon",
+"CogNet"
+],
+"normal": [
+"normal",
+"CogNet"
+],
+"der Präsident": [
+"president",
+"CogNet"
+],
+"sieben": [
+"seven",
+"CogNet"
+],
+"die Gruppe": [
+"group",
+"CogNet"
+],
+"die Regel": [
+"rule",
+"CogNet"
+],
+"persönlich": [
+"personal",
+"CogNet"
+],
+"das Feuer": [
+"fire",
+"IE-CoR 219"
+],
+"das Hotel": [
+"hotel",
+"CogNet"
+],
+"absolut": [
+"absolute",
+"CogNet"
+],
+"die Firma": [
+"firm",
+"CogNet"
+],
+"planen": [
+"plan",
+"CogNet"
+],
+"der Teufel": [
+"devil",
+"CogNet"
+],
+"beginnen": [
+"begin",
+"CogNet"
+],
+"landen": [
+"land",
+"CogNet"
+],
+"rechts": [
+"right",
+"IE-CoR 276"
+],
+"halb": [
+"half",
+"CogNet"
+],
+"das Schiff": [
+"ship",
+"CogNet"
+],
+"funktionieren": [
+"function",
+"CogNet"
+],
+"interessant": [
+"interesting",
+"CogNet"
+],
+"singen": [
+"sing",
+"IE-CoR 293"
+],
+"die Dame": [
+"dame",
+"CogNet"
+],
+"der Punkt": [
+"point",
+"CogNet"
+],
+"das System": [
+"system",
+"CogNet"
+],
+"der Traum": [
+"dream",
+"CogNet"
+],
+"die Situation": [
+"situation",
+"CogNet"
+],
+"der Pass": [
+"passport",
+"CogNet"
+],
+"der Mund": [
+"mouth",
+"IE-CoR 262"
+],
+"die Bank": [
+"bank",
+"CogNet"
+],
+"rennen": [
+"run",
+"IE-CoR 6947"
+],
+"der General": [
+"general",
+"CogNet"
+],
+"komisch": [
+"comic",
+"CogNet"
+],
+"das Interesse": [
+"interest",
+"CogNet"
+],
+"schießen": [
+"shoot",
+"CogNet"
+],
+"das Bier": [
+"beer",
+"CogNet"
+],
+"der Papa": [
+"papa",
+"CogNet"
+],
+"der Meter": [
+"metre",
+"CogNet"
+],
+"interessieren": [
+"interest",
+"CogNet"
+],
+"das Volk": [
+"folk",
+"CogNet"
+],
+"wirken": [
+"work",
+"CogNet"
+],
+"der Staat": [
+"state",
+"CogNet"
+],
+"das Gold": [
+"gold",
+"CogNet"
+],
+"die Hälfte": [
+"half",
+"CogNet"
+],
+"die Seele": [
+"soul",
+"CogNet"
+],
+"lügen": [
+"lie",
+"CogNet"
+],
+"der Wunsch": [
+"wish",
+"CogNet"
+],
+"hassen": [
+"hate",
+"CogNet"
+],
+"die Information": [
+"information",
+"CogNet"
+],
+"die Karte": [
+"card",
+"CogNet"
+],
+"der Sommer": [
+"summer",
+"CogNet"
+],
+"die Form": [
+"form",
+"CogNet"
+],
+"die Hölle": [
+"hell",
+"CogNet"
+],
+"die Sonne": [
+"sun",
+"IE-CoR 314"
+],
+"tanzen": [
+"dance",
+"CogNet"
+],
+"der Kontakt": [
+"contact",
+"CogNet"
+],
+"rund": [
+"round",
+"CogNet"
+],
+"die Kamera": [
+"camera",
+"CogNet"
+],
+"kalt": [
+"cold",
+"IE-CoR 196"
+],
+"die Lust": [
+"lust",
+"CogNet"
+],
+"der Artikel": [
+"article",
+"CogNet"
+],
+"der Finger": [
+"finger",
+"CogNet"
+],
+"nahe": [
+"near",
+"IE-CoR 264"
+],
+"das Prozent": [
+"percent",
+"CogNet"
+],
+"hängen": [
+"hang",
+"CogNet"
+],
+"der Fuß": [
+"foot",
+"IE-CoR 225"
+],
+"der Geist": [
+"ghost",
+"CogNet"
+],
+"das Bad": [
+"bath",
+"CogNet"
+],
+"komplett": [
+"complete",
+"CogNet"
+],
+"der Professor": [
+"professor",
+"CogNet"
+],
+"die Sprache": [
+"speech",
+"CogNet"
+],
+"die Reihe": [
+"row",
+"CogNet"
+],
+"die Armee": [
+"army",
+"CogNet"
+],
+"still": [
+"still",
+"CogNet"
+],
+"lösen": [
+"loosen",
+"CogNet"
+],
+"der Mord": [
+"murder",
+"CogNet"
+],
+"blau": [
+"blue",
+"CogNet"
+],
+"englisch": [
+"english",
+"CogNet"
+],
+"das Englisch": [
+"english",
+"CogNet"
+],
+"scheißen": [
+"shit",
+"CogNet"
+],
+"die Sekunde": [
+"second",
+"CogNet"
+],
+"brechen": [
+"break",
+"CogNet"
+],
+"der Euro": [
+"euro",
+"CogNet"
+],
+"das Wunder": [
+"wonder",
+"CogNet"
+],
+"grün": [
+"green",
+"IE-CoR 231"
+],
+"rechte": [
+"right",
+"CogNet"
+],
+"das Programm": [
+"programme",
+"CogNet"
+],
+"die Politik": [
+"politics",
+"CogNet"
+],
+"der Computer": [
+"computer",
+"CogNet"
+],
+"der Sonntag": [
+"sunday",
+"CogNet"
+],
+"die Natur": [
+"nature",
+"CogNet"
+],
+"der See": [
+"sea",
+"CogNet"
+],
+"das Internet": [
+"internet",
+"CogNet"
+],
+"die Insel": [
+"island",
+"CogNet"
+],
+"kochen": [
+"cook",
+"CogNet"
+],
+"das Projekt": [
+"project",
+"CogNet"
+],
+"die Energie": [
+"energy",
+"CogNet"
+],
+"frisch": [
+"fresh",
+"CogNet"
+],
+"die Nase": [
+"nose",
+"IE-CoR 267"
+],
+"verfolgen": [
+"follow",
+"CogNet"
+],
+"die Bar": [
+"bar",
+"CogNet"
+],
+"der Stein": [
+"stone",
+"IE-CoR 311"
+],
+"der Wein": [
+"wine",
+"CogNet"
+],
+"der Onkel": [
+"uncle",
+"CogNet"
+],
+"der Doktor": [
+"doctor",
+"CogNet"
+],
+"die Küche": [
+"kitchen",
+"CogNet"
+],
+"hierher": [
+"here",
+"CogNet"
+],
+"süß": [
+"sweet",
+"CogNet"
+],
+"der Freitag": [
+"friday",
+"CogNet"
+],
+"behandeln": [
+"handle",
+"CogNet"
+],
+"der Regen": [
+"rain",
+"IE-CoR 273"
+],
+"wach": [
+"awake",
+"CogNet"
+],
+"der Park": [
+"park",
+"CogNet"
+],
+"das Boot": [
+"boat",
+"CogNet"
+],
+"der Bus": [
+"bus",
+"CogNet"
+],
+"die Szene": [
+"scene",
+"CogNet"
+],
+"der Ball": [
+"ball",
+"CogNet"
+],
+"das Glas": [
+"glass",
+"CogNet"
+],
+"der Wind": [
+"wind",
+"IE-CoR 342"
+],
+"stoppen": [
+"stop",
+"CogNet"
+],
+"die Maschine": [
+"machine",
+"CogNet"
+],
+"der April": [
+"april",
+"CogNet"
+],
+"der Respekt": [
+"respect",
+"CogNet"
+],
+"der Hunger": [
+"hunger",
+"CogNet"
+],
+"wild": [
+"wild",
+"CogNet"
+],
+"das Risiko": [
+"risk",
+"CogNet"
+],
+"die Post": [
+"post",
+"CogNet"
+],
+"der Schlaf": [
+"sleep",
+"CogNet"
+],
+"die Adresse": [
+"address",
+"CogNet"
+],
+"das Fleisch": [
+"flesh",
+"CogNet"
+],
+"träumen": [
+"dream",
+"CogNet"
+],
+"das Eis": [
+"ice",
+"IE-CoR 245"
+],
+"die Brücke": [
+"bridge",
+"CogNet"
+],
+"der Montag": [
+"monday",
+"CogNet"
+],
+"der Garten": [
+"garden",
+"CogNet"
+],
+"der Polizist": [
+"policeman",
+"CogNet"
+],
+"der Spieler": [
+"player",
+"CogNet"
+],
+"dick": [
+"thick",
+"IE-CoR 320"
+],
+"offiziell": [
+"official",
+"CogNet"
+],
+"warm": [
+"warm",
+"CogNet"
+],
+"der Mai": [
+"may",
+"CogNet"
+],
+"das Ohr": [
+"ear",
+"IE-CoR 208"
+],
+"springen": [
+"spring",
+"CogNet"
+],
+"die Pause": [
+"pause",
+"CogNet"
+],
+"der Idiot": [
+"idiot",
+"CogNet"
+],
+"der Kurs": [
+"course",
+"CogNet"
+],
+"die Linie": [
+"line",
+"CogNet"
+],
+"der Winter": [
+"winter",
+"CogNet"
+],
+"der Tee": [
+"tea",
+"CogNet"
+],
+"der Ring": [
+"ring",
+"CogNet"
+],
+"die Katze": [
+"cat",
+"CogNet"
+],
+"starten": [
+"start",
+"CogNet"
+],
+"das Radio": [
+"radio",
+"CogNet"
+],
+"sauer": [
+"sour",
+"CogNet"
+],
+"der Gast": [
+"guest",
+"CogNet"
+],
+"der Markt": [
+"market",
+"CogNet"
+],
+"liefern": [
+"deliver",
+"CogNet"
+],
+"der Keller": [
+"cellar",
+"CogNet"
+],
+"die Partei": [
+"party",
+"CogNet"
+],
+"der Stern": [
+"star",
+"IE-CoR 131"
+],
+"das Theater": [
+"theatre",
+"CogNet"
+],
+"der Kilometer": [
+"kilometre",
+"CogNet"
+],
+"das Restaurant": [
+"restaurant",
+"CogNet"
+],
+"der Soldat": [
+"soldier",
+"CogNet"
+],
+"die Operation": [
+"operation",
+"CogNet"
+],
+"der Engel": [
+"angel",
+"CogNet"
+],
+"der August": [
+"august",
+"CogNet"
+],
+"der Prinz": [
+"prince",
+"CogNet"
+],
+"täglich": [
+"daily",
+"CogNet"
+],
+"verbinden": [
+"bind",
+"CogNet"
+],
+"das Werk": [
+"work",
+"CogNet"
+],
+"der Sport": [
+"sport",
+"CogNet"
+],
+"der Juli": [
+"july",
+"CogNet"
+],
+"der September": [
+"september",
+"CogNet"
+],
+"die Kultur": [
+"culture",
+"CogNet"
+],
+"die Lüge": [
+"lie",
+"CogNet"
+],
+"hundert": [
+"hundred",
+"CogNet"
+],
+"privat": [
+"private",
+"CogNet"
+],
+"positiv": [
+"positive",
+"CogNet"
+],
+"das Wetter": [
+"weather",
+"CogNet"
+],
+"akzeptieren": [
+"accept",
+"CogNet"
+],
+"extrem": [
+"extreme",
+"CogNet"
+],
+"scharf": [
+"sharp",
+"IE-CoR 291"
+],
+"der Westen": [
+"west",
+"CogNet"
+],
+"der Alkohol": [
+"alcohol",
+"CogNet"
+],
+"der Strom": [
+"stream",
+"CogNet"
+],
+"die Presse": [
+"press",
+"CogNet"
+],
+"freundlich": [
+"friendly",
+"CogNet"
+],
+"der Hut": [
+"hat",
+"CogNet"
+],
+"der Norden": [
+"north",
+"CogNet"
+],
+"konzentrieren": [
+"concentrate",
+"CogNet"
+],
+"das Feld": [
+"field",
+"CogNet"
+],
+"der Patient": [
+"patient",
+"CogNet"
+],
+"die Tante": [
+"aunt",
+"CogNet"
+],
+"schwimmen": [
+"swim",
+"IE-CoR 316"
+],
+"der Juni": [
+"june",
+"CogNet"
+],
+"die Sicht": [
+"sight",
+"CogNet"
+],
+"der Agent": [
+"agent",
+"CogNet"
+],
+"die Prinzessin": [
+"princess",
+"CogNet"
+],
+"das Schwein": [
+"swine",
+"CogNet"
+],
+"existieren": [
+"exist",
+"CogNet"
+],
+"der Kuchen": [
+"cake",
+"CogNet"
+],
+"die Sendung": [
+"sending",
+"CogNet"
+],
+"die Universität": [
+"university",
+"CogNet"
+],
+"die Technik": [
+"technique",
+"CogNet"
+],
+"der Kollege": [
+"colleague",
+"CogNet"
+],
+"der Direktor": [
+"director",
+"CogNet"
+],
+"französisch": [
+"french",
+"CogNet"
+],
+"das Haar": [
+"hair",
+"CogNet"
+],
+"der Leiter": [
+"leader",
+"CogNet"
+],
+"kontrollieren": [
+"control",
+"CogNet"
+],
+"die Milch": [
+"milk",
+"CogNet"
+],
+"der Kuss": [
+"kiss",
+"CogNet"
+],
+"fern": [
+"far",
+"CogNet"
+],
+"die Heimat": [
+"home",
+"CogNet"
+],
+"rechnen": [
+"reckon",
+"CogNet"
+],
+"der Oktober": [
+"october",
+"CogNet"
+],
+"heilig": [
+"holy",
+"CogNet"
+],
+"vermissen": [
+"miss",
+"CogNet"
+],
+"der Osten": [
+"east",
+"CogNet"
+],
+"der Fan": [
+"fan",
+"CogNet"
+],
+"der Schuh": [
+"shoe",
+"CogNet"
+],
+"politisch": [
+"political",
+"CogNet"
+],
+"der Haufen": [
+"heap",
+"CogNet"
+],
+"das Monster": [
+"monster",
+"CogNet"
+],
+"die Flucht": [
+"flight",
+"CogNet"
+],
+"der Hintergrund": [
+"background",
+"CogNet"
+],
+"schmecken": [
+"smack",
+"CogNet"
+],
+"der Schatten": [
+"shadow",
+"IE-CoR 8269"
+],
+"aktiv": [
+"active",
+"CogNet"
+],
+"der November": [
+"november",
+"CogNet"
+],
+"der Sturm": [
+"storm",
+"CogNet"
+],
+"der Ton": [
+"tone",
+"CogNet"
+],
+"die Medizin": [
+"medicine",
+"CogNet"
+],
+"der März": [
+"march",
+"CogNet"
+],
+"die Jugend": [
+"youth",
+"CogNet"
+],
+"binden": [
+"bind",
+"CogNet"
+],
+"definitiv": [
+"definitely",
+"CogNet"
+],
+"der Politiker": [
+"politician",
+"CogNet"
+],
+"der Stil": [
+"style",
+"CogNet"
+],
+"das Publikum": [
+"public",
+"CogNet"
+],
+"warnen": [
+"warn",
+"CogNet"
+],
+"international": [
+"international",
+"CogNet"
+],
+"der Motor": [
+"motor",
+"CogNet"
+],
+"die Reaktion": [
+"reaction",
+"CogNet"
+],
+"nackt": [
+"naked",
+"CogNet"
+],
+"die Generation": [
+"generation",
+"CogNet"
+],
+"der Süden": [
+"south",
+"CogNet"
+],
+"das Papier": [
+"paper",
+"CogNet"
+],
+"blind": [
+"blind",
+"CogNet"
+],
+"das Eisen": [
+"iron",
+"CogNet"
+],
+"verbieten": [
+"forbid",
+"CogNet"
+],
+"der Mond": [
+"moon",
+"IE-CoR 2232"
+],
+"der Fisch": [
+"fish",
+"IE-CoR 220"
+],
+"der Dienstag": [
+"tuesday",
+"CogNet"
+],
+"das Brot": [
+"bread",
+"CogNet"
+],
+"der Wolf": [
+"wolf",
+"CogNet"
+],
+"null": [
+"null",
+"CogNet"
+],
+"der Donnerstag": [
+"thursday",
+"CogNet"
+],
+"die Geburt": [
+"birth",
+"CogNet"
+],
+"der Dezember": [
+"december",
+"CogNet"
+],
+"studieren": [
+"study",
+"CogNet"
+],
+"die Freundschaft": [
+"friendship",
+"CogNet"
+],
+"der Kapitän": [
+"captain",
+"CogNet"
+],
+"der Geschmack": [
+"smack",
+"CogNet"
+],
+"nervös": [
+"nervous",
+"CogNet"
+],
+"das Gas": [
+"gas",
+"CogNet"
+],
+"das Knie": [
+"knee",
+"IE-CoR 2456"
+],
+"brennen": [
+"burn",
+"IE-CoR 193"
+],
+"betrunken": [
+"drunken",
+"CogNet"
+],
+"das Museum": [
+"museum",
+"CogNet"
+],
+"fliehen": [
+"flee",
+"CogNet"
+],
+"küssen": [
+"kiss",
+"CogNet"
+],
+"das Netz": [
+"net",
+"CogNet"
+],
+"das Taxi": [
+"taxi",
+"CogNet"
+],
+"sexy": [
+"sexy",
+"CogNet"
+],
+"reiten": [
+"ride",
+"CogNet"
+],
+"die Brust": [
+"breast",
+"CogNet"
+],
+"der Stock": [
+"stick",
+"IE-CoR 310"
+],
+"die Kleidung": [
+"clothing",
+"CogNet"
+],
+"das Schild": [
+"shield",
+"CogNet"
+],
+"der Stoff": [
+"stuff",
+"CogNet"
+],
+"gelb": [
+"yellow",
+"IE-CoR 7535"
+],
+"senden": [
+"send",
+"CogNet"
+],
+"der Tanz": [
+"dance",
+"CogNet"
+],
+"der Januar": [
+"january",
+"CogNet"
+],
+"braun": [
+"brown",
+"CogNet"
+],
+"negativ": [
+"negative",
+"CogNet"
+],
+"das Grab": [
+"grave",
+"CogNet"
+],
+"beschreiben": [
+"describe",
+"CogNet"
+],
+"der Priester": [
+"priest",
+"CogNet"
+],
+"die Religion": [
+"religion",
+"CogNet"
+],
+"bluten": [
+"bleed",
+"CogNet"
+],
+"das Konzert": [
+"concert",
+"CogNet"
+],
+"das Schwert": [
+"sword",
+"CogNet"
+],
+"die Klinik": [
+"clinic",
+"CogNet"
+],
+"der Knochen": [
+"knuckle",
+"CogNet"
+],
+"der Planet": [
+"planet",
+"CogNet"
+],
+"fantastisch": [
+"fantastic",
+"CogNet"
+],
+"das Talent": [
+"talent",
+"CogNet"
+],
+"der Hammer": [
+"hammer",
+"CogNet"
+],
+"parken": [
+"park",
+"CogNet"
+],
+"der Februar": [
+"february",
+"CogNet"
+],
+"der Schnee": [
+"snow",
+"IE-CoR 303"
+],
+"elf": [
+"eleven",
+"CogNet"
+],
+"die Blume": [
+"flower",
+"CogNet"
+],
+"typisch": [
+"typical",
+"CogNet"
+],
+"die Bombe": [
+"bomb",
+"CogNet"
+],
+"das Ei": [
+"egg",
+"CogNet"
+],
+"das Labor": [
+"lab",
+"CogNet"
+],
+"die Zelle": [
+"cell",
+"CogNet"
+],
+"die Toilette": [
+"toilet",
+"CogNet"
+],
+"das Gewicht": [
+"weight",
+"CogNet"
+],
+"der Zucker": [
+"sugar",
+"CogNet"
+],
+"die Jacke": [
+"jacket",
+"CogNet"
+],
+"die Panik": [
+"panic",
+"CogNet"
+],
+"leiten": [
+"lead",
+"CogNet"
+],
+"die Zunge": [
+"tongue",
+"IE-CoR 327"
+],
+"grüßen": [
+"greet",
+"CogNet"
+],
+"das Virus": [
+"virus",
+"CogNet"
+],
+"kompliziert": [
+"complicated",
+"CogNet"
+],
+"der Charakter": [
+"character",
+"CogNet"
+],
+"trainieren": [
+"train",
+"CogNet"
+],
+"die Droge": [
+"drug",
+"CogNet"
+],
+"füllen": [
+"fill",
+"CogNet"
+],
+"das Gras": [
+"grass",
+"IE-CoR 230"
+],
+"diskutieren": [
+"discuss",
+"CogNet"
+],
+"der Sand": [
+"sand",
+"IE-CoR 284"
+],
+"waschen": [
+"wash",
+"IE-CoR 334"
+],
+"reparieren": [
+"repair",
+"CogNet"
+],
+"die Truppe": [
+"troupe",
+"CogNet"
+],
+"trocken": [
+"dry",
+"IE-CoR 205"
+],
+"russisch": [
+"russian",
+"CogNet"
+],
+"wecken": [
+"wake",
+"CogNet"
+],
+"der Käse": [
+"cheese",
+"CogNet"
+],
+"schwören": [
+"swear",
+"CogNet"
+],
+"der Hafen": [
+"haven",
+"CogNet"
+],
+"die Kuh": [
+"cow",
+"CogNet"
+],
+"illegal": [
+"illegal",
+"CogNet"
+],
+"der Koch": [
+"cook",
+"CogNet"
+],
+"das Universum": [
+"universe",
+"CogNet"
+],
+"schämen": [
+"shame",
+"CogNet"
+],
+"die Schulter": [
+"shoulder",
+"CogNet"
+],
+"der Offizier": [
+"officer",
+"CogNet"
+],
+"spanisch": [
+"spanish",
+"CogNet"
+],
+"modern": [
+"modern",
+"CogNet"
+],
+"organisieren": [
+"organise",
+"CogNet"
+],
+"das Paket": [
+"packet",
+"CogNet"
+],
+"das Öl": [
+"oil",
+"CogNet"
+],
+"technisch": [
+"technical",
+"CogNet"
+],
+"der Pilot": [
+"pilot",
+"CogNet"
+],
+"telefonieren": [
+"telephone",
+"CogNet"
+],
+"die E-Mail": [
+"email",
+"CogNet"
+],
+"die Maske": [
+"mask",
+"CogNet"
+],
+"grau": [
+"grey",
+"CogNet"
+],
+"die Zigarette": [
+"cigarette",
+"CogNet"
+],
+"das Dutzend": [
+"dozen",
+"CogNet"
+],
+"das Rezept": [
+"recipe",
+"CogNet"
+],
+"pünktlich": [
+"punctual",
+"CogNet"
+],
+"die Maus": [
+"mouse",
+"CogNet"
+],
+"das Experiment": [
+"experiment",
+"CogNet"
+],
+"die Bibel": [
+"bible",
+"CogNet"
+],
+"die Pistole": [
+"pistol",
+"CogNet"
+],
+"die Katastrophe": [
+"catastrophe",
+"CogNet"
+],
+"die Ware": [
+"ware",
+"CogNet"
+],
+"spinnen": [
+"spin",
+"CogNet"
+],
+"wandern": [
+"wander",
+"CogNet"
+],
+"das Salz": [
+"salt",
+"IE-CoR 283"
+],
+"dünn": [
+"thin",
+"CogNet"
+],
+"das Motorrad": [
+"motorbike",
+"CogNet"
+],
+"das Fieber": [
+"fever",
+"CogNet"
+],
+"das Medikament": [
+"medication",
+"CogNet"
+],
+"duschen": [
+"douche",
+"CogNet"
+],
+"faul": [
+"foul",
+"CogNet"
+],
+"das Datum": [
+"date",
+"CogNet"
+],
+"die Suppe": [
+"soup",
+"CogNet"
+],
+"der Apfel": [
+"apple",
+"CogNet"
+],
+"hungrig": [
+"hungry",
+"CogNet"
+],
+"die Wäsche": [
+"wash",
+"CogNet"
+],
+"das Ticket": [
+"ticket",
+"CogNet"
+],
+"intelligent": [
+"intelligent",
+"CogNet"
+],
+"das Hobby": [
+"hobby",
+"CogNet"
+],
+"die Butter": [
+"butter",
+"CogNet"
+],
+"das Sofa": [
+"sofa",
+"CogNet"
+],
+"der Salat": [
+"salad",
+"CogNet"
+],
+"backen": [
+"bake",
+"CogNet"
+],
+"der Reis": [
+"rice",
+"CogNet"
+],
+"kühl": [
+"cool",
+"CogNet"
+],
+"der Supermarkt": [
+"supermarket",
+"CogNet"
+],
+"der Herd": [
+"hearth",
+"CogNet"
+],
+"der Zahn": [
+"tooth",
+"IE-CoR 328"
+],
+"das Passwort": [
+"password",
+"CogNet"
+],
+"die Lampe": [
+"lamp",
+"CogNet"
+],
+"regnen": [
+"rain",
+"CogNet"
+],
+"der Durst": [
+"thirst",
+"CogNet"
+],
+"die Nichte": [
+"niece",
+"CogNet"
+],
+"die Banane": [
+"banana",
+"CogNet"
+],
+"die Seife": [
+"soap",
+"CogNet"
+],
+"der Pfeffer": [
+"pepper",
+"CogNet"
+],
+"die Tomate": [
+"tomato",
+"CogNet"
+],
+"die Bäckerei": [
+"bakery",
+"CogNet"
+],
+"die Nudel": [
+"noodle",
+"CogNet"
+],
+"die Socke": [
+"sock",
+"CogNet"
+],
+"roh": [
+"raw",
+"CogNet"
+],
+"durstig": [
+"thirsty",
+"CogNet"
+]
+}

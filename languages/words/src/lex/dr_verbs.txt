@@ -110,7 +110,7 @@ to touch|toTu.toTT|muTTukuNTAnu,muTTukunnAnu,muTTukOva|muTTu,muTTide
 to carry|cuma.cumant.s|mOstAnu,mOzAnu,mOya|horu,hotte
 to hide (something)|maRai.maRaitt.s|dAstAnu,dAcAnu,dAca|bacciDu,bacciTTe
 to show|kATTu.kATTin|cUpistAnu,cUpincAnu,cUpinca|tOrisu,tOriside
-to appear, to seem|tOnRu.tOnRin|anipistundi,anipincindi,anipinca|anisu,anisitu.n
+to appear, to seem|tOnRu.tOnRin.n|anipistundi,anipincindi,anipinca|anisu,anisitu.n
 to be seen, to be visible|teri.terint.n|kanipistAnu,kanipincAnu,kanipinca|kANisu,kANiside
 to search, to look for|tETu.tETin|vetukutAnu,vetikAnu,vetaka|huDuku,huDukide
 to find|kaNTupiTi.kaNTupiTitt.s|kanukkuNTAnu,kanukkunnAnu,kanukkOva|kaNDuhiDi,kaNDuhiDide

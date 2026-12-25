@@ -1,0 +1,69 @@
+#determiner
+several, many (formal)|palvERu|anEka|anEka
+more, further|mElum|mariMta|innaSTu
+the most, extremely (formal)|mika|atyaMta|atyaMta
+very (alternative)|mika|bAgA|bahaLa
+huge|mAperum|bhArI|bxhat
+small (alternative)|cinna|cinna|saNNa
+certain, particular|kuRippiTTa|nirdiSTa|nirdiSTa
+both of them, the two people|iruvarum~reNTu pErum|iddarU|ibbarU
+the remaining|mIti~mIdi|migilina|uLida
+each one, one apiece|ALukku onRu~ALukku oNNu|talA okaTi|taLA oMdu
+sufficient, how many ever|vENTiya aLavu|kAvalasinaMta|bEkAdaSTu
+#postposition
+of (formal), belonging to|uTaiya~ODa|yokka|-
+such as|pOnRa|vaMTi|muMtAda
+on, upon (formal)|mItu~mIdu|mIda|mEle
+by means of (formal)|mUlam|dvArA|mUlaka
+ago|munpu~munnADi|kritaM|hiMde
+next to|aTuttu~aDuttu|pakkana|pakkadalli
+among|iTaiyE~naDuvula|lO|paiki
+for the purpose of (doing)|ataRkAka~adukkAga|kOsaM|Oskara
+#conjunction
+and (formal)|maRRum|mariyu|hAgU
+that, called (joining clauses)|ena|ani|eMdu
+because (formal)|EnenRAl|eMdukaMTE|EkeMdare
+so (joining clauses)|AkaiyAl|kAbaTTi|hAgAgi
+however (formal)|eninum|ayitE|AdAgyU
+not only that|atu maTTumalla|aMtE kAdu|aSTE alla
+in this way (formal)|ivvARu|I vidhaMgA|I rIti
+#verb
+must, have to|vENTum~vENum|-|bEku
+can, is able to|muTiyum~muDiyum|galanu|ballenu,balle
+cannot|muTiyAtu~muDiyAdu|lEnu|Agalla
+may, is allowed|-|vaccu|bahudu
+I know|teriyum|telusu|gottu
+I don't know|teriyAtu~teriyAdu|teliyadu|gottilla
+is not there, does not exist|illai~ille|lEdu|illa
+there is, it exists|irukkiRatu~irukku|uMdi|ide
+there are (things)|irukkinRana~irukku|unnAyi|ive
+there are (people)|irukkiRArkaL~irukkAGka|unnAru|iddAre
+I like it|piTikkum~piDikkum|iSTaM|iSTa
+I don't like it|piTikkAtu~piDikkAdu|iSTaM lEdu|iSTa illa
+it is enough|pOtum~pOdum|cAlu|sAku
+#adjective
+main, prominent|mukkiya|pramukha|pramukha
+excellent (formal)|ciRanta~siRanda|uttama|uttama
+terrible|payaGkaramAna~bayaGkaramAna|bhayaMkaramaina|bhayaMkara
+wonderful|aRputamAna|adbhutamaina|adbhuta
+serious, intense|tIviramAna|tIvramaina|tIvra
+lovely, dear|anpAna~anbAna|priyamaina|priya
+holy|punitamAna|pavitramaina|pavitra
+electric|miWcAra|vidyut|vidyut
+political|araciyal~arasiyal|rAjakIya|rAjakIya
+economic, financial|poruLAtAra|Arthika|Arthika
+international|carvatEca|aMtarjAtIya|aMtararASTrIya
+national|tEciya|jAtIya|rASTrIya
+religious|matac cArpu|matapara|dhArmika
+social|camUka~samUga|sAmAjika|sAmAjika
+military|rANuva|sainika|sainika
+medical|maruttuva|vaidya|vaidyakIya
+mental|mana|mAnasika|mAnasika
+human|manita~manida|mAnava|mAnava
+#noun
+the public|potumakkaL|prajalu|sArvajanikaru
+period, duration|kAlam|vyavadhi|avadhi
+relationship by marriage, in-laws|campanti|viyyaMkulu|bIgaru
+elder brother's wife|aNNi|vadina|attige
+husband's younger brother|kozhuntan|maridi|maiduna
+wife's younger sister|kozhunti|maradalu|nAdini

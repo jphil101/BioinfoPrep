@@ -1,0 +1,104 @@
+My name is Ravi.|en peyar ravi~en pEru ravi|nA pEru ravi|nanna hesaru ravi
+What is your name?|uGkaL peyar enna~uGga pEru enna|mI pEru EmiTi|nimma hesaru Enu
+How are you?|nIGkaL eppaTi irukkiRIrkaL~nIGga eppaDi irukkIGga|mIru elA unnAru|nIvu hEgiddIri
+I am fine.|nAn nanRAka irukkiREn~nAn nallA irukkEn|nEnu bAgunnAnu|nAnu cennAgiddIni
+Where are you from?|uGkaL Ur etu~uGga Uru edu|mIdi E Uru|nimma Uru yAvudu
+We live in this village.|nAGkaL inta kirAmattil vAzhkiROm~nAGga inda kirAmattula irukkOm|mEmu I grAmaMlO uMTunnAmu|nAvu I haLLiyalli vAsisuttEve
+I am learning Tamil / Telugu / Kannada.|nAn tamizh kaRRuk koNTirukkiREn~nAn tamizh kattukkiTTirukkEn|nEnu telugu nErcukuMTunnAnu|nAnu kannaDa kaliyuttiddEne
+I don't know Tamil / Telugu / Kannada well.|enakku tamizh nanRAkat teriyAtu~enakku tamizh nallA teriyAdu|nAku telugu bAgA rAdu|nanage kannaDa cennAgi baruvudilla
+Please speak slowly.|tayavuceytu metuvAkap pEcuGkaL~konjam meduvA pEsuGga|dayacEsi nemmadigA mATlADaMDi|dayaviTTu nidhAnavAgi mAtADi
+Say it once more.|innoru muRai colluGkaL~innoru taDave solluGga|iMkOsAri ceppaMDi|innoMdu sala hELi
+I did not understand.|enakkup puriyavillai~enakku puriyale|nAku arthaM kAlEdu|nanage arthavAgalilla
+Thank you for your help.|uGkaL utavikku nanRi~uGga odavikku nandri|mI sahAyAniki dhanyavAdAlu|nimma sahAyakke dhanyavAdagaLu
+Sorry, I am late.|mannikkavum, tAmatamAkiviTTatu~sAri, lET AyiDuccu|kSamiMcaMDi, AlasyaM ayiMdi|kSamisi, taDavAyitu
+Who is this man?|inta manitan yAr~inda ALu yAru|I maniSi evaru|I manuSya yAru
+She is my elder sister.|avaL en akkA~ava en akkA|Ame mA akka|avaLu nanna akka
+My mother is cooking food.|en ammA cAppATu camaikkiRAr~en ammA sAppADu samaikkirAGga|mA amma bhOjanaM vaMDutuMdi|nanna amma aDuge mADuttiddAre
+My father went to work.|en appA vElaikkup pOnAr~en appA vElekku pOnAru|mA nAnna paniki veLLAru|nanna appa kelasakke hOdaru
+My younger brother is studying in school.|en tampi paLLiyil paTikkiRAn~en tambi skUlla paDikkirAn|mA tammuDu baDilO caduvutunnADu|nanna tamma zAleyalli OduttiddAne
+How many brothers and sisters do you have?|uGkaLukku ettanai uTanpiRantOr~uGgaLukku ettane kUDapporandavaGga|mIku eMtamaMdi tObuTTuvulu|nimage eSTu jana oDahuTTidavaru
+I have two children.|enakku iraNTu kuzhantaikaL~enakku reNDu pasaGga|nAku iddaru pillalu|nanage ibbaru makkaLu
+My daughter is five years old.|en makaLukku aintu vayatu~en magaLukku anju vayasu|mA kUturiki aidELLu|nanna magaLige aidu varSa
+Grandmother tells a story.|pATTi katai colkiRAr~pATTi kade solRAGga|ammamma katha cebutuMdi|ajji kathe hELuttAre
+The child is crying.|kuzhantai azhukiRatu~kozhande azhudu|pilla EDustuMdi|magu aLuttide
+The baby is sleeping.|kuzhantai tUGkukiRatu~kozhande tUGgudu|pasipApa nidrapOtuMdi|zizu malagide
+My friend is coming today.|en naNpan inRu varukiRAn~en fraND innikki varAn|nA snEhituDu I rOju vastunnADu|nanna snEhita ivattu baruttAne
+Guests came home.|viruntinar vITTukku vantArkaL~virundALi vITTukku vandAGga|atithulu iMTiki vaccAru|atithigaLu manege baMdaru
+Tomorrow is my younger sister's wedding.|nALai en taGkaiyin kalyANam~nALekki en taGgacci kalyANam|rEpu mA cellelu peLLi|nALe nanna taGgiya maduve
+Today is my birthday.|inRu en piRanta nAL~innikki en poRanda nAL|I rOju nA puTTinarOju|ivattu nanna huTTuhabba
+Her husband is a doctor.|avaL kaNavar oru maruttuvar~ava vITTukkAraru oru DAkTar|Ame bharta vaidyuDu|avaLa gaMDa vaidya
+His wife works in a bank.|avan manaivi vaGkiyil vElai ceykiRAL~avan poNDATTi bEGkla vEle seyRA|atani bhArya byAMkulO panicEstuMdi|avana heMDati byAMkinalli kelasa mADuttALe
+Our family is big.|eGkaL kuTumpam periyatu~eGga kuDumbam perusu|mA kuTuMbaM peddadi|namma kuTuMba doDDadu
+Come in and sit down.|uLLE vantu uTkAruGkaL~uLLe vandu ukkAruGga|lOpaliki vacci kUrcOMDi|oLage baMdu kuLitukoLLi
+What do you want?|uGkaLukku enna vENTum~uGgaLukku enna vENum|mIku Emi kAvAli|nimage Enu bEku
+I want water.|enakkut taNNIr vENTum~enakku taNNi vENum|nAku nILLu kAvAli|nanage nIru bEku
+I don't want tea.|enakku TI vENTAm~enakku TI vEDAm|nAku TI vaddu|nanage TI bEDa
+Have you eaten?|cAppiTTIrkaLA~sAppiTTIGgaLA|mIru tinnArA|nIvu UTa mADidirA
+I am very hungry.|enakku mikavum pacikkiRatu~enakku rombA pasikkudu|nAku cAlA AkaligA uMdi|nanage tuMbA hasivAgide
+I am thirsty.|enakkut tAkamAka irukkiRatu~enakku tAgamA irukku|nAku dAhaMgA uMdi|nanage bAyArikeyAgide
+Drink a little coffee.|konjam kApi kuTiyuGkaL~konjam kAppi kuDiGga|koMceM kAphI tAgaMDi|svalpa kAphi kuDiyiri
+There is no sugar in the milk.|pAlil carkkarai illai~pAlla sakkare ille|pAlalO cakkera lEdu|hAlinalli sakkare illa
+This curry is very spicy.|inta kuzhampu mikavum kAramAka irukkiRatu~inda kozhambu rombA kAramA irukku|I kUra cAlA kAraMgA uMdi|I sAru tuMbA khAravAgide
+The food is tasty.|cAppATu cuvaiyAka irukkiRatu~sAppADu nallA irukku|bhOjanaM ruciyagA uMdi|UTa ruciyAgide
+We eat rice and dal every day.|nAGkaL tinamum cORum paruppum cAppiTukiROm~nAGga tenamum sORum paruppum sAppiDuROm|mEmu rOjU annaM pappu tiMTAmu|nAvu dinAlU anna mattu bELe tinnuttEve
+I do not eat meat.|nAn iRaicci cAppiTuvatillai~nAn kari sAppiDa mATTEn|nEnu mAMsaM tinanu|nAnu mAMsa tinnuvudilla
+Buy vegetables and fruit in the market.|cantaiyil kAykaRikaLum pazhaGkaLum vAGkuGkaL~mArkeTla kAykariyum pazhamum vAGguGga|bajArulO kUragAyalu paMDlu konaMDi|mArukaTTeyalli tarakAri mattu haNNu koLLi
+One kilo of onions, how much?|oru kilO veGkAyam evvaLavu~oru kilO veGgAyam evLo|oka kilO ullipAyalu eMta|oMdu kilO IruLLi eSTu
+Eat a banana.|oru vAzhaippazham cAppiTu~oru vAzhappazham sAppiDu|oka araTipaMDu tinu|oMdu bALehaNNu tinnu
+Add salt to the sambar.|cAmpAril uppu pOTu~sAmbArla uppu pODu|sAMbArulO uppu vEyi|sAMbArige uppu hAku
+Mother makes dosa in the morning.|ammA kAlaiyil tOcai cuTukiRAr~ammA kAlele dOse suDuRAGga|amma udayaM dOsa vEstuMdi|amma beLigge dOse mADuttAre
+Do you eat fish?|nIGkaL mIn cAppiTuvIrkaLA~nIGga mIn sAppiDuvIGgaLA|mIru cEpalu tiMTArA|nIvu mInu tinnuttIrA
+This mango is sweet.|inta mAmpazham inippAka irukkiRatu~inda mAmbazham inippA irukku|I mAmiDipaMDu tiyyagA uMdi|I mAvina haNNu sihiyAgide
+Give me the bill.|pil koTuGkaL~billu kuDuGga|billu ivvaMDi|billu koDi
+Where is the bus stop?|pEruntu niRuttam eGkE irukkiRatu~bas sTAp eGge irukku|bassu sTApu ekkaDa uMdi|bas nildANa ellide
+The train comes at six o'clock.|rayil ARu maNikku varum~rayilu ARu maNikku varum|railu Aru gaMTalaku vastuMdi|railu Aru gaMTege baruttade
+How much is the ticket?|TikkeT evvaLavu~TikkeT evLo|TikeTTu eMta|TikeT eSTu
+Go straight, then turn right.|nErAkap pOy valatu pakkam tirumpuGkaL~nErA pOyi valadu pakkam tirumbuGga|tinnagA veLLi kuDi vaipu tiragaMDi|nEravAgi hOgi balakke tirugi
+The temple is on the left.|kOvil iTatu pakkam irukkiRatu~kOyil iDadu pakkam irukku|guDi eDama vaipu uMdi|dEvasthAna eDakke ide
+My house is near the school.|en vITu paLLikku pakkattil irukkiRatu~en vIDu skUlukku pakkattula irukku|mA illu baDi daggara uMdi|nanna mane zAleya hattira ide
+The hospital is far away.|maruttuvamanai tUrattil irukkiRatu~Aspattiri tUrattula irukku|Asupatri dUraMgA uMdi|Aspatre dUradallide
+Is there a bank here?|iGkE oru vaGki irukkiRatA~iGge oru bEGk irukkA|ikkaDa byAMku uMdA|illi byAMk ideyA
+Go quickly, the bus is leaving.|cIkkiram pO, pas kiLampukiRatu~sIkkiram pO, bas keLambudu|tvaragA veLLu, bassu bayaludErutuMdi|bEga hOgu, bas horaDuttide
+We are going by car.|nAGkaL kAril pOkiROm~nAGga kArla pORom|mEmu kArulO veLtunnAmu|nAvu kArinalli hOguttiddEve
+There is a lot of traffic on the road.|cAlaiyil niRaiya pOkkuvarattu irukkiRatu~rOTTula neRaiya TirApik irukku|rahadArilO cAlA TrAphik uMdi|rasteyalli tuMbA saMcAra ide
+He goes to the office by bicycle.|avan caikkiLil aluvalakam pOkiRAn~avan saikiLla ApIs pORAn|atanu saikil mIda AphIsuki veLtADu|avanu saikalnalli kacErige hOguttAne
+The plane flies in the sky.|vimAnam vAnattil paRakkiRatu~pLEn vAnattula parakkudu|vimAnaM AkAzaMlO egurutuMdi|vimAna AkAzadalli hAruttade
+Today is Monday.|inRu tiGkaTkizhamai~innikki tiGgakkezhame|I rOju sOmavAraM|ivattu sOmavAra
+What time is it?|ippOtu maNi enna~ippO maNi enna|ippuDu TaimeMta|Iga gaMTe eSTu
+Come at ten o'clock tomorrow.|nALai pattu maNikku vAruGkaL~nALekki pattu maNikku vAGga|rEpu padi gaMTalaku raMDi|nALe hattu gaMTege banni
+Yesterday it rained.|nERRu mazhai peytatu~nEttu mazhe penjudu|ninna vAna paDiMdi|ninne maLe bittu
+It is very hot today.|inRu mikavum veyilAka irukkiRatu~innikki rombA veyilA irukku|I rOju cAlA eMDagA uMdi|ivattu tuMbA bisilu ide
+It is cold at night.|iravil kuLirAka irukkiRatu~rAttirila kuLurA irukku|rAtri caligA uMTuMdi|rAtri caLi iruttade
+I get up at five in the morning.|nAn kAlai aintu maNikku ezhuntirukkiREn~nAn kAlele anju maNikku ezhundirippEn|nEnu udayaM aidu gaMTalaku lEstAnu|nAnu beLigge aidu gaMTege ELuttEne
+He sleeps in the afternoon.|avan matiyam tUGkukiRAn~avan madiyam tUGguvAn|atanu madhyAhnaM nidrapOtADu|avanu madhyAhna malaguttAne
+We will meet in the evening.|mAlaiyil cantippOm~sAyaGgAlam pAkkalAm|sAyaMtraM kaluddAM|saMje bhETiyAgONa
+Next week is a holiday.|aTutta vAram viTumuRai~aDutta vAram lIvu|vaccE vAraM selavu|muMdina vAra raje
+He was born last year.|avan pOna varuTam piRantAn~avan pOna varusam porandAn|atanu gata saMvatsaraM puTTADu|avanu kaLeda varSa huTTidanu
+One month has thirty days.|oru mAtattil muppatu nATkaL~oru mAsattula muppadu nAL|oka nelalO muppai rOjulu|oMdu tiMgaLalli mUvattu dina
+Wait a minute.|oru nimiTam kAttiruGkaL~oru nimisam iruGga|oka nimiSaM AgaMDi|oMdu nimiSa kAyiri
+I have no time.|enakku nEram illai~enakku TaimE ille|nAku samayaM lEdu|nanage samaya illa
+The shop is open.|kaTai tiRantirukkiRatu~kaDe torandirukku|koTTu terici uMdi|aMgaDi terediide
+Close the door.|katavai mUTu~kadave mUDu|talupu mUyi|bAgilu muccu
+Open the window.|jannalait tiRa~jannale tora|kiTikI teruvu|kiTaki tere
+Switch on the light.|viLakkaip pOTu~laiTTe pODu|laiT vEyi|laiTu hAku
+Where is my phone?|en pOn eGkE~en pOnu eGge|nA phOnu ekkaDa|nanna phOnu elli
+The key is on the table.|cAvi mEcai mEl irukkiRatu~sAvi mEse mEle irukku|tALaM cevi balla mIda uMdi|kIli kai mEjina mEle ide
+The cat is under the chair.|pUnai nARkAlikkuk kIzhE irukkiRatu~pUne sErukku kIzhe irukku|pilli kurcI kiMda uMdi|bekku kurciya keLage ide
+The dog is sleeping outside.|nAy veLiyE tUGkukiRatu~nAyi veLiye tUGgudu|kukka bayaTa nidrapOtuMdi|nAyi horage malagide
+Our house has three rooms.|eGkaL vITTil mUnRu aRaikaL uLLana~eGga vITTula mUNu rUm irukku|mA iMTlO mUDu gadulu unnAyi|namma maneyalli mUru kONegaLive
+The kitchen is small.|camaiyalaRai ciRiyatu~samaiyalarai cinnadu|vaMTagadi cinnadi|aDugemane cikkadu
+Wash your hands.|kaikaLaik kazhuvu~kaiye kazhuvu|cEtulu kaDukkO|kai toLedukO
+I bathe every day.|nAn tinamum kuLikkiREn~nAn tenamum kuLippEn|nEnu rOjU snAnaM cEstAnu|nAnu dinAlU snAna mADuttEne
+He is wearing a white shirt.|avan veLLaic caTTai pOTTirukkiRAn~avan veLLe saTTe pOTTirukkAn|atanu tella cokkA vEsukunnADu|avanu biLi aGgi hAkikoMDiddAne
+This sari is beautiful.|inta puTavai azhakAka irukkiRatu~inda poDave azhagA irukku|I cIra aMdaMgA uMdi|I sIre suMdaravAgide
+Take off your shoes outside.|kAlaNikaLai veLiyE kazhaRRuGkaL~seruppe veLiye kazhaTTuGga|ceppulu bayaTa vippaMDi|cappaliyannu horage bicci
+The clothes are wet.|tuNikaL IramAka irukkinRana~tuNi IramA irukku|baTTalu taDigA unnAyi|baTTegaLu oddeyAgive
+My head aches.|enakkut talai valikkiRatu~enakku tale valikkudu|nAku talanoppigA uMdi|nanage talenOvu ide
+I have a fever.|enakkuk kAyccal irukkiRatu~enakku kAccal irukku|nAku jvaraM uMdi|nanage jvara ide
+Take this medicine twice a day.|inta maruntai oru nALaikku iraNTu muRai cAppiTuGkaL~inda marunde oru nALaikku reNDu taDave sAppiDuGga|I maMdu rOjuku reMDusArlu vEsukOMDi|I auSadha dinakke eraDu sala tegedukoLLi
+Call the doctor immediately.|uTanE maruttuvarai azhaiyuGkaL~uDane DAkTare kUppiDuGga|veMTanE DAkTarni pilavaMDi|takSaNa vaidyarannu kareyiri
+My leg hurts.|en kAl valikkiRatu~en kAlu valikkudu|nA kAlu noppigA uMdi|nanna kAlu nOyuttide
+Her eyes are beautiful.|avaL kaNkaL azhakAnavai~ava kaNNu azhagA irukku|Ame kaLLu aMdaMgA uMTAyi|avaLa kaNNugaLu suMdaravAgive
+His hair is black.|avan muTi karuppu~avan muDi karuppu|atani juTTu nallagA uMdi|avana kUdalu kappu
+He has a big nose.|avanukku periya mUkku~avanukku periya mUkku|ataniki pedda mukku uMdi|avanige doDDa mUgu ide
+Open your mouth.|vAyait tiRa~vAye tora|nOru teruvu|bAyi tere

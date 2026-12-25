@@ -1,6 +1,6 @@
 import json,re,sys,glob,collections;S='/tmp/claude-0/s/540974363290/scratchpad/';sys.path.insert(0,S+'de_lib')
 import simplemma;from german_nouns.lookup import Nouns
-N=Nouns();V=json.load(open(S+'work/de_verbs.json'));LST=json.load(open('/home/user/BioinfoPrep/languages/words/data/de_list.json'))
+N=Nouns();V=json.load(open(S+'work/de_verbs.json'));LST=json.load(open(__import__('pathlib').Path(__file__).resolve().parent.parent/'data/de_list.json'))
 def flat(x):
     if isinstance(x,str):yield x
     elif isinstance(x,list):yield from (y for y in [' '.join(x)] ) if x and all(isinstance(i,str) for i in x) and len(x)==2 else x
@@ -33,6 +33,9 @@ def forms(w,p):
             if k in('grün','positiv'):F.update([k.capitalize(),k.capitalize()+'e'])
             if k=='hoch':F.update(['hohe','hohen','hoher','hohes','höher','höchsten'])
             if k in('dunkel','teuer','sauer'):F.update([k[:-2]+k[-1]+x for x in('e','er','en','es','em')])
+    F|={f.replace('ß','ss') for f in F if p=='verb' and 'ß' in f}
+    if k in('jeder','dieser','jener','welcher','mancher','jede','welche','diese','manche','solche','solcher'):F|={re.sub('er?$','',k)+x for x in('e','er','es','en','em')}
+    if k=='möchten':F|={'möchte','möchtest','möchtet','möchten'}
     return {x for x in F if x}
 FM=[forms(w,p) for w,g,p in LST]
 def toks(s):return re.findall(r"[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*",s)
