@@ -1,0 +1,179 @@
+Berlin ist eine große Stadt.|Berlin is a big city.
+Aus welchem Land kommst du?|Which country do you come from?
+Der Staat braucht mehr Geld.|The state needs more money.
+Das ist ein ruhiger Ort.|This is a quiet place.
+Ist dieser Platz noch frei?|Is this seat still free?
+An deiner Stelle würde ich bleiben.|In your place I would stay.
+Die Kinder spielen auf der Straße.|The children are playing in the street.
+Kennst du den Weg zum Bahnhof?|Do you know the way to the station?
+Hinter der Brücke müssen Sie links abbiegen.|After the bridge you have to turn left.
+In diesem Gebäude arbeite ich.|I work in this building.
+Im Park sind viele Bäume.|There are many trees in the park.
+Die Haltestelle ist gegenüber der Post.|The stop is opposite the post office.
+Wie komme ich zum Flughafen?|How do I get to the airport?
+Das Schiff liegt im Hafen.|The ship is in the harbour.
+Wir haben ein Zimmer im Hotel gebucht.|We've booked a room at the hotel.
+Das Geschäft öffnet um neun.|The shop opens at nine.
+Der Supermarkt ist bis acht Uhr offen.|The supermarket is open until eight.
+Auf dem Markt ist alles frisch.|Everything is fresh at the market.
+Ich muss noch zur Bank.|I still have to go to the bank.
+Wir gehen heute Abend ins Theater.|We're going to the theatre this evening.
+Das Museum ist montags zu.|The museum is closed on Mondays.
+In der Bibliothek muss man leise sein.|You have to be quiet in the library.
+Die Bäckerei verkauft auch Kaffee.|The bakery sells coffee too.
+Gibt es hier eine Apotheke?|Is there a pharmacy here?
+Er war fünf Jahre im Gefängnis.|He was in prison for five years.
+An der Grenze braucht man einen Pass.|You need a passport at the border.
+Wohnen Sie in dieser Gegend?|Do you live in this area?
+Wir fahren in die falsche Richtung.|We're going in the wrong direction.
+Im Norden ist es kälter als im Süden.|It's colder in the north than in the south.
+Die Sonne geht im Osten auf.|The sun rises in the east.
+Im Westen nichts Neues.|All quiet in the west.
+Ich möchte die ganze Welt sehen.|I want to see the whole world.
+Die Erde ist rund.|The earth is round.
+Der Himmel ist heute ganz blau.|The sky is completely blue today.
+Heute Nacht sieht man den Mond und die Sterne.|Tonight you can see the moon and the stars.
+Der See ist tief und sehr kalt.|The lake is deep and very cold.
+Der Fluss fließt durch die Stadt.|The river flows through the city.
+Am Strand liegen viele Leute in der Sonne.|Many people are lying in the sun on the beach.
+Auf der Insel gibt es keine Autos.|There are no cars on the island.
+Er geht am Sonntag gern in den Bergen wandern.|On Sundays he likes hiking in the mountains.
+Die Tiere leben im Wald.|The animals live in the forest.
+Unter dem Baum liegt eine Katze.|A cat is lying under the tree.
+Die Blume braucht Wasser und Licht.|The flower needs water and light.
+Das Gras ist nass.|The grass is wet.
+Schreib deinen Namen auf das Blatt.|Write your name on the sheet of paper.
+Auf dem Feld steht ein Pferd.|A horse is standing in the field.
+Wirf keine Steine!|Don't throw stones!
+Die Kinder spielen im Sand.|The children are playing in the sand.
+Ich bin gern in der Natur.|I like being out in nature.
+Wie ist das Wetter bei euch?|What's the weather like where you are?
+Bei Regen nehme ich den Regenschirm mit.|When it rains I take the umbrella with me.
+Draußen liegt Schnee.|There is snow outside.
+Der Wind ist heute stark.|The wind is strong today.
+Nach dem Sturm hatten wir keinen Strom.|After the storm we had no electricity.
+Wir sitzen am Feuer und singen Lieder.|We're sitting by the fire singing songs.
+Ich brauche frische Luft.|I need fresh air.
+Im Schatten ist es kühl.|It's cool in the shade.
+Hast du Angst vor der Dunkelheit?|Are you afraid of the dark?
+Bei dieser Hitze kann ich nicht schlafen.|I can't sleep in this heat.
+Mein Lieblingstier ist der Hund.|My favourite animal is the dog.
+Die Kuh gibt Milch.|The cow gives milk.
+Das Zimmer sieht aus wie bei den Schweinen!|The room looks like a pigsty!
+Der Vogel kann nicht fliegen.|The bird can't fly.
+Die Katze jagt die Maus.|The cat is chasing the mouse.
+Pass auf, da ist eine Schlange!|Watch out, there's a snake!
+Der Wolf ist ein wildes Tier.|The wolf is a wild animal.
+Mein Auto ist kaputt, ich nehme den Bus.|My car is broken, I'm taking the bus.
+Der Zug hat zehn Minuten Verspätung.|The train is ten minutes late.
+Die Bahn ist heute pünktlich.|The train is on time today.
+Mit der U-Bahn geht es schneller.|It's faster by underground.
+Ich fahre mit dem Fahrrad zur Arbeit.|I cycle to work.
+Ruf bitte ein Taxi!|Please call a taxi!
+Er hat sein altes Motorrad verkauft.|He sold his old motorbike.
+Unser Flugzeug landet um sechs.|Our plane lands at six.
+Der Flug dauert neun Stunden.|The flight takes nine hours.
+Wir fahren mit dem Boot über den See.|We're crossing the lake by boat.
+Die Fahrt dauert drei Stunden.|The journey takes three hours.
+Gute Reise!|Have a good trip!
+Zahlen Sie mit Karte oder bar?|Are you paying by card or cash?
+Der Fahrer hat den Unfall nicht gesehen.|The driver didn't see the accident.
+Ohne Führerschein darfst du nicht fahren.|You're not allowed to drive without a licence.
+Morgens ist viel Verkehr auf der Autobahn.|There's a lot of traffic on the motorway in the morning.
+Der Reifen hat ein Loch.|The tyre has a hole.
+Der Motor läuft nicht.|The engine isn't running.
+Benzin ist schon wieder teurer.|Petrol is more expensive yet again.
+Wo ist Ihr Gepäck?|Where is your luggage?
+Nach der Arbeit bin ich immer müde.|After work I'm always tired.
+Sie hat einen neuen Job gefunden.|She found a new job.
+Was sind Sie von Beruf?|What do you do for a living?
+Das Unternehmen hat tausend Mitarbeiter.|The company has a thousand employees.
+Die Arbeiter fordern mehr Geld.|The workers are demanding more money.
+Der Besitzer des Hauses wohnt im Ausland, er ist kein Deutscher.|The owner of the house lives abroad; he is not German.
+Der Lehrer erklärt den Schülern die Regel.|The teacher explains the rule to the pupils.
+Meine Lehrerin spricht langsam und deutlich.|My teacher speaks slowly and clearly.
+Der Professor hat viele Studenten.|The professor has many students.
+Der Schauspieler spielt einen König.|The actor is playing a king.
+Mein Bruder ist Koch in einem Hotel.|My brother is a cook in a hotel.
+Der Bauer steht jeden Tag früh auf.|The farmer gets up early every day.
+Der Pilot begrüßt die Gäste an Bord.|The pilot welcomes the guests on board.
+Ohne meinen Anwalt sage ich nichts.|I'm saying nothing without my lawyer.
+Der Richter glaubt dem Zeugen nicht.|The judge doesn't believe the witness.
+Der Präsident hält heute eine Rede.|The president is giving a speech today.
+Der Bürgermeister kennt jeden im Ort.|The mayor knows everyone in town.
+Die Königin lebt in einem Schloss.|The queen lives in a castle.
+Der Prinz küsst die Prinzessin.|The prince kisses the princess.
+Die Soldaten folgen dem Befehl des Generals.|The soldiers follow the general's order.
+Der Offizier gibt den Befehl.|The officer gives the order.
+Der Polizist verhaftet den Mörder.|The policeman arrests the murderer.
+Ruf die Polizei!|Call the police!
+Der Agent arbeitet für die Regierung.|The agent works for the government.
+Das Opfer lebt noch.|The victim is still alive.
+Du bist mein Held!|You are my hero!
+Der Priester spricht über Gott.|The priest is talking about God.
+Zum Teufel, was machst du da?|What the devil are you doing there?
+Du bist ein Engel!|You're an angel!
+Glaubst du an Geister?|Do you believe in ghosts?
+Das ist gut für die Seele.|That's good for the soul.
+Fahr zur Hölle!|Go to hell!
+Sein Glaube ist sehr stark.|His faith is very strong.
+Welche Religion hat er?|What religion is he?
+Sie liest jeden Abend in der Bibel.|She reads the Bible every evening.
+Es ist ein Wunder, dass du lebst.|It's a miracle that you're alive.
+Das ist unser Schicksal.|This is our fate.
+Ich habe kein Geld dabei.|I don't have any money on me.
+Der Kaffee kostet drei Euro und fünfzig Cent.|The coffee costs three euros fifty.
+Tausend Dollar sind eine Menge Geld.|A thousand dollars is a lot of money.
+Der Preis ist zu hoch.|The price is too high.
+Das Bild hat keinen großen Wert.|The picture has no great value.
+Wir müssen mehr Steuern zahlen.|We have to pay more tax.
+Auf meinem Konto ist nichts mehr.|There's nothing left in my account.
+Kann ich mit Kreditkarte bezahlen?|Can I pay by credit card?
+Hast du Bargeld?|Do you have cash?
+Er hat hohe Schulden bei der Bank.|He has big debts with the bank.
+Danke für das schöne Geschenk!|Thank you for the lovely present!
+Mein Handy ist fast leer.|My phone is almost out of battery.
+Das Telefon klingelt.|The telephone is ringing.
+Ich warte auf einen wichtigen Anruf.|I'm waiting for an important phone call.
+Kannst du mir deine Nummer geben?|Can you give me your number?
+Ich habe gute Nachrichten.|I have good news.
+Schreib ihr doch einen Brief.|Why don't you write her a letter?
+Schicken Sie mir bitte eine E-Mail.|Please send me an email.
+Das Paket ist gestern angekommen.|The parcel arrived yesterday.
+Wie ist deine Adresse?|What's your address?
+Der Computer ist wieder abgestürzt, der Bildschirm ist schwarz.|The computer crashed again, the screen is black.
+Ich habe das Passwort für das Internet vergessen.|I forgot the password for the internet.
+Die Kamera macht tolle Fotos.|The camera takes great photos.
+Hast du den Film schon gesehen?|Have you seen the film yet?
+Ich habe das Video schon dreimal gesehen.|I've already watched the video three times.
+Mach den Fernseher aus!|Turn the TV off!
+Im Fernsehen kommt heute nichts.|There's nothing on television today.
+Im Radio läuft mein Lied.|My song is on the radio.
+Diese Sendung schaue ich jede Woche.|I watch this show every week.
+Welche Musik hörst du gern?|What music do you like listening to?
+Das Konzert war fantastisch.|The concert was fantastic.
+Ich lese gerade ein spannendes Buch.|I'm reading an exciting book right now.
+Mein Vater liest beim Frühstück die Zeitung.|My father reads the newspaper at breakfast.
+Öffnet das Buch auf Seite zwölf.|Open the book at page twelve.
+Das ist eine lange Geschichte.|That's a long story.
+Was bedeutet dieses Wort?|What does this word mean?
+Diesen Satz verstehe ich nicht.|I don't understand this sentence.
+Deutsch ist eine schwere Sprache.|German is a difficult language.
+Wie viele Buchstaben hat das Wort?|How many letters does the word have?
+Darf ich dir eine Frage stellen?|May I ask you a question?
+Ich warte noch auf eine Antwort.|I'm still waiting for an answer.
+Es war ein gutes Gespräch.|It was a good conversation.
+Das war nur ein Witz!|It was only a joke!
+Mein Englisch ist besser als mein Deutsch.|My English is better than my German.
+In Deutschland, Österreich und der Schweiz spricht man Deutsch.|German is spoken in Germany, Austria and Switzerland.
+Ein Deutscher und ein Franzose gehen in eine Bar.|A German and a Frenchman walk into a bar.
+Von England nach Frankreich fährt ein Zug.|A train runs from England to France.
+Meine Tante lebt seit Jahren in Amerika.|My aunt has lived in America for years.
+Hast du Papier und einen Stift?|Do you have paper and a pen?
+Schreibt die Wörter in euer Heft.|Write the words in your exercise book.
+Wir sind in derselben Klasse.|We're in the same class.
+Die Prüfung war leichter als gedacht.|The exam was easier than expected.
+Hast du deine Hausaufgaben gemacht?|Have you done your homework?
+Der Kurs beginnt nächsten Montag.|The course starts next Monday.
+Sie hat immer gute Noten.|She always gets good marks.
+Er hat aus seinen Fehlern gelernt.|He learned from his mistakes.
