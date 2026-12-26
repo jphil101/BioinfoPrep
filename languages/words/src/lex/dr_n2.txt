@@ -161,13 +161,13 @@ rat, mouse|eli|eluka|ili
 snake|pAmpu~pAmbu|pAmu|hAvu
 lizard|palli|balli|halli
 frog|tavaLai~tavaLe|kappa|kappe
-bird|paRavai~parave|pakSi|hakki
+bird|paRavai~paRave|pakSi|hakki
 crow|kAkkA|kAki|kAge
 parrot|kiLi|ciluka|giLi
 peacock|mayil|nemali|navilu
 pigeon|puRA|pAvuraM|pArivALa
 duck|vAttu|bAtu|bAtukOLi
-ant|eRumpu~erumbu|cIma|iruve
+ant|eRumpu~eRumbu|cIma|iruve
 mosquito|kocu~kosu|dOma|soLLe
 housefly|I|Iga|noNa
 bee|tEnI|tEneTIga|jEnunoNa

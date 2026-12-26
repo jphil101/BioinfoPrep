@@ -54,11 +54,25 @@ def cut(w,ends):
     for e in ends:
         if w.endswith(e) and len(w)-len(e)>=2:return w[:-len(e)]
     return None
+IRR={'te':{'illu':'iMTi iMTlO iMTiki iMTini iLLu iLLa','uNDaDaM':'uMdA unnA uMDE uMTU lEru lEvu','ceyyi':'cEti cEtu','cEyi':'cEti cEtu cEtulu','peddadi':'','veyyi':'veyyi vEla','kannu':'kaLLu kaLLa kaLLalO kaMTi','pannu':'paLLu paLLa','nIru':'nITi','nILLu':'nITi nILLa nILLatO','kALu':'kALLu kALLa kAli','kAlu':'kALLu kALLa kAli','cETTu':'ceTlu ceTla','ceTTu':'ceTlu ceTla','Uru':'ULLO ULLu ULLa','guDDu':'guDlu','baTTalu':'baTTa','kAvAli':'kAvAlA','telusu':'telusA','rAvaDaM':'rAnu rAlEdu rA rAku rAvAli ravaDAniki','veLLaDaM':'veLdAM veLLu veLLi veLLAlani veLLAli','rOju':'rOjulu rOjUla','snEhituDu':'snEhitul snEhitula','avvaDaM':'ayiMdi ayyAnu ayipOyiMdi avutuMdi avvAli','gadi':'gadulu gadulalO','rAyi':'rALLu rAti','gOru':'gOLLu','goDDu':'','pilla':'','manci':'maMcidi','pedda':'peddadi','cinna':'cinnadi','pAta':'pAtadi','kotta':'kottadi'},
+ 'kn':{'nIru':'nIrina nIrinalli nIriniMda','baru':'baMtu baMda baMde baMdaru baMdu baralu baraballa bA barabEku barabahudu baralla baruvudu baMdare','iru':'ittu iddAre idde iddaru ide iddEne iddEve ive irali','taru':'tA taMda taMdu taMde tanni','taMdu':'','Agu':'Ayitu Agide Ada AgabEku Agalla Agalilla Aguttade','bILu':'bitta bittu biddu bidditu bILa','hOgu':'hOyitu hOda','kai':'kaiya','ellA':'ella ellara ellaru','dhanyavAdagaLu':'dhanyavAda','kuLitukoLLu':'kuLitu kUtu kUta','obbaru':'obba obbana','koDu':'koTTa koTTu koTTe koDa','sAyu':'satta sattu','kIlikai':'kIlikai','nillu':'niMta niMtu','bareyu':'','tinnu':'tiMda tiMdu tiMde','eraDu':'','ettara':'','doDDa':'doDDadu','cikka':'cikkadu','haLeya':'haLeyadu','hosa':'hosadu'},
+ 'ta':{'pazhaiya':'pazhaya pazheya pazhasu pazhaiyatu pazhamaiyAna','naNpan':'freND freNDs freNDsODa freNDe naNpa','naNpar':'freND naNpa','mANavan':'mANavar sTUDaNTs','civappu':'sigappu','munnAl':'mun munnADi','koNTu vA':'','taru':'tarum','peyaku':'','peru':'','puttakam':'buk bukla bukkODa','mazhai':'mazhe','malai':'','un':'','nAn':'nAnum','Aku':'AccU AyiDuccu AkiviTTatu AyiRRu Akum AnAn','vITu':'vITTu vITTukku vITTil vITTai vITTula vITla vITTe','iru':'uLLa uLLana uLLatu','mE':'','mEl':'mEla mEle','periya':'periyatu perusu','ciRiya':'ciRiyatu cinnadu','tinamum':'tenamum','atikam':'atika adigam','paiyan':'payyan','payyan':'','paNNu':'paNRa paNRE paNRI','kai':'kaiyil kaiyai kaiyila','cuvar':'sevuttula sevuru cuvaril cuvarai','ARu':'ARRil ARRin Attula Attu','vA':'','varu':'vara varamATTEn varaNum varIGga varE vandu','pO':'pORE pOkalAm pOkaNum pOgaNum pOlAm','kiNaRu':'kiNaRRil keNattula'}}
+# the small verb that ends a compound (to do, to put, to come ...) in its usual sentence forms
+LIGHT={'te':{'ceyyaDaM':'cEs cEz cEyi cEya cEst ceyy','cEyaDaM':'cEs cEz cEyi cEya cEst ceyy','peTTaDaM':'peDut peTT peTTA peTTu peDat','avvaDaM':'ayi ayy avut avv','vEyaDaM':'vEs vEz vEst vEy veyy','ivvaDaM':'icc ist ivv','kOvaDaM':'kun kOv kuM kO koni kO','cEsukOvaDaM':'cEsuk','tIsukOvaDaM':'tIsuk','paDaDaM':'paDut paDD paDi paDat','pOvaDaM':'pO pOy pOt','rAvaDaM':'vacc vast rA','veLlaDaM':'veLt veLl veLd','veLLaDaM':'veLt veLL veLd','ceppaDaM':'cepp ceb','cUDaDaM':'cUs cUz cUD','unDaDaM':'uMd unn uMT','uMDaDaM':'uMd unn uMT','uNDaDaM':'uMd unn uMT uND'},
+ 'kn':{'mADu':'mAD','koDu':'koTT koD','hAku':'hAk','Agu':'Ay Ag Ad','hOgu':'hOg hOd hOy hO','baru':'baMd baMt baMda bar bA','koLLu':'koMD koLL kO','bILu':'bidd bitt bIL','paDu':'paTT paD','iDu':'iTT iD','iru':'idd it ide iru','hELu':'hEL','nODu':'nOD','biDu':'biTT biD','paDe':'paDed','hoDe':'hoDed'},
+ 'ta':{'cey':'cey paNN sey senj paNR','koTu':'koT kuDu koDu','eTu':'eT eDu','pO':'pO','pOTu':'pOT pOD','vai':'vai vey vekk vecc vait','koL':'koN koL kiTT kkO','paTu':'paT paD','vA':'va vA','viTu':'viT viD uTT uD','col':'col con so','naTattu':'naT naD','vAGku':'vAGk vAGg','pey':'pey penj','paNNu':'paNN paNR','iru':'iru irukk','aTi':'aTi aDi','piTi':'piTi piDi','kAN':'kaN kAN','muTi':'muTi muDi'}}
+def light(l,w):
+    if not hasattr(light,'m'):light.m={L:{CONV[L](k):[re.sub('[\u0b4d\u0bcd\u0c4d\u0ccd]$','',CONV[L](x)) for x in v.split()] for k,v in d.items()} for L,d in LIGHT.items()}
+    a,_,b=w.rpartition(' ');return [a+' '+x for x in light.m[l].get(b,[])]
+def irr(l,w):
+    if not hasattr(irr,'m'):irr.m={L:{CONV[L](k):[CONV[L](x) for x in v.split()] for k,v in d.items()} for L,d in IRR.items()}
+    return irr.m[l].get(w,[])
 def stems(l,w,sp,pos,forms):
     """spellings that count as this word in running text (the reader then allows an ending after them)"""
     S=[w]+([sp] if sp else [])
     if ' ' in w:
-        if pos!='verb':return [w]
+        if pos!='verb':
+            a,_,b=w.rpartition(' ');return [w]+[a+' '+x for x in irr(l,b)]
     if l=='ta':
         for x in list(S):
             if x.endswith('ம்'):S+=[x[:-2]+'த்த',x[:-2]+'ங்க',x[:-2]+'மா']
@@ -89,6 +103,9 @@ def stems(l,w,sp,pos,forms):
                 c=cut(f,['ತ್ತಿದ್ದೇನೆ','ತ್ತೇನೆ','ೆ','ತು'])
                 if c:S.append(c)
             if w.endswith('ು'):S.append(w[:-1]+'ಿ')
+    S+=irr(l,w)
+    if ' ' in w:
+        for x in [w]+([sp] if sp else []):S+=light(l,x)
     o=[]
     for s in S:
         s=s.strip()
@@ -145,13 +162,33 @@ def build(l):
         out.append(o)
     M={}
     for i,o in enumerate(out):
+        for s in(o['w'],o.get('sp')):M.setdefault(s,i) if s else None
+    for i,o in enumerate(out):
         for s in o['st']:M.setdefault(s,i)
     return out,jobs,M
 RX={'ta':'[\u0b80-\u0bff]+','te':'[\u0c00-\u0c7f]+','kn':'[\u0c80-\u0cff]+'}
-def sentences(l,M):
+EN_STOP={'to','a','the','of','in','on','at','be','something','someone','for','or','and','with','is','it','polite','casual','formal'}
+def senses(W):
+    G=collections.defaultdict(list)
+    for i,w in enumerate(W):
+        for x in {w['w'],w.get('sp',w['w'])}:G[x].append(i)
+    return {i:v for v in G.values() if len(v)>1 for i in v}
+def sense(W,D,ids,en):
+    """a spelling with several entries: pick the entry whose meaning is in the English line"""
+    E={x[:4] for x in re.findall('[a-z]+',en.lower())};o={}
+    for i in ids:
+        if i not in D:continue
+        f=lambda j:-len({x[:4] for x in re.findall('[a-z]+',W[j]['g'].lower().split(';')[0]) if x not in EN_STOP}&E)
+        o[i]=min([i]+[j for j in D[i] if j!=i],key=f)
+    return o
+SUF={'ta':{'uTan':'(ுடன்|ோட)$','Al':'(ால்|ால)$','il':'(ில்|ில|ல)$','inta':'^$'},'te':{'tO':'తో$','lO':'(లో|ల్లో)$','ki':'(కి|కు)$'},'kn':{'inda':'ಿಂದ$','alli':'ಲ್ಲಿ$','ige':'(ಿಗೆ|ಕ್ಕೆ)$'}}
+def suffixes(l,W):
+    d={CONV[l](k):re.compile(v) for k,v in SUF[l].items()}
+    return [(i,d[w['w']]) for i,w in enumerate(W) if w['w'] in d]
+def sentences(l,M,W):
     """own sentences: English|Tamil written~spoken|Telugu|Kannada in ASCII -> records; Tamil shows the spoken line first"""
     import glob
-    S=[];jobs=[];hit=set()
+    S=[];jobs=[];hit=set();DU=senses(W);SF=suffixes(l,W)
     for f in sorted(glob.glob(str(H/'sent'/'dr*.txt'))):
         for ln in open(f):
             p=ln.rstrip('\n').split('|')
@@ -168,6 +205,10 @@ def sentences(l,M):
             s['a']='s'+md(t);jobs.append([s['a'],t if l!='ta' else re.sub('[?!]','.',t),len(S)%2,.95])
             K,ids=spans(l,t,M);s['k']=K
             if 'wr' in s:ids|=spans(l,s['wr'],M)[1]
+            sw=sense(W,DU,ids,en);ids={sw.get(i,i) for i in ids};K[:]=[[a,b,sw.get(k,k)] for a,b,k in K]
+            E=set(re.findall('[a-z]+',en.lower()))
+            for i,rx in SF:
+                if set(re.findall('[a-z]+',W[i]['g'].lower()))&E&{'with','in','at','from','to','by','for','since'} and any(rx.search(x) and len(x)>3 for x in re.findall(RX[l],t+' '+s.get('wr',''))):ids.add(i)
             if not ids:continue
             s['lv']=max(ids);s['_']=ids;S.append(s);hit|=ids
     return S,jobs,hit
@@ -190,7 +231,7 @@ CREDIT={'ta':'Meanings and forms checked against IndoWordNet and corpora where p
 CREDIT['te']=CREDIT['ta'];CREDIT['kn']=CREDIT['ta'].replace('IndoWordNet','IndoWordNet, the Alar dictionary (V. Krishna)')
 if __name__=='__main__':
     for l in('ta','te','kn'):
-        W,J,M=build(l);L,LJ=LT.make(l,W);S,SJ,hit=sentences(l,M);by=collections.defaultdict(list)
+        W,J,M=build(l);L,LJ=LT.make(l,W);S,SJ,hit=sentences(l,M,W);by=collections.defaultdict(list)
         for i,s in enumerate(S):
             for k in s.pop('_'):by[k].append((len(s['k'])>8,max(0,s['lv']-k),len(s['k']),i))
         for i,w in enumerate(W):w['s']=[x[3] for x in sorted(by[i])[:2]]

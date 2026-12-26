@@ -21,7 +21,7 @@ elder brother|aNNan|annayya|aNNa
 younger brother|tampi~tambi|tammuDu|tamma
 elder sister|akkA|akka|akka
 younger sister|taGkacci~taGgacci|cellelu|taGgi
-brothers and sisters|uTanpiRantOr~kUDapporandavaGka|tObuTTuvulu|oDahuTTidavaru
+brothers and sisters|uTanpiRantOr~kUDapoRandavaGka|tObuTTuvulu|oDahuTTidavaru
 grandfather|tAttA|tAtayya|ajja
 grandmother|pATTi|ammamma|ajji
 grandmother (father's mother)|pATTi|nAnamma|ajji
@@ -85,7 +85,7 @@ finger|viral~veral|vElu|beraLu
 nail|nakam~nagam|gOru|uguru
 chest|mArpu~mAru|chAtI|ede
 heart|itayam~idayam|guNDe|hxdaya
-stomach, belly|vayiRu~vayaru|kaDupu|hoTTe
+stomach, belly|vayiRu~vayiRu|kaDupu|hoTTe
 back|mutuku~mudugu|vIpu|bennu
 waist|iTuppu~iDuppu|naDumu|soMTa
 leg, foot|kAl~kAlu|kAlu|kAlu
@@ -141,7 +141,7 @@ gate|vAcal~vAsal|gETu|gETu
 corner|mUlai~mUle|mUla|mUle
 courtyard, outside the house|muRRam~muttam|vAkili|aGgaLa
 garden|tOTTam|tOTa|tOTa
-well|kiNaRu~keNaru|bAvi|bAvi
+well|kiNaRu~keNaRu|bAvi|bAvi
 table|mEcai~mEse|balla|mEju
 table (casual)|TEpiL~TEbiL|TEbul|TEbal
 chair|nARkAli~sEr|kurcI|kurci
@@ -167,7 +167,7 @@ rubbish|kuppai~kuppe|cetta|kasa
 thing, object|poruL|vastuvu|vastu
 things, stuff|cAmAn~sAmAn|sAmAnu|sAmAnu
 umbrella|kuTai~kuDe|goDugu|chatri
-rope|kayiRu~kayaru|tADu|hagga
+rope|kayiRu~kayiRu|tADu|hagga
 needle|Uci~Usi|sUdi|sUji
 thread|nUl~nUlu|dAraM|dAra
 scissors|kattarikkOl~kattirikkOl|kattera|kattari
@@ -181,7 +181,7 @@ meal, lunch|matiya cAppATu~madiya sAppADu|madhyAhna bhOjanaM|madhyAhnada UTa
 breakfast|kAlai uNavu~Tippan|Tiphin|tiMDi
 dinner|iravu cAppATu~rAttiri sAppADu|rAtri bhOjanaM|rAtri UTa
 snack|palakAram~norukku|cirutiNDi|tiMDi
-cooked rice|cORu~sOru|annaM|anna
+cooked rice|cORu~sORu|annaM|anna
 rice (uncooked)|arici~arisi|biyyaM|akki
 water|taNNIr~taNNi|nILLu|nIru
 drinking water|kuTiwIr~kuDi taNNi|tAgunIru|kuDiyuva nIru
@@ -211,10 +211,10 @@ wheat|kOtumai~kOdume|gOdhuma|gOdhi
 flour|mAvu|piNDi|hiTTu
 egg|muTTai~muTTe|guDDu|moTTe
 fish|mIn~mInu|cEpa|mInu
-meat|iRaicci~kari|mAMsaM|mAMsa
+meat|iRaicci~kaRi|mAMsaM|mAMsa
 chicken|kOzhi|kODi|kOLi
 mutton|ATTiRaicci~maTTan|maTan|maTan
-vegetable|kAykaRi~kAykari|kUragAya|tarakAri
+vegetable|kAykaRi~kAykaRi|kUragAya|tarakAri
 fruit|pazham|paNDu|haNNu
 onion|veGkAyam|ullipAya|IruLLi
 garlic|pUNTu~pUNDu|vellulli|beLLuLLi

@@ -14,7 +14,7 @@ The keys are in the box.|cAvikaL peTTiyil irukkinRana~sAviGga peTTila irukku|tAL
 Please do not touch it.|tayavuceytu ataiyum toTAtIrkaL~adeyum toDAdIGga|dayacEsi dAnini muTTukOkaMDi|dayaviTTu adannu muTTabEDi
 Many people live in this city.|inta nakarattil pala makkaL vacikkiRArkaL~inda siTTila niRaiya pEr vasikkiRAGga|I nagaraMlO cAlA mandi prajalu nivasistunnAru|I nagaradalli halavu jana vAsisuttAre
 Can I come too?|nAnum kUTa varalAmA?~nAnum kUDa varalAmA?|nEnu kUDA rAvaccA?|nAnu kUDa barabahudA?
-All the children are sleeping.|ellA kuzhantaikaLum tUGkukiRArkaL~ellA kozhandeGgaLum tUGgurAGga|pillalu andarU nidrapOtunnAru|ellA makkaLU malagiddAre
+All the children are sleeping.|ellA kuzhantaikaLum tUGkukiRArkaL~ellA kozhandeGgaLum tUGguRAGga|pillalu andarU nidrapOtunnAru|ellA makkaLU malagiddAre
 The dog lost its toy.|nAy atan pommaiyait tolaittatu~nAy atODa bommeye toleccuDuccu|kukka dAni bommanu pOgoTTukuMdi|nAyi adara goMbeyannu kaLedukoMDitu
 Who is there?|aGkE yAr?~aGge yAru?|akkaDa evaru?|alli yAru?
 Come with me.|ennuTan vAruGkaL~en kUDa vAGga|nAtO raMDi|nanna jote banni
@@ -35,7 +35,7 @@ I think like that too.|nAnum appaTit tAn ninaikkiREn~nAnum appaDi dAn nenekkiREn
 Wash your face.|mukam kazhuvu~mUJji kazhuvu|mukhaM kaDukkO|mukha toLeduko
 He went along with his friends.|avar avaruTaiya naNparkaLuTan pOnAr~avaru avarODa freNDsODa pOnAru|Ayana tana snEhitulatO pATu veLLADu|avaru avara snEhitara jote hOdaru
 Our country is big.|nam nATu periyatu~namma nADu perusu|mana dEzaM peddadi|namma dEza doDDadu
-He sings like a bird.|avan paRavai pOlap pATukiRAn~avan parave mAdiri pADurAn|vADu pakSi lAgA pADatADu|avanu hakki hAge hADuttAne
+He sings like a bird.|avan paRavai pOlap pATukiRAn~avan paRave mAdiri pADuRAn|vADu pakSi lAgA pADatADu|avanu hakki hAge hADuttAne
 We found it through a friend.|oru naNpar mUlam atai kaNTupiTittOm~oru freND mUlamA ade kaNDupiDiccOm|oka snEhituDi dvArA dAnini kanukkunnAmu|obba snEhitana mUlaka adannu kaNDuhiDidevu
 What happened?|enna naTantatu?~enna naDandudu?|EmiTi jarigindi?|Enu naDeyitu?
 His death was a great loss.|avaruTaiya maraNam periya izhappu~avarODa sAvu periya izhappu|Ayana maraNaM pedda naSTaM|avara sAvu doDDa naSTa
@@ -44,13 +44,13 @@ Please say it again.|tayavuceytu mINTum colluGkaL~konjam tirumba solluGga|dayacE
 Give it to us.|atai eGkaLukkuk koTuGkaL~ade eGgaLukku kuDuGga|adi mAku ivvaMDi|adannu namage koDi
 There is a reason for that.|ataRku oru kAraNam irukkiRatu~adukku oru kAraNam irukku|dAniki oka kAraNaM uMdi|adakke ondu kAraNa ide
 Leave me!|ennai viTu!~enne viDu!|nannu vadulu!|nannannu biDu!
-Those are new shoes.|avai putiya kAlaNikaL~adu pudu sUs|avi kotta cepplulu|avu hosa cappaligaLu
+Those are new shoes.|avai putiya kAlaNikaL~adu pudu sUs|avi kotta ceppulu|avu hosa cappaligaLu
 That woman is my teacher.|anta peN en Aciriyar~anda poNNu en TIccar|A strI nA TIcar|A heNNu nanna TIcar
 I drink tea every day.|nAn ovvoru nALum tEnIr kuTippEn~nAn ovvoru nALum TI kuDippEn|nEnu prati rOju TI tAgutAnu|nAnu pratiyondu dinavU TI kuDiyuttEne
 There are trees around the house.|vITTaic cuRRi maraGkaL irukkinRana~vITTe sutti maraGga irukku|illu cuTTU ceTlu unnAyi|maneya sutta maragaLu ive
 Do you have another colour?|vERu niRam irukkiRatA?~vERe kalar irukkA?|vErE raMgu uNdA?|bEre baNNa ideyA?
 This is better than that.|atai viTa itu nallatu~ade viDa idu nalladu|dAni kaNTE idi mancidi|adakkinta idu oLLeyadu
-Do you hear me?|ennai kETkiRatA?~nAn pEsaradu kEkkudA?|nEnu vinipistunnAnA?|nanna mAtu kELisuttideyA?
+Do you hear me?|ennai kETkiRatA?~nAn pEsaRadu kEkkudA?|nEnu vinipistunnAnA?|nanna mAtu kELisuttideyA?
 The last part is good.|kaTaicip pakuti nanRAka irukkiRatu~kaDasi pagudi nallA irukku|civari bhAgaM bAguMdi|koneya bhAga cennAgide
 I will tell you later.|piRaku colkiREn~apRam solREn|tarvAta ceptAnu|AmEle hELuttEne
 Do it like this.|ippaTic ceyyuGkaL~ippaDi seyyuGga|ilA cEyaMDi|hIge mADi
@@ -91,7 +91,7 @@ Yes, I know.|Am, enakkut teriyum~AmA, enakku teriyum|avunu, nAku telusu|haudu, n
 When does the film end?|tiraippaTam eppOtu muTiyum?~paDam eppO muDiyum?|sinimA eppuDu mugustundi?|sinimA yAvAga mugiyuttade?
 My whole body hurts.|en uTampu muzhuvatum valikkiRatu~en oDambellAm valikkudu|nA zarIraM antA noppigA uMdi|nanna mai ella nOyuttide
 The other children went home.|maRRa kuzhantaikaL vITTukkup pOnArkaL~matta kozhandeGga vITTukku pOnAGga|migatA pillalu iMTiki veLLAru|itara makkaLu manege hOdaru
-The price is less here.|iGkE vilai kuRaivu~iGge vele koravu|ikkaDa dhara takkuva|illi bele kaDime
+The price is less here.|iGkE vilai kuRaivu~iGge vele koRavu|ikkaDa dhara takkuva|illi bele kaDime
 He hit the ball with his foot.|avan pantaik kAlAl aTittAn~avan bande kAlAla aDiccAn|vADu bantini kAlutO koTTADu|avanu ceMDannu kAlininda hoDeda
 The child sat on the floor.|kuzhantai taraiyil uTkArntatu~kozhande tarela ukkAndudu|pApa nEla mIda kUrcundi|magu nelada mEle kUtitu
 These are for you.|ivai uGkaLukkAka~idellAm uGgaLukkAga|ivi mI kOsaM|ivu nimagAgi
@@ -104,7 +104,7 @@ It is the same bus.|itu atE pEruntu~idu adE bas|idi adE bassu|idu adE bassu
 There is a tree in front of the house.|vITTiRku munnAl oru maram irukkiRatu~vITTukku munnADi oru maram irukku|iMTi mundu oka ceTTu uMdi|maneya munde ondu mara ide
 Keep the plate here.|taTTai iGkE vaiyuGkaL~taTTe iGge veyyiGga|paLLeM ikkaDa peTTaMDi|taTTe illi iDi
 I bought four tickets.|nAn nAnku TikkeTTukaL vAGkinEn~nAn nAlu TikkeT vAGginEn|nEnu nAlugu TikeTlu konnAnu|nAnu nAlku TikeT koMDe
-He sells vegetables.|avar kAykaRi viRkiRAr~avaru kAykari vikkiRAru|atanu kUragAyalu ammutADu|avaru tarakAri mAruttAre
+He sells vegetables.|avar kAykaRi viRkiRAr~avaru kAykaRi vikkiRAru|atanu kUragAyalu ammutADu|avaru tarakAri mAruttAre
 I believe you.|nAn unnai nampukiREn~nAn unne nambuREn|nEnu ninnu nammutAnu|nAnu ninnannu nambuttEne
 There is no need.|tEvai illai~tEve ille|avasaraM lEdu|agatya illa
 Do you know the way?|uGkaLukku vazhi teriyumA?~uGgaLukku vazhi teriyumA?|mIku dAri telusA?|nimage dAri gottA?
@@ -131,13 +131,13 @@ I am eating because I am hungry.|enakkup pacikkiRatu, EnenRAl nAn cAppiTavillai~
 This is the mango season.|itu mAmpazhap paruvam~idu mAmbazha sIsan|idi mAmiDi paNDla kAlaM|idu mAvina haNNina kAla
 Work according to the plan.|tiTTattin paTi vElai cey~tiTTattu paDi vEle sey|praNALika prakAraM pani cEyi|yOjaneya prakAra kelasa mADu
 The enemy is strong.|etiri valimaiyAnavan~ediri balamAnavan|zatruvu balamainavADu|zatru balazAli
-Walking is good for health.|naTappatu ArOkkiyattiRku nallatu~naDakkaradu ArOkkiyattukku nalladu|naDavaDaM ArOgyAniki mancidi|naDeyuvudu ArOgyakke oLLeyadu
+Walking is good for health.|naTappatu ArOkkiyattiRku nallatu~naDakkaRadu ArOkkiyattukku nalladu|naDavaDaM ArOgyAniki mancidi|naDeyuvudu ArOgyakke oLLeyadu
 I came two days ago.|nAn iraNTu nATkaLukku munpu vantEn~nAn reNDu nALekki munnADi vandEn|nEnu reNDu rOjula kritaM vaccAnu|nAnu eraDu dinagaLa hiMde baMde
 She runs a big company.|avar oru periya niRuvanattai naTattukiRAr~avaGga oru periya kampeniye naDattuRAGga|Ame oka pedda kaMpenIni nirvahistundi|avaru doDDa kaMpani nirvahisuttAre
 Please change the money.|paNattai mARRit tAruGkaL~kAse mAtti tAGga|Dabbu mArci ivvaMDi|haNa badalAyisi koDi
 Let us go there.|aGkE pOkalAm~aGge pOlAm|akkaDiki veLdAM|allige hOgONa
 Send me a message.|enakku oru ceyti anuppu~enakku oru mesEj anuppu|nAku oka sandEzaM paMpu|nanage ondu saMdEza kaLuhisu
-The old system is better.|pazhaiya muRai nallatu~pazhaya more nalladu|pAta vyavastha mancidi|haLeya vyavasthe oLLeyadu
+The old system is better.|pazhaiya muRai nallatu~pazhaya moRe nalladu|pAta vyavastha mancidi|haLeya vyavasthe oLLeyadu
 Stand here, please.|iGkE nilluGkaL~iGge nilluGga|ikkaDa nilabaDaMDi|illi nilli
 Which state are you from?|nIGkaL enta mAwilam?~nIGga enda mAnilam?|mIdi E rASTraM?|nimmadu yAva rAjya?
 Write your name here.|uGkaL peyarai iGkE ezhutuGkaL~uGga pEre iGge ezhuduGga|mI pEru ikkaDa rAyaMDi|nimma hesaru illi bareyiri
@@ -147,7 +147,7 @@ Did that really happen?|atu uNmaiyAka naTantatA?~adu uNmeyA naDandadA?|adi nijaM
 Tie the rope tightly.|kayiRRai iRukkik kaTTu~kayitte irukki kaTTu|tADu gaTTigA kaTTu|haggavannu gaTTiyAgi kaTTu
 The north is colder than the south.|teRkai viTa vaTakku kuLirAnatu~tekkeviDa vaDakku kuLirA irukkum|dakSiNaM kaNTE uttaraM calligA uNTundi|dakSiNakkiMta uttara taNNagiruttade
 The government built a school.|aracu oru paLLi kaTTiyatu~arasAGgam oru skUl kaTTuccu|prabhutvaM oka skUlu kaTTiMdi|sarkAra ondu zAle kaTTitu
-The government announced a new law.|aracu oru putiya caTTattai aRivittatu~arasAGgam oru pudu saTTatte arivicudu|prabhutvaM kotta caTTAnni prakaTincindi|sarkAra hosa kAnUnannu ghOSisitu
+The government announced a new law.|aracu oru putiya caTTattai aRivittatu~arasAGgam oru pudu saTTatte arikkudu|prabhutvaM kotta caTTAnni prakaTincindi|sarkAra hosa kAnUnannu ghOSisitu
 Her mother is a teacher.|avaLuTaiya ammA Aciriyar~avaLODa ammA TIccar|Ame amma TIcar|avaLa amma TIcar
 There is a crowd at the bus stand.|pEruntu wilaiyattil kUTTam irukkiRatu~bas sTANDla kUTTam irukku|bassu sTANDlO guMpu uMdi|bas nildANadalli guMpu ide
 I have my own house.|enakku conta vITu irukkiRatu~enakku sonda vIDu irukku|nAku sonta illu uMdi|nanage svanta mane ide
@@ -155,7 +155,7 @@ When will we arrive?|nAm eppOtu cEruvOm?~nAma eppO sEruvOm?|manaM eppuDu cErukuM
 One person is waiting outside.|oruvar veLiyE kAttirukkiRAr~oruttar veLiya kAttirukkAru|okaru bayaTa eduru cUstunnAru|obbaru horage kAyuttiddAre
 The earth is round.|pUmi uruNTaiyAnatu~bUmi uruNDeyA irukku|bhUmi guNDraMgA uNTundi|bhUmi duNDagide
 Wait until five o'clock.|aintu maNi varai kAttiruGkaL~anju maNi varaikkum kAttiruGga|aidu gaNTala varaku Agandi|aidu gaNTeya varege kAyiri
-The patient is sleeping.|nOyALi tUGkukiRAr~nOyALi tUGgurAru|rOgi nidrapOtunnADu|rOgi malagiddAre
+The patient is sleeping.|nOyALi tUGkukiRAr~nOyALi tUGguRAru|rOgi nidrapOtunnADu|rOgi malagiddAre
 Do you want more rice?|innum cORu vENTumA?~innum sORu vENumA?|iGkA annaM kAvAlA?|innaSTu anna bEkA?
 We ate at a hotel.|nAGkaL uNavakattil cAppiTTOm~nAGga hOTTalla sAppiTTOm|mEmu hOTallO tinnAmu|nAvu hOTelinalli tiMdevu
 I have already eaten.|nAn ERkanavE cAppiTTEn~nAn ErkanavE sAppiTTEn|nEnu ippaTikE tinnAnu|nAnu IgAgalE UTa mADiddEne
@@ -163,7 +163,7 @@ Do not kill the snake.|pAmpaik kollAtE~pAmbe kollAde|pAmuni campaku|hAvannu koll
 I saw them yesterday.|nAn nERRu avarkaLaip pArttEn~nAn nEttu avaGgaLe pAttEn|nEnu ninna vALLani cUzAnu|nAnu ninne avarannu nODide
 I did not like the end of the film.|tiraippaTattin muTivu piTikkavillai~paDattODa muDivu piDikkale|sinimA mugiMpu nAku naccalEdu|sinimAda kone nanage iSTa Agalilla
 This is an important matter.|itu mukkiyamAna viSayam~idu mukkiyamAna visayam|idi mukhyamaina viSayaM|idu mukhyavAda viSaya
-About a hundred people came.|cumAr nURu pEr vantArkaL~sumAr nUru pEr vandAGga|sumArugA vanda mandi vaccAru|sumAru nUru jana baMdaru
+About a hundred people came.|cumAr nURu pEr vantArkaL~sumAr nURu pEr vandAGga|sumArugA vanda mandi vaccAru|sumAru nUru jana baMdaru
 Add a little salt.|konjcam uppu cEruGkaL~konjam uppu sEruGga|konceM uppu cErcaMDi|svalpa uppu sErisi
 Their house is near the river.|avarkaLuTaiya vITu ARRin arukil irukkiRatu~avaGgaLODa vIDu Attu pakkattula irukku|vALLa illu nadi daggara uMdi|avara mane nadiya hattira ide
 Plants grow fast in the rain.|mazhaiyil ceTikaL vEkamAka vaLarkinRana~mazhela seDiGga vEgamA vaLarudu|varSaMlO mokkalu vEgaMgA perugutAyi|maLeyalli giDagaLu bEgane beLeyuttave

@@ -1,6 +1,6 @@
 """Which concepts still lack a sentence?  cover.py [from] [to]   prints gloss|ta|te|kn rows (ASCII) with * on the languages still uncovered"""
 import sys,re,glob,collections
-from make_dr import build,rows,oldhead,CONV,find,COL
+from make_dr import build,rows,oldhead,CONV,find,COL,sentences
 RX={'ta':'[\u0b80-\u0bff]+','te':'[\u0c00-\u0c7f]+','kn':'[\u0c80-\u0cff]+'}
 def sents():
     out=[]
@@ -17,21 +17,12 @@ def tamsp(x):
 if __name__=='__main__':
     SS=sents();B={l:build(l) for l in('ta','te','kn')};cov={};unk=collections.defaultdict(collections.Counter)
     for l in B:
-        W,_,M=B[l];c=set();tot=0
-        for p in SS:
-            for t in(tamsp(p[1]) if l=='ta' else [p[1+COL[l]]]):
-                s=CONV[l](t)
-                for i,w in enumerate(W):
-                    pass
-                T=re.findall(RX[l],s)
-                for j in range(len(T)):
-                    for n in(3,2):
-                        q=' '.join(T[j:j+n]);
-                        if len(T)-j>=n and (k:=(M.get(q,-1) if q in M else find(M,q) if any(q.startswith(m) for m in()) else -1))>=0:c.add(k)
-                    k=find(M,T[j]);tot+=1
-                    if k>=0:c.add(k)
-                    else:unk[l][T[j]]+=1
-        cov[l]=c;print(l,len(SS),'sentences; covered',len(c),'of',len(W),'| first 500:',sum(i in c for i in range(500)),'| tokens unmatched',sum(unk[l].values()),'/',tot)
+        W,_,M=B[l];S,_,hit=sentences(l,M,W);tot=0
+        for s in S:
+            for a,b,k in s['k']:
+                tot+=1
+                if k<0:unk[l][s['t'][a:b]]+=1
+        cov[l]=hit;print(l,len(SS),'sentences; covered',len(hit),'of',len(W),'| first 500:',sum(i in hit for i in range(500)),'| first 1000:',sum(i in hit for i in range(1000)),'| words unmatched',sum(unk[l].values()),'/',tot)
     if len(sys.argv)<3:
         for l in unk:print(l,' '.join(f'{w}{n if n>1 else ""}' for w,n in unk[l].most_common(60)))
         sys.exit()
@@ -48,12 +39,12 @@ if __name__=='__main__':
             i=IX[l].get(CONV[l](split(l,x)[0]))
             if i is None:continue
             r.append(i)
-            if i not in cov[l]:need+=l[1]
+            if i not in cov[l]:need+={'ta':'a','te':'e','kn':'n'}[l]
         if len(r)>=2 and need:
             k=tuple(p[1:])
             if k in seen:continue
-            seen.add(k);R.append((sum(r)/len(r)+(300 if len(need)==1 else 0),need,p))
+            seen.add(k);R.append((sum(r)/len(r)+(150 if len(need)==1 else 0),need,p))
     R.sort(key=lambda t:t[0]);a,b=int(sys.argv[1]),int(sys.argv[2]);print('open rows',len(R))
-    sh=lambda x:re.sub(r'\.n$','',x)
     for _,need,p in R[a:b]:
-        te=p[2].split(',');print(p[0].split(',')[0].replace('to ','to '),p[1].split('.')[0] if '.' in p[1] else p[1],te[0] if len(te)<3 else te[0]+','+te[1],p[3].split(',')[0],'' if len(need)==3 else '*'+need,sep='|')
+        x=p[1].split('~');ta=x[0].split('.')[0]+('~'+x[1] if len(x)>1 else '');te=p[2].split(',')[0];kn=p[3].split(',')[0]
+        print('|'.join([p[0].split(' (')[0].split(',')[0],ta if 'a' in need else '',te if 'e' in need else '',kn if 'n' in need else '']),end=' ; ')

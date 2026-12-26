@@ -19,7 +19,7 @@ fear|payam~bayam|bhayaM|bhaya
 anger|kOpam~kOvam|kOpaM|kOpa
 hatred|veRuppu|dvESaM|dvESa
 shame, shyness|veTkam~vekkam|siggu|nAcike
-jealousy|poRAmai~porAme|asUya|asUye
+jealousy|poRAmai~poRAme|asUya|asUye
 pride|perumai~perume|garvaM|hemme
 arrogance|timir~timiru|pogaru|ahaMkAra
 surprise, wonder|Accariyam|AzcaryaM|Azcarya
@@ -28,7 +28,7 @@ trust, belief|nampikkai~nambikke|nammakaM|naMbike
 wish, desire|Acai~Ase|kOrika|Ase
 wish (formal)|viruppam|iSTaM|icche
 interest|Arvam|Asakti|Asakti
-patience|poRumai~porume|Opika|tALme
+patience|poRumai~poRume|Opika|tALme
 courage|tairiyam|dhairyaM|dhairya
 strength|palam~balam|balaM|zakti
 energy, power|cakti~sakti|zakti|zakti
@@ -52,10 +52,10 @@ plan|tiTTam~piLAn|praNALika|yOjane
 goal, aim|kuRikkOL|lakSyaM|guri
 success, victory|veRRi~vetti|vijayaM|gelavu
 defeat|tOlvi|OTami|sOlu
-try, effort|muyaRci~muyarci|prayatnaM|prayatna
+try, effort|muyaRci~muyaRci|prayatnaM|prayatna
 practice, training|payiRci|zikSaNa|tarabEti
 experience|anupavam~anubavam|anubhavaM|anubhava
-skill, talent|tiRamai~terame|pratibha|pratibhe
+skill, talent|tiRamai~teRame|pratibha|pratibhe
 work, task|vElai~vEle|pani|kelasa
 duty|kaTamai~kaDame|bAdhyata|kartavya
 responsibility|poRuppu|bAdhyata|javAbdAri
@@ -125,7 +125,7 @@ hurry, urgency|avacaram~avasaram|toMdara|Atura
 delay|tAmatam~lET|AlasyaM|taDa
 attention, care|kavanam|zraddha|gamana
 care, caution|jAkkiratai~jAkkirade|jAgratta|jAgrate
-lack, shortage|kuRai~kore|lOpaM|korate
+lack, shortage|kuRai~koRe|lOpaM|korate
 limit|aLavu|haddu|miti
 amount|aLavu|mottaM|pramANa
 total|mottam|mottaM|oTTu
@@ -148,7 +148,7 @@ pollution|mAcu|kAluSyaM|mAlinya
 disaster|pErazhivu|vipattu|vipattu
 earthquake|nilawaTukkam|bhUkampaM|bhUkampa
 drought|paJcam~paJjam|karuvu|bara
-harvest|aRuvaTai~aruvaDe|kOta|koylu
+harvest|aRuvaTai~aRuvaDe|kOta|koylu
 crop|payir~payiru|paMTa|beLe
 milk-tea shop|TI kaTai~TI kaDe|TI koTTu|TI aMgaDi
 drink, beverage|pAnam|pAnIyaM|pAnIya
@@ -157,7 +157,7 @@ cigarette|cikareT~sigareT|sigareTTu|sigarETu
 poison|vicam~visam|viSaM|viSa
 smoke, fumes|pukai~poge|poga|hoge
 dust|tUci~tUsi|dummu|dhULu
-mud|cERu~sEru|burada|kesaru
+mud|cERu~sERu|burada|kesaru
 colour, dye|cAyam|raMgu|baNNa
 decoration|alaGkAram|alaMkaraNa|alaMkAra
 flower garland|mAlai~mAle|daMDa|hAra

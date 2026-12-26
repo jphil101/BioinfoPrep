@@ -131,7 +131,7 @@ lotus|tAmarai~tAmare|tAmara|tAvare
 coconut palm, coconut tree|tennai maram~tenna maram|kobbari ceTTu|teMginamara
 banyan tree|Alamaram|marriceTTu|Aladamara
 neem tree|vEppamaram|vEpaceTTu|bEvinamara
-rock|pARai~pAre|baMDa|baMDe
+rock|pARai~pARe|baMDa|baMDe
 cave|kukai~guge|guha|guhe
 valley|paLLattAkku|lOya|kaNive
 desert|pAlaivanam|eDAri|marubhUmi
@@ -293,7 +293,7 @@ quarrelsome talk, complaint|pukAr~pugAr|phiryAdu|dUru
 apology|mannippu|kSamApaNa|kSame
 agreement, consent|cammatam~sammadam|sammati|oppige
 appointment|appAyiNTmeNT|apAyiMTmeMT|apAyiMTmeMT
-arrangement|ERpATu~ErpADu|ErpATu|ErpADu
+arrangement|ERpATu~ERpADu|ErpATu|ErpADu
 preparation|tayArippu|tayArI|tayAri
 opening, inauguration|tiRappu vizhA|prAraMbhOtsavaM|udghATane
 stop, halt|niRuttam~sTAp|sTAp|nildANa

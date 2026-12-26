@@ -42,7 +42,7 @@ This curry is very spicy.|inta kuzhampu mikavum kAramAka irukkiRatu~inda kozhamb
 The food is tasty.|cAppATu cuvaiyAka irukkiRatu~sAppADu nallA irukku|bhOjanaM ruciyagA uMdi|UTa ruciyAgide
 We eat rice and dal every day.|nAGkaL tinamum cORum paruppum cAppiTukiROm~nAGga tenamum sORum paruppum sAppiDuROm|mEmu rOjU annaM pappu tiMTAmu|nAvu dinAlU anna mattu bELe tinnuttEve
 I do not eat meat.|nAn iRaicci cAppiTuvatillai~nAn kari sAppiDa mATTEn|nEnu mAMsaM tinanu|nAnu mAMsa tinnuvudilla
-Buy vegetables and fruit in the market.|cantaiyil kAykaRikaLum pazhaGkaLum vAGkuGkaL~mArkeTla kAykariyum pazhamum vAGguGga|bajArulO kUragAyalu paMDlu konaMDi|mArukaTTeyalli tarakAri mattu haNNu koLLi
+Buy vegetables and fruit in the market.|cantaiyil kAykaRikaLum pazhaGkaLum vAGkuGkaL~mArkeTla kAykaRiyum pazhamum vAGguGga|bajArulO kUragAyalu paMDlu konaMDi|mArukaTTeyalli tarakAri mattu haNNu koLLi
 One kilo of onions, how much?|oru kilO veGkAyam evvaLavu~oru kilO veGgAyam evLo|oka kilO ullipAyalu eMta|oMdu kilO IruLLi eSTu
 Eat a banana.|oru vAzhaippazham cAppiTu~oru vAzhappazham sAppiDu|oka araTipaMDu tinu|oMdu bALehaNNu tinnu
 Add salt to the sambar.|cAmpAril uppu pOTu~sAmbArla uppu pODu|sAMbArulO uppu vEyi|sAMbArige uppu hAku
@@ -68,7 +68,7 @@ What time is it?|ippOtu maNi enna~ippO maNi enna|ippuDu TaimeMta|Iga gaMTe eSTu
 Come at ten o'clock tomorrow.|nALai pattu maNikku vAruGkaL~nALekki pattu maNikku vAGga|rEpu padi gaMTalaku raMDi|nALe hattu gaMTege banni
 Yesterday it rained.|nERRu mazhai peytatu~nEttu mazhe penjudu|ninna vAna paDiMdi|ninne maLe bittu
 It is very hot today.|inRu mikavum veyilAka irukkiRatu~innikki rombA veyilA irukku|I rOju cAlA eMDagA uMdi|ivattu tuMbA bisilu ide
-It is cold at night.|iravil kuLirAka irukkiRatu~rAttirila kuLurA irukku|rAtri caligA uMTuMdi|rAtri caLi iruttade
+It is cold at night.|iravil kuLirAka irukkiRatu~rAttirila kuLuRA irukku|rAtri caligA uMTuMdi|rAtri caLi iruttade
 I get up at five in the morning.|nAn kAlai aintu maNikku ezhuntirukkiREn~nAn kAlele anju maNikku ezhundirippEn|nEnu udayaM aidu gaMTalaku lEstAnu|nAnu beLigge aidu gaMTege ELuttEne
 He sleeps in the afternoon.|avan matiyam tUGkukiRAn~avan madiyam tUGguvAn|atanu madhyAhnaM nidrapOtADu|avanu madhyAhna malaguttAne
 We will meet in the evening.|mAlaiyil cantippOm~sAyaGgAlam pAkkalAm|sAyaMtraM kaluddAM|saMje bhETiyAgONa

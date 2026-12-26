@@ -82,7 +82,7 @@ last year|pOna varuTam~pOna varusam|gata saMvatsaraM|kaLeda varSa
 next week|aTutta vAram~aDutta vAram|vaccE vAraM|muMdina vAra
 within a short time|konca nErattil~koJja nErattula|koMta sEpaTlO|svalpa hottinalli
 at the same time|orE nErattil~orE nErattula|okE samayaMlO|oMdE samayadalli
-at least|kuRaintatu~korancadu|kanIsaM|kaniSTha
+at least|kuRaintatu~koRanjadu|kanIsaM|kaniSTha
 at most|atikapaTcam|gariSThaMgA|gariSTha
 wholly, completely|muzhuvatum|pUrtigA|pUrtiyAgi
 greatly, heavily|mikavum|bhArIgA|bhAri
