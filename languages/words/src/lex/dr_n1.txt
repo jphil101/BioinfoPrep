@@ -97,7 +97,7 @@ blood|irattam~rattam|raktaM|rakta
 brain|mULai~mULe|medaDu|miduLu
 moustache|mIcai~mIse|mIsaM|mIse
 beard|tATi~tADi|gaDDaM|gaDDa
-cheek|kannam|buGga|kenne
+cheek|kannam|bugga|kenne
 forehead|neRRi~netti|nuduru|haNe
 voice|kural~koral|gontu|dhvani
 sweat|viyarvai~vErve|cemaTa|bevaru

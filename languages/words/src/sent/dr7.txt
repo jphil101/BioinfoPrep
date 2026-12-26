@@ -7,7 +7,9 @@ He put the money in his pocket.|avan paNattaip pAkkeTTil vaittAn~avan kAse pAkke
 Knead the flour with water.|mAvait taNNIr URRip picai~mAvule taNNi Utti pise|piMDini nILLatO kalupu|hiTTannu nIrinalli kalasu
 A sheep is grazing near the pond.|kuLattin arukE oru cemmaRiyATu mEykiRatu~koLattu pakkattula oru semmari ADu mEyudu|cinna ceruvu daggara oka gorre mEstOMdi|koLada hattira ondu kuri mEyuttide
 Mrs Lakshmi is a nurse.|tirumati laTcumi oru nars~lakSmi oru narsu|zrImati lakSmi narsu|zrImati lakSmi nars
-Reading is my habit.|paTippatu en vazhakkam~paDikkuRadu en vazhakkam|puTTinarOju nADu guDiki veLLaDaM mA AcAraM|habbada dina dEvasthAnakke hOguvudu namma paddhati
+Reading is my habit.|paTippatu en vazhakkam~paDikkuRadu en vazhakkam|-|-
+Going to the temple on a birthday is our custom.|-|puTTinarOju nADu guDiki veLLaDaM mA AcAraM|-
+Going to the temple on a festival day is our custom.|-|-|habbada dina dEvasthAnakke hOguvudu namma paddhati
 Owls sleep in the daytime.|AntaikaL pakalil tUGkum~AndeGga pagalla tUGgum|guDlagUbalu pagalu nidrapOtAyi|gUbegaLu hagalu malaguttave
 What are the conditions for this job?|inta vElaikku enna takuti vENTum?~inda vElekku enna tagudi vENum?|I udyOgAniki E arhata kAvAli?|I kelasakke yAva arhate bEku?
 I work on a computer.|nAn kampyUTTaril vElai ceykiREn~nAn kampyUTTarla vEle seyREn|nEnu kaMpyUTar mIda pani cEstAnu|nAnu kaMpyUTar mEle kelasa mADuttEne
@@ -39,7 +41,7 @@ The minister gave a long speech.|amaiccar nINTa pEccu pEcinAr~mandiri romba nEra
 What is your worry?|un kavalai enna?~un kavale enna?|nI ciMta EmiTi?|ninna ciMte Enu?
 Grate the coconut.|tEGkAyait turuvu~tEGgAye turuvu|kobbarikAya turumu|teGginakAyi turi
 The front of the shop is green.|kaTaiyin munpakkam paccai niRam~kaDeyODa munpakkam pacce kalaru|SApu muMdu bhAgaM Akupacca raMgu|aMgaDiya muMbhAga hasiru baNNa
-We bought new clothes for the wedding.|tirumaNattiRku putiya uTai vAGkinOm~kalyANattukku pudu tuNi vAGgunOm|peLLiki kotta duppulu konnAmu|maduvege hosa uDupu tegedukoMDevu
+We bought new clothes for the wedding.|tirumaNattiRku putiya uTai vAGkinOm~kalyANattukku pudu tuNi vAGgunOm|peLLiki kotta baTTalu konnAmu|maduvege hosa uDupu tegedukoMDevu
 I was surprised when I heard it.|ataik kETTu nAn AccariyappaTTEn~ade kETTu nAn AccariyappaTTEn|adi vini nEnu AzcaryapOyAnu|adannu kELi nAnu AzcaryapaTTe
 Chapati is made of wheat.|cappAtti kOtumaiyil ceyyappaTukiRatu~cappAtti kOdumela seyRadu|capAtIlu gOdhuma piMDitO cEstAru|capAti gOdhi hiTTiniMda mADuttAre
 It is natural to make mistakes.|tavaRu ceyvatu iyaRkaiyAnatu~tappu paNRadu iyaRkeyAna visayam|tappulu cEyaDaM sahajamaina viSayaM|tappu mADuvudu sahaja

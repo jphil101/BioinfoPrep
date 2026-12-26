@@ -1,0 +1,724 @@
+# everyday forms that the ending rules miss:  language|start of the meaning|forms
+ta|name|pEr pEre pEru
+ta|people (crowd)|pEr
+ta|to become|pOccu AyiDuccu AyiTTA AyiTTAGga AgaNum AgaRadu Akkum AyiDuccA
+ta|to go|pOgudu pORom pOyiDuccu pOyiDudu pOyiTTE pOyiTTAn pOyiTTEn pOyirukkEn pOgAde pOnAru pOnAn pOnAGga pORA
+ta|more|adigam jAsti jAstiyAgum
+ta|to keep|vey vekkuRA veccirukkA vaccAGga veccAn vekkum
+ta|she|avaLODa avaLukku
+ta|he|avanODa avanukku
+ta|to get|keDaiccudu keDaikkum keDaikkudu keDekkum keDeccudu
+ta|to be|irukkuRa irukkaTTum irundudu irunduccu irundadu
+ta|morning|kAlela kAlele kAle
+ta|outside|veLiya
+ta|to us|namakku
+ta|whole|pUrA muzhusA
+ta|to add|sEttu
+ta|poor (without money)|Ezhe
+ta|to grow|veLeyudu vaLattA vaLarudu
+ta|land|nelam
+ta|system|moRe
+ta|who|yArODa yArukku yAreyum
+ta|team|TIm TImla TImukku TIme
+ta|everyone|ellArukkum ellArODa ellAreyum ellArum
+ta|to wait|veyiT kAttiTTirukkAGga kAttiTTirundAGga
+ta|well|keNaRu
+ta|wedding|kalyANa kalyANattukku
+ta|person|ALu ALuGga
+ta|to see|pAkkalAm pAkkudu pAkkuREn pAkkuRe pAkkuRadu pAkkuRadukkAga pAkka pAttom pAtten
+ta|to take off|kazhaTTuGga
+ta|wet|IramA IramAna
+ta|fever|kAccal
+ta|colour|kalaru
+ta|five hundred|ainURu
+ta|candle|mezhuguvattiye
+ta|to do|paNNiTTEn paNNikkiTTAGga
+ta|this|idODa idellAm idanAla
+ta|to be lost|kANAma
+ta|balance|samawele
+ta|earthquake|nelawaDukkam
+ta|clean|suttamA
+ta|to bring|tAGga tarum tarEn
+ta|round|uruNDeyA
+ta|height|oyaram oyaramA
+ta|easy|Isi
+ta|ready|reDi reDiyA
+ta|boy|payyane payyan
+ta|bad (of poor quality)|mOsamA
+ta|bag|payye payyi payyODa
+ta|result|risalTu risalTa
+ta|to help|odavudu
+ta|to create|uNDAkkudu
+ta|sign|aDeyALam
+ta|hill|kunnu kunnulerundu
+ta|boss|bAs
+ta|to eat|sApTOm sApTEn sApTe tinnuDuccu tiGgudu tiGgum
+ta|address|aDrasse
+ta|to come|varAGga varalAm varalAmA varRadukku varRadukkAga varIGga
+ta|seat|sIT
+ta|to swim|nIndudu
+ta|station|sTEsan sTEsanla
+ta|to sell|vikkuRA vikkuRAru vikkalAmnu
+ta|to lower|eRakku
+ta|room|rUme rUmukku
+ta|to ask|kEkkAde kEkkudu kEkkuRa kEkkudA kEkkalAmA kEkkuROm kEkkuREn kEkkale kETTukkuREn kEkkum kEttAru
+ta|brothers and sisters|kUDappoRandavaGga
+ta|daughter|magaLukku
+ta|hot (spicy)|kAramA
+ta|fruit|pazhamum
+ta|to fly|paRakkudu
+ta|time|TaimE
+ta|kitchen|samaiyalarai
+ta|to wear|pOTTirukkAn pOTTirundA pOTTirukkA
+ta|to put|pOTTuTTA
+ta|net|valeye
+ta|to throw|vIsunAru
+ta|to freeze|oReyudu
+ta|thanks|tEnks
+ta|to smell|mOndu
+ta|to pay|kaTTalAmA
+ta|to confuse|kozhappiTTe
+ta|pity|erakkam
+ta|strong|sTrAG sTrAGgA sTrAGgAna
+ta|to decrease|koRenjiTTE koRenjuDuccu koRanjuDuccu koRaikkaNum koRenja
+ta|to be ashamed|vekkappaTTAn
+ta|to wash|tovekkuRAGga
+ta|to play (an instrument)|vAsikkuRAru vAsikkiRAn vAsikkiREn
+ta|drop|soTTu
+ta|jealousy|poRAme
+ta|friendship|freNDSippe freNDSip
+ta|stranger|teriyAdavaGgaLe teriyAdavaGgaLODa
+ta|to fight|pOrADuROm pOrADunOm
+ta|echo|edirOli
+ta|jackfruit|palAppazhamum
+ta|butterfly|paTTAmpUcciyum
+ta|drumstick|muruGgekkAyum
+ta|guava|koyyAvum
+ta|to meet|pAttukkiTTAGga
+ta|tiredness|kaLeppAla
+ta|confidence|tannambikke
+ta|river|Aru
+ta|six|Aru
+ta|song|gIdam
+ta|how much|avLO
+ta|affection|anbuGguRa
+ta|foreign|veLiwADu
+ta|little|konja
+ta|temperature|veppanele
+ta|prayer|pirArttaneyum
+ta|unity|ottumeyum
+ta|to bury|podeccAGga
+ta|Malayalam|malayALam malayALamum
+ta|to crow|kUvudu
+ta|blood|ratta
+ta|ceremony|saDaGgu saDaGgukku
+ta|to lose|toleccuDuccu izhakkAde tOttuTTAGga tOttuTTEn tOttuTTAru
+ta|to me|enkiTTe
+ta|letter|kaDidAsi
+ta|to speak|pEsaRadu
+ta|sweet|inimeyA
+ta|season|sIsan
+ta|strong|balamAnavan
+ta|to walk|naDakkaRadu naDakkuROm naDakkuRAn naDakkuRAru
+ta|to happen|naDakkudu
+ta|message|mesEj
+ta|state (part of a country)|mAwilam
+ta|meeting|mITTiG mITTiGgODa
+ta|rope|kayitte
+ta|report|aRikke aRikkeye
+ta|already|ErkanavE
+ta|to like|piDikkale
+ta|to cross|kaDakkaNum kaDakkudu
+ta|to control|aDakku
+ta|dress|Dres
+ta|must|vENAmA
+ta|change|mATTattODa mATTatte
+ta|to reach|aDanjA
+ta|wall|sevuttukku sevutte sevuttODa
+ta|east|kezhakkula
+ta|to rise|udikkudu
+ta|hand|kaiyAleyum
+ta|smoke|pege
+ta|to climb|ERiDuccu
+ta|to increase|ETTiTTAGga
+ta|to expect|edirpAkkuREn
+ta|to explain|veLakkuRAGga
+ta|to stand|nikkudu nikkuRAru
+ta|police|pOlIsukku pOlIse
+ta|to give|kuDukkudu kuDukkuRadu kuDukkuRAGga
+ta|to enter|nozhayaRadukku
+ta|to worry|kavalappaDAde
+ta|life|usuRe
+ta|dead|settupOccu
+ta|to die|sAgAdu
+ta|to need|tEvappaDudu
+ta|to carry|somandAru somakka
+ta|relationship|oRavu
+ta|journey|TUre
+ta|terrible|payaGgaramA payaGgara
+ta|border|ellaye
+ta|town|Ure
+ta|oneself|tAnA
+ta|strict|kaDumeyA kaDumeyAnadu
+ta|action|naDavaDikke
+ta|high|oyarndu
+ta|youth|iLaiJar
+ta|nature|iyaRkeye
+ta|natural|iyaRkeyAna
+ta|choice|cAys
+ta|year|varusA varusamum
+ta|new|puttu niyU
+ta|capital|talenagaram
+ta|member|membar
+ta|progress|munnETTam
+ta|to get wet|nenanjuDuve
+ta|promise|pirAmisA pirAmise
+ta|ability|tiRame teRame
+ta|to fill|roppu
+ta|possible|sAttiyamA
+ta|rule|rUle
+ta|green|paccayA
+ta|to lie (be somewhere)|keDandudu
+ta|to accept|ottukkiTTAru ottukkuREn
+ta|to kick|odekkAde
+ta|less|kammi
+ta|passenger|pAsenjar
+ta|project|purAjekT
+ta|to begin|Arambikkalam
+ta|to float|medakkum
+ta|to read|paDikkire
+ta|tap|kozhAyye
+ta|month|mAsamum
+ta|time (occasion)|samayattula samaya
+ta|order (command)|uttaravu kaTTaLeye
+ta|advice|aDvaisa
+ta|to bend|maDakku
+ta|religion|madamum
+ta|benefit|nanme
+ta|garland|mAle
+ta|red|sigappA
+ta|guard|kAvalkArar
+ta|shade|nezhalla
+ta|free (no cost)|ilavasam
+ta|violence|vanmuRekku
+ta|population|makkaLtoge
+ta|interesting|suvArasyamA
+ta|branch|kiLeye
+ta|work|uzheppu
+ta|lamp|veLakke
+ta|hunting|vETTe
+ta|to chase|torattudu
+ta|never|orupOdum
+ta|to sink|muzhugudu
+ta|short|kuTTeyAna
+ta|lake|Eri
+ta|fight|sandela
+ta|gift|kifT
+ta|pond|koLattu koLattula
+ta|owl|AndeGga
+ta|grave|kallaRe
+ta|without|illAda
+ta|cold|kuLurudu kuLuRA kuLurla kuLunda
+ta|to grate|turuvu
+ta|bat|vavvAlGga
+ta|to flow|vazhinjudu pAyum
+ta|to hide|oLinjukkiccu maRekka
+ta|to disappear|maRenjudu
+ta|thin|mellisA olliyA
+ta|rock|pARela
+ta|to stare|moReccu
+ta|dirty|azhukkA
+ta|to scratch|soriyAde
+ta|surface|mElbarappu
+ta|to move|asaiyAma asavu
+ta|light (not heavy)|lEsA lEsu
+ta|old man|kezhavan kezhavar
+ta|old woman|kezhavi
+ta|palace|araNmanela
+ta|direction|tisela
+ta|to insert|sorugu
+ta|to me|kiTTeyum
+ta|eleven|padinoru
+ta|madness|paittiyakkArattanam
+ta|to wipe|tuDe
+ta|forty|nAppattEzhula
+ta|Kannada|kannaDa
+ta|taste|rusi
+ta|to think|nenaikkAde nenaikkuRAn
+ta|sixty|aRuvadu
+ta|monkey|koraGgu
+ta|space (sky)|viNveLikku
+ta|shawl|sAlveye
+ta|generation|talemurekku
+ta|artist|kaleJar
+ta|form|pArme
+ta|to fill|pillap
+ta|to shine|minnudu
+ta|answer|viDeye
+ta|light|leTTe
+ta|to sew|tekkuRAGga teccAru
+ta|to stay awake|muzhiccirundOm
+ta|camel|oTTagam
+ta|desert|pAlevanattula
+ta|sixteen|padinAru
+ta|sufficient|tEveyAna
+ta|to be finished|tIndupOccu
+ta|to hurt|uruttudu
+ta|to threaten|meraTTunAn
+ta|to suck|sUppudu
+ta|part|pAgam
+ta|total|motta
+ta|harbour|tuRemugattula
+ta|chapter|adyAyatte
+ta|to swallow|muzhuGgu
+ta|to take|eDukkaNum eDuttukkuROm
+ta|passport|pAspOrTTe
+ta|curtain|skirIne
+ta|sun|sUriya
+ta|to destroy|nAsam
+ta|poverty|vaRume
+ta|weak|vIk
+ta|peanut|verkkaDale
+ta|dry|kAnja
+ta|cheating|mOsaDi
+ta|museum|miyUsiyam
+ta|pollution|polyUSan
+ta|palm|pane
+ta|money|paNamum
+ta|pillar|tUNu
+ta|funny|vEDikkeyAna
+ta|patience|poRume
+ta|to leave|viTTuDAde
+ta|request|rikvesT
+ta|sorrow|tumbattula
+ta|to break|aRundu
+ta|thick|taDimanA
+ta|corn|sOLa
+ta|to beg|picce
+ta|scar|tazhumbu
+ta|field|vayale
+ta|perfume|senTu
+ta|to learn|kattukkuRAn kattukkuREn kattukkalAm kattukka kattukkiTTirukkEn kattukkiTTAru
+ta|soft|mettunnu
+ta|to improve|munnEraNum
+ta|heart|idaya
+ta|operation|apparEsan
+ta|potato|uruLekkezhaGgum
+ta|cigarette|sigareTTu
+ta|honesty|nErme
+ta|honest|nErmeyAna
+ta|lung|nurayIralukku
+ta|to be tired|kaLeccu
+ta|ghost|pEye
+ta|to worship|kumbiDuRAGga
+ta|festival|tiruvizhAla tiruvizhA
+ta|to rub|tEkkAde
+ta|sharp|kUrmayA
+ta|harvest|aRuvaDe
+ta|to increase|adigamAccu adigamAyiDuccu
+ta|bark|korekkudu
+ta|state|mAwilam
+te|child|pApa pApaku pApani pApanu
+te|to put|veyyi vEsiMdi
+te|year|ELLu aidELLu
+te|this|dIni dInni
+te|that|dAnni
+te|doctor|DAkTaru
+te|to be|uMcutundi bAguMdi bAgunnAnu bAgunnAyi bAguMTundi bAguMTArani unnArA lEDu
+te|well|bAguMdi bAgunnAnu bAgunnAyi bAguMTundi bAguMTArani
+te|to do|cEsindi cEsiMdi ceyyi ceyyaku ceyyaMDi ceyyamannAru cEyalEvu cEyalEnu cEsE cEsAmu
+te|shop|SApu
+te|rupee|rUpAyalu
+te|mango|mAmiDi
+te|milk|pAlalO
+te|fruit|paNDlu paNDla paMDlanu
+te|sweet|tiyyagA
+te|to fall|paDindi paDipOyiMdi rAlAyi
+te|gold|bangAru
+te|ticket|TikeT TikeTlu
+te|round|guMDraMgA
+te|quiet|prazAntaMgA
+te|not (that is not)|kAlEdu
+te|to wash|kaDukkO
+te|bath|snAnaM
+te|white|tella
+te|park|pArkulO pArk
+te|inside|lOpaliki
+te|to go|pOyiMdi veLliMdi veLlAmu veLlalEdu pOtunnAyi
+te|to start|modalupeDadAM
+te|to begin|modalavutundi
+te|to close|mUsi mUsukO
+te|people|prajalaku
+te|to play|ADukuMTAru
+te|health|ArOgya
+te|to mix|kalupu
+te|everyone|aMdarikI aMdarinI andari
+te|who|evarikI evarinI evarU
+te|hot (spicy)|kAraMgA
+te|time|TaimeMta TaimuMdi
+te|to meet|kaluddAM kalizAru
+te|telephone|phOn phOnlO phOnni
+te|alcohol|madyaM
+te|station|sTESanlO sTESanni sTESan
+te|class|klAsu klAsulO
+te|coin|nANElu
+te|length|poDugu
+te|chicken|cikan
+te|to see|cUsi cUpalEdu
+te|worker|kArmikulu
+te|point|pAyiMTlu
+te|arrangement|ErpATlu
+te|form|phAraM
+te|soft|mettagA
+te|thin|sannagA
+te|thorn|muLLu
+te|to get|dorukutAyi
+te|to leave|vadulu vadulukOku
+te|delay|Alasyamaindi
+te|other people|itarulaku itarulatO
+te|easy|sulabhaM
+te|breakfast|TiphinU
+te|drum|Dappu
+te|possible|sAdhyamA
+te|sorrow|bAdhagA bAdha
+te|to run|parigeDutuMdi parigettADu
+te|to be ruined|pADaiMdi pADayyAyi pADavutAyi
+te|shoe|bUTlu
+te|kitchen|vaMTa
+te|school|skUllO
+te|to come|rAdu rAlEnu rAvAlani rAvaccA rAgAnE vaccElA vaddA
+te|to say|cebutuMdi
+te|black|nallagA
+te|journalist|jarnalisTu
+te|to freeze|gaDDakaDatAyi
+te|parents|tallidaMDrulanu
+te|sandals|ceppulaku
+te|to stick|aMTiMdi aMTiMcu
+te|stone for grinding|rOTlO
+te|to grind|rubbutuMdi rubbu
+te|god|dEvuDaMTE dEvuNNi
+te|twins|kavalalatO
+te|firewood|kaTTela
+te|to sweep|UDavaMDi
+te|to turn|tirugu
+te|to build|kaTTavaccA
+te|name|pErlu
+te|childbirth|kAnpu
+te|dictionary|nighaMTuvulO
+te|note (money)|nOTlu
+te|light (not heavy)|tElika
+te|to decrease|taggutOMdi
+te|button|guMDI
+te|to blow|UdutADu Udi
+te|to tremble|vaNukutOMdi
+te|change (coins)|cillara
+te|little|koMcem koMta
+te|stranger|kottavALLanu
+te|red|erupu
+te|to be heard|vinipistuMdi vinipistunnAnA
+te|to work|paniceyyaDaM
+te|spider|sAlIDu
+te|to swing|UgutOMdi
+te|bamboo|vedurutO
+te|to walk|naDavalEkapOtunnAnu
+te|confidence|AtmavizvAsaM
+te|wide|veDalpugA
+te|to seat|kUrcObeTTu
+te|salty|uppagA
+te|they|vALLakI vALLiddarU
+te|mark (in an exam)|mArkulu mArku
+te|to be cured|mAnutundi
+te|only|oTTi
+te|to chop|naruku taragu
+te|to touch|tagiliMdi
+te|to be finished|ayipOyAyi
+te|must|kAvAlani
+te|cheek|bugga buggalu
+te|to cut|kattiriMcADu kattiriMcu kOsukunnAnu koyyi
+te|hospital|AspatrilO
+te|sweet|madhuraMgA
+te|clean|zubhraMgA
+te|season|kAlaM
+te|to like|naccalEdu naccindi
+te|speech|prasaMgincADu
+te|one person|okkariki okkatE
+te|to rise|udayistADu
+te|to push|neTTaku
+te|ready|siddhamA
+te|to continue|konasAgaMDi
+te|cheap|cauka
+te|life|prANulu
+te|to wear|kaTTukundi kaTTukuni
+te|to take off|viDavaMDi
+te|reason|kAraNamaindi
+te|stairs|meTla
+te|to bite|karicindi korukkOku
+te|to rub|tOmukO
+te|to break|virigindi tegipOyiMdi
+te|narrow|irukugA
+te|strict|kaThinamaina kaThinaMgA
+te|strange|viMta
+te|to throw|visuru
+te|to burn|kAlutOMdi
+te|cancer|kyAnsar
+te|knowledge|jJAnamE
+te|to be left over|migilAyi
+te|ten|padO
+te|promise|vAgdAnamA
+te|difficult|kaSTamE
+te|to obey|pATiMcu pATiMcADu
+te|end|civara
+te|green|paccagA
+te|sick|bAgAlEka
+te|some|konnisArlu
+te|passenger|prayANikulu
+te|to set|astamistADu
+te|cow|Avu
+te|glass|glAsu
+te|singer|gAyani
+te|sack|mUTa
+te|to bend|vaMcu
+te|nothing|EmI
+te|friend|snEhituNNi
+te|guard|kApalAdAru
+te|morning|podduna
+te|electricity|karaMTu
+te|market|mArkeTlO
+te|to keep|peTTukunnADu uMcu
+te|to graze|mEstOMdi
+te|owl|guDlagUbalu
+te|soldier|sainikuDi
+te|correct|karekTani saraiMdi
+te|to inform|telupukuMTunnAnu
+te|to swim|IdutunnAyi IdutuMdi
+te|body|oMTiki oMTlO
+te|to hide|dAkkuMdi
+te|younger brother|tammuNNi
+te|to lift|ettukupOyiMdi
+te|palace|rAjabhavanaMlO
+te|game|ATagALLu
+te|opposition|vyatirEkata
+te|to think|talucukOku
+te|space|aMtarikSAniki
+te|shawl|zAluvA
+te|to collapse|kUlipOyiMdi
+te|rumour|pukArlu
+te|to happen|jarugutOMdi
+te|light|laiTu
+te|to prick|guccukuMdi
+te|card|kArDu
+te|to run|parugu
+te|pillow|diMDlu
+te|camel|oMTelu
+te|thirteen|padamUDO
+te|one|oMTi okaTO
+te|coconut|kobbaritO
+te|day|rOjaMtA
+te|to take off|tIyi tIyaMDi tiyyi
+te|food|tiMDi
+te|three|mUDO
+te|poet|kavi
+te|urine|mUtra
+te|to forget|marcipOku
+te|illness|jabbu
+te|to wear|peTTukuMTADu
+te|above|paiki
+te|to chew|namulu
+te|banana|araTi
+te|sun|sUrya sUryuNNi
+te|meeting|sabha
+te|weak|balahInaMgA
+te|dry|eMDina
+te|impossible|asAdhyaM
+te|request|vinnapaM
+te|nerve|naraM
+te|thick|maMdamgA maMdaMgA cikkagA
+te|election|ennikallO
+te|teacher|TIcar TIcarni
+te|old man|musalAyana
+te|congratulations|abhinaMdiddAM
+te|plate|paLLAlu
+te|newspaper|vArtApatrika
+te|envelope|kavaru
+te|corpse|zavAnni
+te|to discover|kanugonnAru
+te|lung|Upiritittulaku
+te|revenge|kakSa
+te|alive|bratikE
+te|fair|jAtaralO
+te|sharp|padunugA
+te|to surprise|AzcaryapariciMdi
+te|married|peLLaiMdA
+te|to move|kadupu
+te|elder brother|anna
+kn|near|baLi
+kn|to take|tegedukO
+kn|there is|ideyA iddALe iddAne iddArA
+kn|to be|hEgide hEgiddIri cennAgiddIni cennAgittu cennAgirali
+kn|well|cennAgittu cennAgiddIni cennAgirali
+kn|bank|byAMkinalli byAMku byAMkina
+kn|key|kIlikai kIlikaiyannu kIlikaigaLannu
+kn|hotel|hOTelinalli
+kn|cheap|agga
+kn|police|polIsaru polIsarige polIsarannu
+kn|telephone|phOn
+kn|class|klAsu klAsinalli
+kn|child|maguvige maguvina
+kn|park|pArkinalli
+kn|to be lost|kaLeduhOyitu
+kn|round|duMDagide
+kn|to play|ATavADuttAre
+kn|until|tanaka
+kn|money|haNavannu haNadalli haNakkiMta haNakkOskara
+kn|who|yArigU yArannU
+kn|right (side)|balakke
+kn|left (side)|eDakke
+kn|bus|bas
+kn|to sit|kuLititu kuLitide kuLitevu kuLita kuLitaru kuLitiddaru
+kn|flower|hUgaLiMda
+kn|food|UTavannu UTakke
+kn|for|nanagAgi nimagAgi ninagAgi
+kn|this|idara idariMda idakkiMta
+kn|that|adakkinta
+kn|to come|baralilla baruttadA barabAradu barabahudA baruvaMte baruttiddIri bartEne
+kn|to choose|AydukO
+kn|apartment|apArTmeMTinalli
+kn|hostel|hAsTelinalli
+kn|shore|daDadalli
+kn|bank, shore|daDadalli
+kn|morning|beLagina beLigginda
+kn|cup|kap
+kn|to go|hOguttiddIri hOguttiddEve hOgiddEne
+kn|drum|DOlu
+kn|why|Eke
+kn|to send|kaLisu kaLisitu
+kn|sad|duHkhavAgittu
+kn|match|paMdyadalli paMdya
+kn|quickly|vEgavAgi
+kn|to start|zuruvAguttade zuruvAta
+kn|beginning|zuruvAta
+kn|tree|maradiMda maradalli
+kn|to cook|aDuge
+kn|to do|mADidirA mADiddEne mADuvAga
+kn|wet|oddeyAgive oddeyAgide
+kn|famine|baragAlada baragAla
+kn|equal|samavAgi
+kn|first|modalane
+kn|to be cured|guNavAdaLu
+kn|to be ashamed|nAcikoMDa
+kn|elder|hiriyarige hiriyarannu
+kn|heavy|bhAra
+kn|loneliness|oMTitanadiMda
+kn|poor (without money)|baDavarige
+kn|to hear|kELisuttade
+kn|to pinch|civuTabEDa
+kn|tiredness|AyAsadiMda
+kn|to become|Aguttilla AguvudE
+kn|five|aidU
+kn|wide|agalavAgide
+kn|to remember|nenapiTTukO nenapiTTuko
+kn|to imagine|kalpisiko kalpisikO
+kn|to hit|baDiyitu
+kn|to request|kOruttEne
+kn|to read|OdabEDa Odutti
+kn|sweet|madhuravAgide
+kn|strong|balazAli balavAgi
+kn|firmly|gaTTiyAgi
+kn|cold (things)|taNNagiruttade
+kn|one more time|innomme
+kn|hand|kaigaLinda
+kn|life|jIvigaLU
+kn|sister|sahOdariyaru
+kn|to build|kaTTidirA
+kn|to break|muriyitu tuMDAyitu
+kn|to open|teri tereyiri
+kn|narrow|ikkaTTAgide
+kn|strict|kaThiNa kaThiNavAgittu
+kn|possible|sAdhyavE sAdhyavA
+kn|to shake|allADisuttade
+kn|to obey|pAlisu pAlisidaru
+kn|above|mEliMda mElakke
+kn|to take off|tege
+kn|nothing|EnU
+kn|guard|kAvalugAra
+kn|deep|ALavAgide
+kn|straight|nEra
+kn|race|OTadalli
+kn|to change|badalisuttade badalisu
+kn|daughter|maganige
+kn|pond|koLada koLadalli
+kn|owl|gUbegaLu
+kn|bat|bAvaligaLu
+kn|more|jAsti
+kn|to hide|aDagitu
+kn|bicycle|saikalina
+kn|table|TEbalannu
+kn|shawl|zAlu
+kn|day|dinavU
+kn|to stay awake|eccaravAgiddevu
+kn|camel|oMTegaLu
+kn|to be finished|mugidide
+kn|to see|nODidare nODuvudakkOskara
+kn|to forget|mareyabEDa
+kn|banana|bALe
+kn|injection|cuccumaddu
+kn|to swim|Ijalu
+kn|one|ondanE
+kn|date|tArIkige
+kn|to load|hEru
+kn|to share|bhAgiyAgiddEve
+kn|thin|teLLagide
+kn|teacher|TIcarannu
+kn|to win|geddavarannu
+kn|soft|mettagide
+kn|envelope|kavarina
+kn|unconscious|prajJAhInaLAdaLu
+kn|fainting|prajJAhInaLAdaLu
+kn|smoke|dhUmapAna dhUmapAnadiMda
+kn|correct|sariyAyitu
+kn|word|padavannu
+kn|fair|jAtreyalli
+kn|sharp|haritavAgide
+kn|wound|gAyavAgalilla
+kn|sick|huSArilla huSArillada
+kn|statue|pratime
+kn|pity|karuNe
+kn|jealousy|asUye
+# '!' = beats another entry with the same spelling unless the English line says otherwise;  '-' = no entry;  _ = space
+ta|telephone|pOnu pOne pOnODa pOnla
+ta|chair|sErukku
+ta|to see|pAttudu pAttukka pAttu
+ta|change|mATTam
+ta|left (side)|eDadu eDadu_pakkam
+ta|crime|kuttam
+ta|cup|kOppeye
+ta|empty|kAli
+ta|bus|basse
+ta|art|kale
+ta|to rule|ANDAru
+ta|to teach|kattu_kuDukkuRAGga
+ta|difficult|kaDina
+ta|to light, to switch on|Ettu
+ta|sea|kaDale
+ta|bird|paRave
+ta|gate|gETTe
+ta|sour|puLikkudu
+ta|curtain|tire
+ta|-|mATTEn mATTOm kAri mInA naTTe golle Arum tIkka sayins
+te|to put|!vEyi
+te|people (crowd)|maMdi mandi
+te|straight|tinnagA
+te|cold|calligA
+te|without|lEni
+te|to flow|kAriMdi
+te|to burn|kAliMdi kAlindi
+te|honour|!paruvu
+te|to do|!cEyi
+te|-|mInA
+kn|mango|mAvu mAvina mAvina_haNNina
+kn|oneself|tAvu
+kn|every|!prati
+kn|wet|odde
+kn|to choose|Arisu
+kn|to become|Agalu
+kn|-|guDisalu hiMdiddEne mInA annu

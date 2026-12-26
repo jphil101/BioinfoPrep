@@ -116,6 +116,47 @@ def find(M,t):
     for n in range(min(len(t)-1,24),1,-1):
         if t[:n] in M and len(t)-n<=10 and (n>2 or len(t)-n<=3):return M[t[:n]]
     return -1
+PAST=dict(p.split('-') for p in """came-come went-go gone-go ate-eat eaten-eat drank-drink bought-buy gave-give given-give took-take taken-take saw-see seen-see said-say told-tell got-get made-make did-do done-do was-is were-is are-is am-is been-is had-have has-have knew-know known-know thought-think felt-feel fell-fall fallen-fall ran-run sat-sit slept-sleep stood-stand spoke-speak spoken-speak wrote-write written-write broke-break broken-break brought-bring taught-teach caught-catch lost-lose left-leave met-meet paid-pay sold-sell sent-send sang-sing sung-sing swam-swim threw-throw thrown-throw wore-wear worn-wear won-win kept-keep held-hold heard-hear hid-hide hidden-hide grew-grow grown-grow flew-fly forgot-forget forgotten-forget fought-fight found-find drove-drive drew-draw drawn-draw chose-choose chosen-choose began-begin began-start bit-bite bitten-bite blew-blow built-build burnt-burn died-die dying-die lying-lie lay-lie led-lead lent-lend rose-rise rode-ride rang-ring shook-shake shone-shine shot-shoot sank-sink spent-spend stole-steal stolen-steal stuck-stick swept-sweep tore-tear torn-tear woke-wake understood-understand became-become dug-dig froze-freeze frozen-freeze hung-hang bent-bend children-child men-man women-woman feet-foot teeth-tooth mice-mouse people-person knives-knife leaves-leaf lives-life loaves-loaf wives-wife his-his her-her sad-sad better-good best-good worse-bad tried-try cried-cry married-marry carried-carry worried-worry sorry-sorry ladies-lady countries-country cities-city babies-baby stories-story""".split())
+def enset(en):
+    """the words of an English line, plus their base forms"""
+    E=set(re.findall('[a-z]+',en.lower()));return E|{PAST[x] for x in E if x in PAST}
+def meant(g,E):
+    """is this dictionary meaning in the English line?"""
+    G={x for x in re.findall('[a-z]+',g.lower()) if x not in EN_STOP}
+    return any(a==b or (min(len(a),len(b))>=4 and a[:4]==b[:4] and abs(len(a)-len(b))<4 and (a.startswith(b[:-1]) or b.startswith(a[:-1]) or a[:5]==b[:5])) or (len(b)==3 and re.fullmatch(b+b[-1]+'?(s|ed|ing|es)',a)) for a in E for b in G)
+def pick(A,W,t,E,k):
+    """several entries can start this word form: take the longest one whose meaning is in the English line, else the default k"""
+    if k>=0 and meant(W[k]['g'],E):return k
+    d=max((n for n in range(len(t),1,-1) if t[:n] in A and k in A[t[:n]]),default=2) if k>=0 else 3
+    for n in range(len(t),max(1,d-3),-1):
+        if len(t)-n>11 or (n<3 and len(t)-n>3):break
+        for i in A.get(t[:n],[]):
+            if meant(W[i]['g'],E):return i
+    return k
+def rest(A,t,k):
+    """what follows the longest known stem of entry k"""
+    for n in range(len(t),1,-1):
+        if k in A.get(t[:n],()):return t[n:],n
+    return None,0
+def proven(P,t,k):
+    if k<0:return k
+    A,W,E,END=P;r,n=rest(A,t,k)
+    if not r:return k
+    if meant(W[k]['g'],E):
+        END['new'][r].add(k);return k
+    if END['ok'] is None:return k
+    v=len(END['ok'].get(r,()));return k if v>=(1 if n>4 else 2 if n>3 else 3) else -1
+def forms(l,G):
+    """lex/forms.txt: extra everyday forms, attached to the entry by the start of one of its meanings"""
+    if not hasattr(forms,'m'):
+        forms.m=collections.defaultdict(list);forms.used=set()
+        for i,x in enumerate(open(H/'lex'/'forms.txt')):
+            if x[0]!='#' and x.count('|')==2:a,g,f=x.strip().split('|');forms.m[a].append((i,g,[y[:y[0]=='!']+CONV[a](y[y[0]=='!':].replace('_',' ')) for y in f.split()]))
+    o=[]
+    for i,g,f in forms.m[l]:
+        if any(y==g or re.match(re.escape(g)+r'(?![A-Za-z ])',y) for y in G):forms.used.add(i);o+=f
+    return o
+SENSE={'ta':{'cuTu':['to burn; to make (dosa, roti)']},'te':{},'kn':{}}
 def build(l):
     R={};Rk={}
     for pos,p in rows():
@@ -124,7 +165,7 @@ def build(l):
     out=[];jobs=[];seen=collections.Counter()
     for i,e in enumerate(LISTS[l]):
         c,sp=split(l,e['src']);w=CONV[l](c);pos=e['pos'];x=e['src']
-        o={'w':w,'g':'; '.join(dict.fromkeys(e['g'])),'p':pos}
+        o={'w':w,'g':'; '.join(dict.fromkeys(e['g']+SENSE[l].get(c,[]))),'p':pos}
         k=w+'|'+pos;seen[k]+=1;o['id']=k if seen[k]==1 else k+str(seen[k])
         r,dv,ml=rom(c,l,l=='ta');o.update(r=r,dv=dv,ml=ml)
         F=[]
@@ -138,7 +179,7 @@ def build(l):
             o['fa']='f'+md(say);jobs.append([o['fa'],say+'.',i%2,.95])
         o['a']='w'+md(w);jobs.append([o['a'],w+'.',i%2,.92])
         if 'sp' in o:o['spa']='w'+md(o['sp']);jobs.append([o['spa'],o['sp']+'.',i%2,.92])
-        o['st']=stems(l,w,o.get('sp'),pos,F)
+        o['st']=list(dict.fromkeys(stems(l,w,o.get('sp'),pos,F)+forms(l,e['g'])))
         # hooks and sisters
         h=[];hh=None
         for g in e['g']:
@@ -164,7 +205,12 @@ def build(l):
     for i,o in enumerate(out):
         for s in(o['w'],o.get('sp')):M.setdefault(s,i) if s else None
     for i,o in enumerate(out):
+        for s in o['st']:
+            if s[0]=='!':M[s[1:]]=i
+        o['st']=[s.lstrip('!') for s in o['st']]
         for s in o['st']:M.setdefault(s,i)
+    for _,g,f in forms.m[l]:
+        if g=='-':M.update({x:-1 for x in f})
     return out,jobs,M
 RX={'ta':'[\u0b80-\u0bff]+','te':'[\u0c00-\u0c7f]+','kn':'[\u0c80-\u0cff]+'}
 EN_STOP={'to','a','the','of','in','on','at','be','something','someone','for','or','and','with','is','it','polite','casual','formal'}
@@ -186,9 +232,15 @@ def suffixes(l,W):
     d={CONV[l](k):re.compile(v) for k,v in SUF[l].items()}
     return [(i,d[w['w']]) for i,w in enumerate(W) if w['w'] in d]
 def sentences(l,M,W):
+    END={"ok":None,"new":collections.defaultdict(set)};sentences_(l,M,W,END);END["ok"]=END["new"];END["new"]=collections.defaultdict(set)
+    sentences.ends=END["ok"];return sentences_(l,M,W,END)
+def sentences_(l,M,W,END):
     """own sentences: English|Tamil written~spoken|Telugu|Kannada in ASCII -> records; Tamil shows the spoken line first"""
     import glob
-    S=[];jobs=[];hit=set();DU=senses(W);SF=suffixes(l,W)
+    S=[];jobs=[];hit=set();DU=senses(W);A=collections.defaultdict(list)
+    for i,w in enumerate(W):
+        for x in dict.fromkeys([w['w']]+([w['sp']] if 'sp' in w else [])+w['st']):A[x].append(i)
+    SF=suffixes(l,W)
     for f in sorted(glob.glob(str(H/'sent'/'dr*.txt'))):
         for ln in open(f):
             p=ln.rstrip('\n').split('|')
@@ -203,8 +255,8 @@ def sentences(l,M,W):
                 w=fin(CONV[l](wr))
                 if w!=t:s['wr']=w
             s['a']='s'+md(t);jobs.append([s['a'],t if l!='ta' else re.sub('[?!]','.',t),len(S)%2,.95])
-            K,ids=spans(l,t,M);s['k']=K
-            if 'wr' in s:ids|=spans(l,s['wr'],M)[1]
+            E=enset(en);P=(A,W,E,END);K,ids=spans(l,t,M,P);s['k']=K
+            if 'wr' in s:ids|=spans(l,s['wr'],M,P)[1]
             sw=sense(W,DU,ids,en);ids={sw.get(i,i) for i in ids};K[:]=[[a,b,sw.get(k,k)] for a,b,k in K]
             E=set(re.findall('[a-z]+',en.lower()))
             for i,rx in SF:
@@ -212,7 +264,7 @@ def sentences(l,M,W):
             if not ids:continue
             s['lv']=max(ids);s['_']=ids;S.append(s);hit|=ids
     return S,jobs,hit
-def spans(l,t,M):
+def spans(l,t,M,P=None):
     T=[(m.start(),m.end()) for m in re.finditer(RX[l],t)];K=[];ids=set();j=0
     while j<len(T):
         for n in(3,2):
@@ -224,7 +276,7 @@ def spans(l,t,M):
                         if q[:c] in M:k=M[q[:c]];break
                 if k>=0 and ' ' in q:K.append([T[j][0],T[j+n-1][1],k]);ids.add(k);j+=n;break
         else:
-            a,b=T[j];k=find(M,t[a:b]);K.append([a,b,k]);j+=1
+            a,b=T[j];k=find(M,t[a:b]);k=pick(P[0],P[1],t[a:b],P[2],k) if P else k;k=proven(P,t[a:b],k) if P else k;K.append([a,b,k]);j+=1
             if k>=0:ids.add(k)
     return K,ids
 CREDIT={'ta':'Meanings and forms checked against IndoWordNet and corpora where possible; shared roots from Burrow and Emeneau, A Dravidian Etymological Dictionary. Sentences written with AI help. Voices: AI4Bharat Indic-TTS.'}

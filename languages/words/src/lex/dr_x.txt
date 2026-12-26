@@ -79,4 +79,4 @@ to imitate|pOlac cey.pOlac ceyt|anukaristAnu,anukarincAnu,anukarinca|anukarisu,a
 to rule|ATci cey.ATci ceyt|pAlistAnu,pAlincAnu,pAlinca|ALu,ALide
 to sacrifice, to give up|tiyAkam cey.tiyAkam ceyt|tyAgaM cEstAnu,tyAgaM cEzAnu,tyAgaM cEya|tyAga mADu,tyAga mADide
 to invent, to discover|kaNTupiTi.kaNTupiTitt.s|kanipeDatAnu,kanipeTTAnu,kanipeTTa|kaMDuhiDi,kaMDuhiDide
-to separate (rice), to sort|piri.piritt.s|vErucEstAnu,vErucEzAnu,vErucEya|viMgaDisu,viMgaDiside
+to separate, to sort|piri.piritt.s|vErucEstAnu,vErucEzAnu,vErucEya|viMgaDisu,viMgaDiside

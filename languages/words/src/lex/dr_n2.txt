@@ -1,6 +1,6 @@
 #noun
 clothes|tuNi|baTTalu|baTTe
-dress, clothes|uTai~DressU|duppulu|uDupu
+dress, clothes|uTai~DressU|dustulu|uDupu
 shirt|caTTai~saTTe|cokkA|aGgi
 shirt (casual)|carT|SarTu|SarTu
 trousers|kAlcaTTai~pENT|pyAnTu|pyAnTu

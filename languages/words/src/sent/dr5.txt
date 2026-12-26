@@ -8,7 +8,7 @@ Only this much, nothing more.|ivvaLavu tAn, vERu onRum illai~ivLo dAn, vERa oNNu
 Tea and coffee are available here.|iGkE tEnIrum kApiyum kiTaikkum~iGge TIyum kAppiyum keDaikkum|ikkaDa TI, kAphI dorukutAyi|illi TI hAgU kAphi siguttade
 The government opened a new school.|aracAGkam putiya paLLiyait tiRantatu~arasAGgam pudu skUl toRandudu|prabhutvaM kotta skUlu tericiMdi|sarkAra hosa skUl tereyitu
 This is the end of the road.|itu cAlaiyin iRuti~idu rODDODa kaDasi|idi rODDu civara|idu rasteya aMtya
-Leave the dog alone.|nAyait taniyAka viTu~nAyye tanyA viDu|kukkanu vadileyyi|nAyiyannu biTTubiDu
+Leave the dog alone.|nAyait taniyAka viTu~nAyye taniyA viDu|kukkanu vadileyyi|nAyiyannu biTTubiDu
 As soon as he came, we ate.|avan vantatum nAGkaL cAppiTTOm~avan vanda uDanE nAGga sApTOm|atanu rAgAnE mEmu tinnAmu|avanu baMda takSaNa nAvu tiMdevu
 She is able to speak three languages.|avaLAl mUnRu mozhikaL pEca muTiyum~avaLAla mUNu mozhi pEsa muDiyum|Ame mUDu bhASalu mATlADagaladu|avaLu mUru bhASegaLannu mAtADaballaLu
 Whose mouth is that big?|yAruTaiya vAy avvaLavu periyatu?~yArODa vAyi avLo perusu?|evari nOru aMta peddadi?|yAra bAyi aSTu doDDadu?
@@ -53,7 +53,7 @@ What is the purpose of this meeting?|inta kUTTattin nOkkam enna?~inda mITTiGgODa
 He accepted his mistake.|avar tan tavaRai oppukkoNTAr~avaru tan tappe ottukkiTTAru|atanu tana tappunu oppukunnADu|avaru tamma tappannu oppikoMDaru
 The hammer is a useful tool.|cuttiyal oru payanuLLa karuvi~suttiyal oru payanuLLa karuvi|sutti oka upayOgakaramaina panimuTTu|suttige ondu upayukta upakaraNa
 Do not kick the ball inside the house.|vITTukkuL pantai utaikkAtE~vITTukkuLLa bande odekkAde|iMTi lOpala baMtini tannaku|maneyoLage ceMDannu odeyabEDa
-He lives alone.|avan taniyAka vAzhkiRAn~avan tanyA irukkAn|atanu oMTarigA uMTADu|avanu obbanE iddAne
+He lives alone.|avan taniyAka vAzhkiRAn~avan taniyA irukkAn|atanu oMTarigA uMTADu|avanu obbanE iddAne
 We attended the wedding.|nAGkaL tirumaNattil kalantu koNTOm~nAGga kalyANattula kalandukkiTTOm|mEmu vivAhaMlO pAlgonnAmu|nAvu vivAhadalli bhAgavahisidevu
 Choose a colour.|oru niRattait tErnteTu~oru kalar seleTu paNNu|oka raMgunu eMcukO|ondu baNNavannu AydukO
 The children play in the courtyard.|kuzhantaikaL muRRattil viLaiyATukiRArkaL~pasaGga muttattula veLayADuRAGga|pillalu vAkililO ADukuMTAru|makkaLu aGgaLadalli ATavADuttAre
@@ -103,7 +103,7 @@ Wood floats on water.|maram taNNIril mitakkum~maram taNNila medakkum|karra nITi 
 The baby cries from hunger.|kuzhantai paciyAl azhukiRatu~kozhande pasila azhudu|pApa AkalitO EDustOMdi|magu hasiviniMda aLuttide
 Two hundred people are there.|iruwURu pEr irukkiRArkaL~iruwURu pEr irukkAGga|reMDu vaMdala mandi unnAru|innUru jana iddAre
 The top part is made of iron.|mEl pakuti irumpAl Anatu~mEl pagudi irumbAla Anadu|pai bhAgaM inumutO cEsiMdi|mElbhAga kabbiNadiMda mADiddu
-This is an easy question.|itu oru eLitAna kELvi~idu oru Isiyana kELvi|idi sulabhamaina prazna|idu sulabhada prazne
+This is an easy question.|itu oru eLitAna kELvi~idu oru IsiyAna kELvi|idi sulabhamaina prazna|idu sulabhada prazne
 Which class are you in?|nI enta vakuppil paTikkiRAy?~nI enda kiLAsla paDikkire?|nuvvu E taragati caduvutunnAvu?|nInu yAva taragatiyalli Odutti?
 My uncle is a teacher.|en mAmA oru Aciriyar~en mAmA oru TIccar|mA mAvayya TIcar|nanna mAva TIcar
 The bucket is full.|vALi niRainta nilaiyil irukkiRatu~vALi full A irukku|bakeT niMDugA uMdi|bakeTTu tuMbide

@@ -82,7 +82,7 @@ Peel the potatoes.|uruLaikkizhaGkai uri~uruLakkezhaGge uri|baMgALAduMpala tokka 
 The shop is closed today.|kaTai inRu mUTiya nilaiyil uLLatu~kaDe innikki mUDi irukku|SApu I rOju mUsi uMdi|aMgaDi ivattu muccide
 Wow, what a beautiful saree!|aTE, enna azhakAna puTavai!~aDE, enna azhagAna poDave!|abbA, eMta aMdamaina cIra!|abbA, eSTu suMdaravAda sIre!
 The sick child did not go to school.|uTampu cariyillAta kuzhantai paLLikkup pOkavillai~oDambu sariyillAda kozhande skUlukku pOgale|jabbupaDina pApa skUluku veLlalEdu|anArOgyada magu zAlege hOgalilla
-The gas is finished.|kEs tIrntuviTTatu~kEs tIndupOccu|gyAsu ayipOyiMdi|gyAs mugididyA
+The gas is finished.|kEs tIrntuviTTatu~kEs tIndupOccu|gyAsu ayipOyiMdi|gyAs mugidide
 The bright light hurts my eyes.|pirakAcamAna veLiccam en kaNNai uRuttukiRatu~paLiccunnu irukkuRa veLiccam en kaNNe uruttudu|prakAzavaMtamaina veluturu nA kaLLaku ibbaMdi peDutuMdi|prakAzamAnavAda beLaku nanna kaNNige toMdare koDuttade
 The army has new weapons.|rANuvattiTam putiya AyutaGkaL uLLana~rANuvattu kiTTa pudu Ayudam irukku|sainyaM daggara kotta AyudhAlu unnAyi|sainyada baLi hosa AyudhagaLive
 I feel pity for that dog.|anta nAyaip pArttAl pAvamAka irukkiRatu~anda nAyye pAttA pAvamA irukku|A kukkani cUstE jAli vEstuMdi|A nAyiyannu nODidare pApa anisuttade
@@ -145,7 +145,7 @@ Do not forget your passport.|un pAspOrTTai maRakkAtE~un pAspOrTTe maRandurAde|nI
 Put the lid on the pot.|pAnaiyai mUTiyAl mUTu~pAneye mUDi pOTTu mUDu|kuMDa mIda mUta peTTu|maDikeya mEle muccaLa iDu
 Do not argue with me.|ennuTan vAtATAtE~en kiTTa vAdADAde|nAtO vAdiMcaku|nanna jote vAdisabEDa
 My aunt agreed, she gave her consent.|en attai cammatam connAr~en atte sammadam sonnAGga|mA atta sammati telipiMdi|nanna atte oppige koTTaru
-That is only an excuse.|atu oru cAkku tAn~adu oru sAkku dAn|adi oka sAku mAtramE|adu baraI nepa
+That is only an excuse.|atu oru cAkku tAn~adu oru sAkku dAn|adi oka sAku mAtramE|adu bari nepa
 Tonight there is a full moon.|inRiravu muzhu nilavu~innikki naiT pUrA nelA|I rAtri niMDu caMdruDu|ivattu rAtri huNNime
 He is an expert in computers.|avar kaNiniyil nipuNar~avaru kampyUTTarla nibuNar|atanu kaMpyUTarlalO nipuNuDu|avaru kaMpyUTar tajJa
 Open the curtain, please.|tiraiccIlaiyait tiRakkavum~skirIne toRaGga|teralu tIyaMDi|parade tereyiri

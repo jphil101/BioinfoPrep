@@ -149,7 +149,7 @@ air conditioner|Eci|EsI|esi
 nest egg, savings|cEmippu|podupu|uLitAya
 investment|mutalITu|peTTubaDi|baMDavALa
 stock, share|paGku|vATA|pAlu
-money order, cash|rokkam|nagadu|nagadu
+cash|rokkam|nagadu|nagadu
 credit card|kaTan aTTai~kreDiT kArDu|kreDiT kArDu|kreDiT kArD
 ATM|ETiem|ETIeM|eTieM
 cheque|kAcOlai~cek|cekku|cek
@@ -337,12 +337,12 @@ method of doing, procedure|naTaimuRai|vidhAnaM|vidhAna
 system|muRai|vyavastha|vyavasthe
 condition for entry, eligibility|takuti|arhata|arhate
 ability|tiRan|sAmarthyaM|sAmarthya
-experience of life, wisdom|JAnam|vivEkaM|vivEka
+wisdom|JAnam|vivEkaM|vivEka
 intelligence|putticAlittanam|telivi|buddhivaMtike
 sense|putti~buddi|buddhi|buddhi
 common sense, awareness|vizhippuNarvu|avagAhana|arivu
 awakening, consciousness|cuyawinaivu|spxha|prajJe
-sound sleep, coma|mayakkam|spxha tappaDaM|prajJAhIna
+fainting, unconsciousness|mayakkam|spxha tappaDaM|prajJAhIna
 dream wish, ambition|laTciyam~laTciyam|AzayaM|Azaya
 beauty spot, sight|kATci|dxzyaM|dxzya
 news of the day, rumour|vatanti|pukAru|vadaMti

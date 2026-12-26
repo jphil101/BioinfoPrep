@@ -59,11 +59,12 @@ Fry mustard seeds and curry leaves in oil.|kaTukum kaRivEppilaiyum eNNeyil vaRu~
 She teaches children.|avaL kuzhantaikaLukkup pATam naTattukiRAL~avaGga pasaGgaLukku pADam naDattuRAGga|Ame pillalaku bOdhistuMdi|avaru makkaLige bOdhisuttAre
 There is one condition.|oru nipantanai uNTu~oru kaNDisan irukku|oka Saratu uMdi|ondu Sarattu ide
 This book is thick, that one is slim.|inta puttakam taTimanAnatu, atu olliyAnatu~inda buk taDimanA irukku, adu olliyA irukku|I pustakaM maMdaMgA uMdi, adi sannagA uMdi|I pustaka dappa, adu teLLagide
-He paid in a single payment.|avar oRRait tavaNaiyil paNam kaTTinAr~avaru orE taDavela paNam kaTTiTTAru|atanu okkaTE sAri Dabbu kaTTADu|avaru oMTi manuSya
+He paid in a single payment.|avar oRRait tavaNaiyil paNam kaTTinAr~avaru orE taDavela paNam kaTTiTTAru|atanu okkaTE sAri Dabbu kaTTADu|-
+He is a lonely man.|-|-|avaru oMTi manuSya
 Put on your seat belt.|cIT pelT pOTuGkaL~sIT belT pODuGga|sITu belTu toDukkOMDi|sIT belT sikkisi
 She lives in an apartment.|avaL oru aTukkumATiyil vacikkiRAL~avaL oru appArTmeNTla irukkA|Ame oka apArTmeMTlO uMTuMdi|avaLu apArTmeMTinalli vAsisuttALe
 We support our team.|nAGkaL eGkaL aNikku AtaravaLikkiROm~nAGga eGga TImukku AdaravaLikkuROm|mEmu mA jaTTuku maddatu istAmu|nAvu namma taMDavannu beMbalisuttEve
-Do you have a driving licence?|uGkaLiTam OTTunar urimam irukkiRatA?~uGga kiTTa Draiviln laisens irukkA?|mI daggara DraiviMg laisensu uMdA?|nimma baLi cAlana paravAnagi ideyA?
+Do you have a driving licence?|uGkaLiTam OTTunar urimam irukkiRatA?~uGga kiTTa DraiviG laisens irukkA?|mI daggara DraiviMg laisensu uMdA?|nimma baLi cAlana paravAnagi ideyA?
 Corn soup is tasty.|makkAccOLa cUp cuvaiyAnatu~sOLa sUp nallA irukkum|mokkajonna sUpu rucigA uMTuMdi|mekkejOLada sUp ruciyAda sUp
 Did you vote in the election?|tErtalil vAkkaLittIrkaLA?~elekSanla OTTu pOTTIGgaLA?|ennikallO OTu vEzArA?|cunAvaNeyalli mata hAkidirA?
 The average age is thirty.|carAcari vayatu muppatu~sarAsari vayasu muppadu|sagaTu vayasu muppai|sarAsari vayassu mUvattu
@@ -80,7 +81,7 @@ This perfume smells good.|inta vAcanait tiraviyam nallA irukkiRatu~inda senTu na
 The broken cup is on the floor.|uTainta kOppai taraiyil irukkiRatu~oDanja kappu tarela irukku|pagilina kappu nEla mIda uMdi|oDeda kap nelada mEle ide
 Are you hungry?|unakkup pacikkiRatA?~unakku pasikkudA?|nIku Akali vEstOMdA?|ninage hasivA?
 My grandson is learning to dance.|en pEran naTanam kaRRuk koLkiRAn~en pEran DAns kattukkuRAn|mA manavaDu nATyaM nErcukuMTunnADu|nanna mommaga nxtya kaliyuttiddAne
-The bed is soft.|paTukkai menmaiyAnatu~paDukke mettunnu irukku|paDaka mettani di|hAsige mettagide
+The bed is soft.|paTukkai menmaiyAnatu~paDukke mettunnu irukku|paDaka mettagA uMdi|hAsige mettagide
 The baby crawls on the mat.|kuzhantai pAyil tavazhkiRatu~kozhande pAyila tavazhudu|pApa cApa mIda pAkutuMdi|magu cApeya mEle tevaLuttide
 The children waited with curiosity.|kuzhantaikaL AvEcattuTan kAttiruntArkaL~pasaGga Arvattula kAttiTTirundAGga|pillalu utsAhaMtO vEci unnAru|makkaLu utsAhadiMda kAdaru
 I want to improve my Telugu.|nAn en teluGkai mEmpaTutta virumpukiREn~en teluGgu munnEraNum|nA telugunu abhivxddhi cEsukOvAli|nanna telugannu abhivxddhi mADabEku
