@@ -40,12 +40,13 @@ for l in LG:
             if i>=0:c[i]+=n
         json.dump(F,open(T/'data/de_forms.json','w'),ensure_ascii=False,separators=(',',':'))
     else:
-        from make_dr import build,find;_,_,M=build(l)
+        from make_dr import build,read,sentences;WW,_,M=build(l);sentences(l,M,WW);ends=set(sentences.ends);d['ends']=sorted(ends)
         import cover_counts;cnt=cover_counts.counts(l);tot=sum(cnt.values());c=collections.Counter()
         for w,n in cnt.items():
-            i=find(M,w)
+            i=read(M,ends,w)
             if i>=0:c[i]+=n
-        for w in W:w.pop('rd',None)
+        for w in W:w.pop('rd',None);w.pop('st',None)
+        json.dump({k:v for k,v in M.items() if v>=0},open(T/f'data/{l}_forms.json','w'),ensure_ascii=False,separators=(',',':'))
     for i,w in enumerate(W):w['c']=round(c[i]/tot,6)
     d['cov']=round(sum(c.values())/tot,4);d['covn']={'kn':'a set of Kannada news sentences'}.get(l,'film and series subtitles')
     n=[];

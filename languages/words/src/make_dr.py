@@ -212,6 +212,12 @@ def build(l):
     for _,g,f in forms.m[l]:
         if g=='-':M.update({x:-1 for x in f})
     return out,jobs,M
+def read(M,ends,t):
+    """look a word of running text up: the word itself, or its longest known stem followed by an ending that is known to occur"""
+    if t in M:return M[t]
+    for n in range(len(t)-1,1,-1):
+        if M.get(t[:n],-1)>=0 and t[n:] in ends and (n>2 or len(t)-n<=3):return M[t[:n]]
+    return -1
 RX={'ta':'[\u0b80-\u0bff]+','te':'[\u0c00-\u0c7f]+','kn':'[\u0c80-\u0cff]+'}
 EN_STOP={'to','a','the','of','in','on','at','be','something','someone','for','or','and','with','is','it','polite','casual','formal'}
 def senses(W):

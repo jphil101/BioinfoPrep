@@ -1385,7 +1385,7 @@
 {"t":"Jener Mann dort ist mein Onkel.","en":"That man there is my uncle.","a":"ds-5ecd3262","k":[[0,5,1372],[6,10,107],[11,15,156],[16,19,12],[20,24,50],[25,30,957]],"lv":1372}
 ],
 "words":[
-{"w":"der","g":"the (masculine); that one; who","p":"article","a":"dw-6bd48b1e","s":[0,428],"c":0.011432},
+{"w":"der","g":"the (masculine, or feminine after auf, in, mit); that one; who","p":"article","a":"dw-6bd48b1e","s":[0,428],"c":0.011432},
 {"w":"ich","g":"I","p":"pronoun","a":"dw-3cf49b09","s":[434,435],"c":0.038827},
 {"w":"die","g":"the (feminine, plural); who","p":"article","a":"dw-81b63b9d","s":[0,965],"c":0.016555},
 {"w":"und","g":"and","p":"conjunction","a":"dw-5ff23630","s":[0,473],"c":0.015094},

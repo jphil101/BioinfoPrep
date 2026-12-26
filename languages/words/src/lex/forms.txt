@@ -722,3 +722,56 @@ kn|wet|odde
 kn|to choose|Arisu
 kn|to become|Agalu
 kn|-|guDisalu hiMdiddEne mInA annu
+# written forms that are frequent in subtitles and news
+ta|now|ippOtu ippO
+ta|all (before a noun)|anaittu
+ta|there|aGku aGkE
+ta|here|iGku iGkE
+ta|to go|pO pOka pOkalAm pOy pOkiREn pOkiROm pOkiRAy cenRu cenRAn cella
+ta|to say|colla connEn conna colkiREn
+ta|something|EtAvatu
+ta|like, as|pOnRa pOla pOl
+ta|please|tayavu
+ta|always|eppOtum
+ta|to ask|kETka kETTAl
+ta|every|ovvoru
+ta|to give|koTukka
+ta|after|pinnar
+ta|certainly|niccayamAka
+ta|one's own|tanatu
+ta|only|maTTumE
+ta|my|ennuTaiya
+ta|same|orE
+ta|to kill|kolla
+ta|because|Enenil
+ta|when|pOtu
+ta|your (polite)|uGkaLuTaiya
+ta|your (to a friend)|unnuTaiya
+te|they (people)|vAru
+te|near|vadda
+te|to have|kaligi
+te|to get|poMduTaku
+te|certainly|khaccitaMgA
+te|what|EM
+te|to do|cEsina cEyaDAniki
+te|way|mArgaM
+te|something|EdainA
+te|someone|evarainA
+te|always|ellappuDU
+te|to be|unnappuDu
+te|other|itara
+te|god|dEvuni
+te|to think|anukuMTunnArA anukuMTunnAnu
+te|to wait|vEci
+kn|that, called (joining clauses)|eMba eMbudu eMbudannu eMdare
+kn|also|saha
+kn|many|halavAru bahaLaSTu
+kn|different|vibhinna
+kn|to have|hoMdiruva hoMdiruttave hoMdiddu hoMdiruttade
+kn|popular|janapriya
+kn|to give|nIDuttade nIDalu nIDuva nIDida
+kn|to use|baLasalAguttade
+kn|to call|kareyalAguttade
+kn|his|Atana
+kn|thousand|sAvirAru
+kn|now|IgalU

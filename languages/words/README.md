@@ -1,0 +1,93 @@
+# 2,000 words in Tamil, Telugu, Kannada and German
+
+Four Anki decks and one web tool. Everything assumes you start from zero.
+
+| File | What it is |
+|---|---|
+| `tamil-2000.apkg`, `telugu-2000.apkg`, `kannada-2000.apkg`, `german-2000.apkg` | Anki decks. Import with File, Import. |
+| `tool/` | The Four languages lab, a web tool for listening, letters, sounds, video checks and progress. |
+| `src/` | The word lists, the sentences and the scripts that build everything. |
+
+## The decks
+
+Each deck has 2,000 words, sorted by how useful they are, in blocks of 100. Every word has audio, and nearly every word has one or two short everyday sentences, also with audio.
+
+| Card | You see or hear | You recall |
+|---|---|---|
+| 1 Understand | The word | The meaning |
+| 2 Listen | Only the sound | The meaning |
+| 3 Say | The meaning | The word, out loud |
+| 4 Sentence by ear | A spoken sentence | What it says |
+
+- A word's cards arrive in that order, so "Say" comes after you can already recognise it.
+- To switch one kind off, open Browse, filter by card type, select all and suspend.
+- Importing a newer version of a deck updates the cards and keeps your progress. I tested this in Anki.
+- The three Indian decks open with a Letters subdeck: 62 signs for Tamil, 88 each for Telugu and Kannada. Each sign stands beside the matching Malayalam and Hindi letter.
+- Tamil words show the written form and, where it differs, what people say.
+
+## The tool
+
+Open the published page, or serve the folder yourself: `python3 -m http.server -d tool`, then go to `localhost:8000`.
+
+| Tab | What it does |
+|---|---|
+| Words | Search, play and mark the 2,000 words. It shows how much ordinary speech your known words cover. |
+| Listen | Sentences without text. Guess the meaning, rebuild the sentence word by word, or record yourself next to the voice. It can pick only sentences with at most one or two new words. |
+| Letters | Trace each sign, then a quiz by ear. For German this tab is Sounds: pairs such as *schon* and *schön*, in several voices. |
+| Check a video | Paste a transcript or open a subtitle file. It shows how many of the words you know and which ones to learn first. |
+| Family | One meaning in all three Indian languages and Malayalam, with shared roots marked. |
+| Endings | The small endings that carry most of the grammar, written and spoken. |
+| Library | Beginner and native material, plus searches by topic in each language. |
+| Ear test | Mark the words you missed in a clip, and follow your score over time. |
+
+## What the 2,000 words cover
+
+Counted on real text, with the common endings included:
+
+| Language | Covered | Counted on |
+|---|---|---|
+| German | 87% | Film and series subtitles |
+| Tamil | 75% | Film and series subtitles |
+| Telugu | 70% | Film and series subtitles |
+| Kannada | 50% | Encyclopedia-style sentences, because no open subtitle collection of a useful size was found |
+
+The Kannada figure is low mostly because that text is formal. Everyday speech should be easier, but I could not measure it.
+
+## What to be careful about
+
+- **No native speaker has checked this.** The Indian word lists, meanings and sentences were written with AI help. I checked them against dictionaries and real text where possible, and corrected what I found.
+- Some words could not be confirmed in the corpora I had: about 25 in Tamil, 440 in Telugu and 700 in Kannada. Many are ordinary verb forms that a dictionary lists differently.
+- Voices are computer voices. The clips were checked by speech recognition, and weak ones were recorded again. If a relative says a word differently, trust them.
+- Word order for the three Indian languages is a blend of real frequency counts and how common each meaning is across languages. Everyday words were moved up by hand, so ranks are approximate.
+- "You already know" notes come only from the sources below. A word without a note may still be related.
+- Library links came from web search and could not be opened from here. Some may have moved.
+
+## Sources and licences
+
+| Used for | Source | Licence |
+|---|---|---|
+| Word counts | FrequencyWords, from OpenSubtitles 2018 | CC BY-SA 4.0 |
+| Kannada counts, checks | FLEURS (Google) | CC BY 4.0 |
+| Checking word forms | MASSIVE 1.1 (Amazon) | CC BY 4.0 |
+| Checking word forms | WMT24++ (Google) | Apache 2.0 |
+| German nouns | german-nouns | CC BY-SA 4.0 |
+| German verbs | german-verbs-dict | Apache 2.0 |
+| German meanings | Ding dictionary (TU Chemnitz) | GPL |
+| English relatives | CogNet (Batsuren, Bella and Giunchiglia, ACL 2019, P19-1302) | CC BY-NC-SA 4.0 |
+| English relatives | IE-CoR | CC BY 4.0 |
+| Hindi and Malayalam relatives | IndoWordNet (IIT Bombay) | CC BY-NC-SA 4.0 |
+| Dravidian roots | Burrow and Emeneau, *A Dravidian Etymological Dictionary* | Cited by entry number |
+| Kannada meanings | Alar (V. Krishna) | ODbL |
+| Tamil, Telugu, Kannada voices | AI4Bharat Indic-TTS | MIT |
+| German voices | Piper: Thorsten, Kerstin, Ramona, Karlsson, Eva K | CC0 and M-AILABS terms |
+
+CogNet and IndoWordNet allow non-commercial use only, so treat the decks and the tool as personal study material.
+
+## Rebuild
+
+```
+python3 src/make_dr.py <jobs dir>                 # word data and audio job lists
+python3 src/build_decks.py ta <audio dir> <node_modules/@fontsource>
+python3 src/make_tool.py <audio root> <FrequencyWords content/2018>
+python3 src/check_deck.py Tamil <scratch dir>     # imports into a real Anki collection and tests it
+```

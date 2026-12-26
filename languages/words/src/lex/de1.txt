@@ -54,7 +54,7 @@ derjenige=the one (who)
 mancher=some, many a
 meiste=most
 #article
-der=the (masculine); that one; who
+der=the (masculine, or feminine after auf, in, mit); that one; who
 die=the (feminine, plural); who
 das=the (neuter); that, this
 den=the (masculine object)
