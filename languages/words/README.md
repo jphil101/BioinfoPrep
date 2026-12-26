@@ -10,7 +10,7 @@ Four Anki decks and one web tool. Everything assumes you start from zero.
 
 ## The decks
 
-Each deck has 2,000 words, sorted by how useful they are, in blocks of 100. Every word has audio, and nearly every word has one or two short everyday sentences, also with audio.
+Each deck has 2,000 words, sorted by how useful they are, in blocks of 100. Every word has audio, and almost every word has one or two short everyday sentences, also with audio.
 
 | Card | You see or hear | You recall |
 |---|---|---|
@@ -49,15 +49,15 @@ Counted on real text, with the common endings included:
 | German | 87% | Film and series subtitles |
 | Tamil | 75% | Film and series subtitles |
 | Telugu | 70% | Film and series subtitles |
-| Kannada | 50% | Encyclopedia-style sentences, because no open subtitle collection of a useful size was found |
+| Kannada | 50% | News and travel-guide sentences (FLEURS), because I found no open subtitle collection of a useful size |
 
 The Kannada figure is low mostly because that text is formal. Everyday speech should be easier, but I could not measure it.
 
 ## What to be careful about
 
 - **No native speaker has checked this.** The Indian word lists, meanings and sentences were written with AI help. I checked them against dictionaries and real text where possible, and corrected what I found.
-- Some words could not be confirmed in the corpora I had: about 25 in Tamil, 440 in Telugu and 700 in Kannada. Many are ordinary verb forms that a dictionary lists differently.
-- Voices are computer voices. The clips were checked by speech recognition, and weak ones were recorded again. If a relative says a word differently, trust them.
+- I looked every word up in the real text I had (subtitles, news and assistant commands). 169 of the Tamil words, 283 of the Telugu and 341 of the Kannada did not turn up in the form shown. Many are ordinary verbs, such as Tamil *varu* (to come), that are listed in a dictionary form people rarely use on its own. Others I could not confirm this way.
+- Voices are computer voices. I checked every clip with speech recognition, recorded the weak ones again and kept the best take. About 325 of the 13,480 Indian-language clips still could not be confirmed, mostly one-syllable words and single letters. If a relative says a word differently, trust them.
 - Word order for the three Indian languages is a blend of real frequency counts and how common each meaning is across languages. Everyday words were moved up by hand, so ranks are approximate.
 - "You already know" notes come only from the sources below. A word without a note may still be related.
 - Library links came from web search and could not be opened from here. Some may have moved.

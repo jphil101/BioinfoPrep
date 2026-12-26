@@ -99,7 +99,7 @@ The producer and the director argued.|tayArippALarum iyakkunarum vAtATinArkaL~po
 He came the day before yesterday and leaves the day after tomorrow.|avar muntAwAL vantAr, nALai maRuwAL pOkiRAr~avaru mundAwAL vandAru, nALannekki pORAru|atanu monna vaccADu, elluMDi veLtADu|avaru monne baMdaru, nADiddu hOguttAre
 The girl wears a long skirt.|ciRumi nINTa pAvATai aNikiRAL~cinna poNNu nILamA pAvADe pODuRA|bAlika poDugu laMgA vEsukuMTuMdi|huDugi uddada laMga hAkuttALe
 The child trembles from the cold.|kuzhantai kuLiril naTuGkukiRatu~kozhande kuLurla naDuGgudu|pApa caliki vaNukutOMdi|magu caLige naDuguttide
-Do you have change for five hundred?|aiwURu rUpAykku cillaRai irukkiRatA?~ainURu rUbAkku sillare irukkA?|aidu vaMdalaku cillara uMdA?|ainUru rUpAyige cillare ideyA?
+Do you have change for five hundred?|aiwURu rUpAykku cillaRai irukkiRatA?~aiwURu rUbAkku sillare irukkA?|aidu vaMdalaku cillara uMdA?|ainUru rUpAyige cillare ideyA?
 He climbed the ladder.|avan ENiyil ERinAn~avan ENila ERunAn|atanu niccena ekkADu|avanu ENi hattida
 I want chicken biryani and a cold drink.|enakkuk kOzhi piriyANiyum kuLirpAnamum vENTum~enakku cikkan biriyANiyum kUl DriGkum vENum|nAku cikan biryAnI, kUl DriMk kAvAli|nanage kOLi biriyAni mattu taMpu pAnIya bEku
 Tighten the nut.|naTTai iRukkavum~naTTe erukku|naTTu bigiMcu|naTTu bigi mADu
@@ -109,7 +109,7 @@ The curd is sour.|tayir puLippAnatu~tayiru puLikkudu, romba puLippAna tayiru|per
 I am used to the heat.|veppam enakkup pazhakkamAnatu~enakku sUDu pazhakkamAna visayam|I vEDi nAku alavATaina viSayaM|bisi nanage rUDhiyAda viSaya
 Our neighbour is a kind man.|eGkaL pakkattu vITTukkArar anpAnavar~eGga pakkattu vITTukkArar romba nallavaru|mA poruguvADu maMcivADu|namma pakkada maneyavaru oLLeyavaru
 Do not rush, there is time.|avacarappaTAtE, nEram irukkiRatu~avasarappaDAde, nEram irukku|toMdarapaDaku, TaimuMdi|AturapaDabEDa, samaya ide
-Put cardamom and clove in the tea.|tEnIril ElakkAyum kirAmpum pOTu~TIla ElakkAyum kirAmbum pODu|TIlO yAlakulu, lavaMgaM veyyi|TIge Elakki mattu lavaMga hAku
+Put cardamom and clove in the tea.|tEwIril ElakkAyum kirAmpum pOTu~TIla ElakkAyum kirAmbum pODu|TIlO yAlakulu, lavaMgaM veyyi|TIge Elakki mattu lavaMga hAku
 After the meal we chew betel leaf.|cAppATTukkup piRaku veRRilai pOTukiROm~sAppATTukku apRam vettale pODuROm|bhOjanaM tarvAta tamalapAku namulutAmu|UTada nantara vILyadele agiyuttEve
 That short boy is my cousin.|anta kuLLamAna paiyan en uRavinar~anda kuLLamAna payyan en sondakkAran|A poTTi abbAyi mA baMdhuvu|A kuLLa huDuga nanna saMbaMdhi
 He translated the letter for me.|avar kaTitattai enakku mozhi mARRinAr~avaru leTTare enakku mozhi mAtti kuDuttAru|atanu A uttarAnni nA kOsaM anuvadiMcADu|avaru patravannu nanagAgi bhASAMtarisidaru
@@ -145,7 +145,7 @@ We want equality.|eGkaLukkuc camattuvam vENTum~eGgaLukku samattuvam vENum|mAku s
 I cook aubergine with drumstick.|nAn kattirikkAyum muruGkaikkAyum cErttuc camaikkiREn~nAn kattirikkAyum muruGgekkAyum sEttu samaikkuREn|nEnu vaMkAya, munagakAya kalipi vaMDutAnu|nAnu badanekAyi mattu nuggekAyi sErisi aDuge mADuttEne
 Please repeat that.|atai mINTum colluGkaL~ade tirumba solluGga|dAnni maLLI ceppaMDi|adannu punarAvartisi
 The child swings under the tree.|kuzhantai marattaTiyil UcalATukiRatu~kozhande marattukku aDila UnjalADudu|pApa ceTTu kiMda UgutOMdi|magu marada keLage tUgADuttide
-This tea is very sweet.|inta tEnIr mikavum inippAnatu~inda TI romba inippu|I TI cAlA tiyyani TI|I TI tuMba sihi
+This tea is very sweet.|inta tEwIr mikavum inippAnatu~inda TI romba inippu|I TI cAlA tiyyani TI|I TI tuMba sihi
 Do not pinch me!|ennaik kiLLAtE!~enne kiLLAde!|nannu gillaku!|nannannu civuTabEDa!
 They met secretly.|avarkaL rakaciyamAka cantittArkaL~avaGga ragasiyamA pAttukkiTTAGga|vALLu rahasyaMgA kalizAru|avaru guTTAgi bhETiyAdaru
 You cannot force him.|nI avanaik kaTTAyappaTutta muTiyAtu~nI avane kaTTAyappaDutta muDiyAdu|nuvvu atanni balavaMtaM cEyalEvu|nInu avanige balavaMta mADalu Agalla

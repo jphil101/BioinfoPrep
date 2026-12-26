@@ -17,7 +17,7 @@ The pilot was calm.|vimAni amaitiyAka iruntAr~pailaT amaidiyA irundAru|pailaT pr
 They got married last year.|avarkaL pOna varuTam kalyANam ceytArkaL~avaGga pOna varusam kalyANam paNNikkiTTAGga|vALLu gata saMvatsaraM peLLi cEsukunnAru|avaru kaLeda varSa maduveyAdaru
 We go to Tirupati every year.|nAGkaL varuTAvaruTam tiruppati pOvOm~nAGga varusA varusam tiruppadi pOvOm|mEmu prati saMvatsaraM tirupati veLtAmu|nAvu prati varSa tirupatige hOguttEve
 There is an error in the bill.|billil oru tavaRu irukkiRatu~billula oru tappu irukku|billulO oka porapATu uMdi|billinalli ondu tappu ide
-It was a clear case of cheating.|atu oru mOcaTi~adu oru mOsaDi|adi pUrtigA mOsaM|adu mOsa
+That is cheating.|atu oru mOcaTi~adu oru mOsaDi|adi pUrtigA mOsaM|adu mOsa
 Please thank your mother.|un ammAvukku nanRi col~un ammAvukku nandri sollu|mI ammaku dhanyavAdAlu ceppu|ninna ammanige dhanyavAda hELu
 This poem is beautiful.|inta kavitai azhakAnatu~inda kavide azhagA irukku|I kavita aMdaMgA uMdi|I kavite suMdaravAgide
 He is a party worker.|avar oru kaTcit toNTar~avaru oru kaTci toNDar|atanu pArTI kAryakarta|avaru pakSada kAryakarta
@@ -64,7 +64,7 @@ He is a lonely man.|-|-|avaru oMTi manuSya
 Put on your seat belt.|cIT pelT pOTuGkaL~sIT belT pODuGga|sITu belTu toDukkOMDi|sIT belT sikkisi
 She lives in an apartment.|avaL oru aTukkumATiyil vacikkiRAL~avaL oru appArTmeNTla irukkA|Ame oka apArTmeMTlO uMTuMdi|avaLu apArTmeMTinalli vAsisuttALe
 We support our team.|nAGkaL eGkaL aNikku AtaravaLikkiROm~nAGga eGga TImukku AdaravaLikkuROm|mEmu mA jaTTuku maddatu istAmu|nAvu namma taMDavannu beMbalisuttEve
-Do you have a driving licence?|uGkaLiTam OTTunar urimam irukkiRatA?~uGga kiTTa DraiviG laisens irukkA?|mI daggara DraiviMg laisensu uMdA?|nimma baLi cAlana paravAnagi ideyA?
+Do you have a driving licence?|uGkaLiTam OTTuwar urimam irukkiRatA?~uGga kiTTa DraiviG laisens irukkA?|mI daggara DraiviMg laisensu uMdA?|nimma baLi cAlana paravAnagi ideyA?
 Corn soup is tasty.|makkAccOLa cUp cuvaiyAnatu~sOLa sUp nallA irukkum|mokkajonna sUpu rucigA uMTuMdi|mekkejOLada sUp ruciyAda sUp
 Did you vote in the election?|tErtalil vAkkaLittIrkaLA?~elekSanla OTTu pOTTIGgaLA?|ennikallO OTu vEzArA?|cunAvaNeyalli mata hAkidirA?
 The average age is thirty.|carAcari vayatu muppatu~sarAsari vayasu muppadu|sagaTu vayasu muppai|sarAsari vayassu mUvattu
@@ -89,7 +89,7 @@ Pumpkin curry is sweet.|pUcaNikkAy kUTTu inippAnatu~pUsaNikkA kUTTu inippA irukk
 There is only ash left.|cAmpal maTTumE mIti uLLatu~sAmbal dAn mIdi irukku|bUDida mAtramE migiliMdi|bUdi mAtra uLidide
 Put the plates in the cupboard.|taTTukaLai alamAriyil vai~taTTe pIrOla vey|paLLAlu bIruvAlO peTTu|taTTegaLannu kapATinalli iDu
 There was an increase in prices.|vilaiyil oru atikarippu iruntatu~veleyila oru ERRam irundudu|dharala perugudala uMdi|beleyalli heccaLa Agide
-Five hundred people came.|aiwURu pEr vantArkaL~ainURu pEr vandAGga|aidu vaMdala mandi vaccAru|ainUru jana baMdaru
+Five hundred people came.|aiwURu pEr vantArkaL~aiwURu pEr vandAGga|aidu vaMdala mandi vaccAru|ainUru jana baMdaru
 I heard crying next door.|pakkattu vITTil azhukai cattam kETTatu~pakkattu vITla azhuge sattam kETTudu|pakka iMTlO EDupu vinipiMciMdi|pakkada maneyalli aLu kELisitu
 The parrot can speak.|kiLi pEcum~kiLi pEsum|ciluka mATlADutuMdi|giLi mAtADuttade
 I live in a hostel.|nAn oru viTutiyil taGkukiREn~nAn oru hAsTalla taGguREn|nEnu hAsTallO uMTAnu|nAnu hAsTelinalli iruttEne

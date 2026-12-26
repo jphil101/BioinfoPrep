@@ -87,7 +87,7 @@ The bright light hurts my eyes.|pirakAcamAna veLiccam en kaNNai uRuttukiRatu~paL
 The army has new weapons.|rANuvattiTam putiya AyutaGkaL uLLana~rANuvattu kiTTa pudu Ayudam irukku|sainyaM daggara kotta AyudhAlu unnAyi|sainyada baLi hosa AyudhagaLive
 I feel pity for that dog.|anta nAyaip pArttAl pAvamAka irukkiRatu~anda nAyye pAttA pAvamA irukku|A kukkani cUstE jAli vEstuMdi|A nAyiyannu nODidare pApa anisuttade
 Miss Meena is our new teacher.|celvi mInA eGkaL putiya Aciriyar~mInA dAn eGga pudu TIccar|kumAri mInA mA kotta TIcar|kumAri mInA namma hosa TIcar
-He threatened the driver.|avan OTTunarai miraTTinAn~avan Draivare meraTTunAn|atanu Draivarni bediriMcADu|avanu cAlakanannu bedarisida
+He threatened the driver.|avan OTTuwarai miraTTinAn~avan Draivare meraTTunAn|atanu Draivarni bediriMcADu|avanu cAlakanannu bedarisida
 Dosa is my favourite food.|tOcai enakkup piTitta uNavu~tOse enakku piDicca sAppADu|dOsa nAku iSTamaina tiMDi|dOse nanna iSTada tiMDi
 Breathe slowly.|metuvAka mUccu viTu~meduvA mUccu viDu|nemmadigA Upiri tIsukO|nidhAnavAgi usirADu
 The baby is sucking its thumb.|kuzhantai viral cUppukiRatu~kozhande verale sUppudu|pApa vElu pIlustOMdi|magu beraLu hIruttide
@@ -124,7 +124,7 @@ Who made the arrangements for the function?|vizhA ERpATukaLai yAr ceytAr?~vizhA 
 I have good memories of school.|paLLiyaip paRRi nalla ninaivukaL enakku uNTu~skUl patti nalla nenappu enakku irukku|skUlu gurinci nAku manci jJApakAlu unnAyi|zAleya bagge nanage oLLeya nenapugaLive
 We walked in the moonlight.|nAGkaL nilavoLiyil naTantOm~nAGga nelA veLiccattula naDandOm|mEmu vennelalO naDicAmu|nAvu beLadiMgaLalli naDedevu
 Swallow the tablet with water.|mAttiraiyait taNNIruTan vizhuGku~mAttireye taNNiyODa muzhuGgu|mAtranu nILLatO miMgu|mAtreyannu nIrina jote nuMgu
-We eat a snack with evening tea.|mAlai tEnIruTan palakAram cAppiTukiROm~sAyaGgAla TIyODa palagAram sAppiDuROm|sAyaMtraM TItO cirutiMDi tiMTAmu|saMje TI jote tiMDi tinnuttEve
+We eat a snack with evening tea.|mAlai tEwIruTan palakAram cAppiTukiROm~sAyaGgAla TIyODa palagAram sAppiDuROm|sAyaMtraM TItO cirutiMDi tiMTAmu|saMje TI jote tiMDi tinnuttEve
 Balance is important in life.|vAzhkkaiyil camawilai mukkiyam~vAzhkkela samawele mukkiyam|jIvitaMlO saritUkaM mukhyaM|jIvanadalli samatOlana mukhya
 Do not go into the dark room.|iruTTAna aRaikkup pOkAtE~iruTTAna rUmukku pOgAde|cIkaTi gadilOki veLLaku|kattaleya kONege hOgabEDa
 She has great skill in music.|avaLukku icaiyil nalla tiRamai uNTu~avaLukku miyUsikla nalla teRame irukku|AmekU saMgItaMlO goppa pratibha uMdi|avaLige saMgItadalli doDDa pratibhe ide

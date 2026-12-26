@@ -190,7 +190,7 @@ aeroplane|vimAnam~pLEn|vimAnaM|vimAna
 ship|kappal|ODa|haDagu
 boat|paTaku~pOTTu|paDava|dONi
 wheel|cakkaram|cakraM|cakra
-driver|OTTunar~Draivar|Draivar|cAlaka
+driver|OTTuwar~Draivar|Draivar|cAlaka
 conductor|naTattunar~kaNDakTar|kaMDakTar|nirvAhaka
 passenger|payaNi|prayANikuDu|prayANika
 ticket|payaNaccITTu~TikkeT|TikeTTu|TikeT

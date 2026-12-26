@@ -17,7 +17,7 @@ What is the total amount?|motta aLavu evvaLavu?~mottam evLo?|mottaM eMta?|oTTu e
 Let go of my hand!|en kaiyai viTu!~en kaiye viDu!|nA cEyi vadulu!|nanna kai biDu!
 I use this knife every day.|nAn inta kattiyait tinamum payanpaTuttukiREn~nAn inda kattiye tenamum yUs paNREn|nEnu I kattini rOjU vADutAnu|nAnu I cAkuvannu dinavU upayOgisuttEne
 I need a cup of milk.|enakku oru kOppai pAl vENTum~enakku oru kap pAlu vENum|nAku oka kappu pAlu kAvAli|nanage ondu kap hAlu bEku
-Do you want some more tea?|innum atikam tEnIr vENTumA?~innum koncam TI vENumA?|iGkA konceM TI kAvAlA?|innU svalpa TI bEkA?
+Do you want some more tea?|innum atikam tEwIr vENTumA?~innum koncam TI vENumA?|iGkA konceM TI kAvAlA?|innU svalpa TI bEkA?
 The child fell behind the wall.|kuzhantai cuvarukkup pinnAl vizhuntatu~kozhande sevuttukku pinnADi vizhundudu|pApa gODa venaka paDindi|magu gODeya hinde bittu
 A small bird is sitting there.|oru cinna paRavai aGkE uTkArntirukkiRatu~oru cinna paRave aGge ukkAndirukku|akkaDa oka cinna pakSi kUrcundi|alli ondu saNNa hakki kUtide
 Put your things in the room.|uGkaL cAmAnkaLai aRaiyil vaiyuGkaL~uGga sAmAne rUmla veyyiGga|mI sAmAnu gadilO peTTaMDi|nimma sAmAnu kONeyalli iDi
@@ -56,7 +56,7 @@ Children fear the dark.|kuzhantaikaL iruTTukkup payappaTukiRArkaL~kozhandeGga ir
 The price of gold is high.|taGkattin vilai atikam~taGgattODa vele adigam|bangAraM dhara ekkuva|cinnada bele heccu
 Fruits such as mango are sweet.|mAmpazham pOnRa pazhaGkaL inippAnavai~mAmbazham mAdiri pazhaGgaL inippA irukkum|mAmiDi vaMTi paNDlu tiyyagA uMTAyi|mAvu muMtAda haNNugaLu sihiyAgive
 He did not give an answer.|avan patil collavillai~avan badil solale|atanu samAdhAnaM ivvalEdu|avanu uttara koDalilla
-Did you notice that?|nI atai kavanittAyA?~nI ade gavaniccIyA?|nuvvu adi gamaniMcAvA?|nInu adannu gamanisideyA?
+Did you notice that?|nI atai kavanittAyA?~nI ade gavanicciyA?|nuvvu adi gamaniMcAvA?|nInu adannu gamanisideyA?
 Education is everyone's right.|kalvi ellOruTaiya urimai~paDippu ellArODa urime|vidya andari hakku|zikSaNa ellara hakku
 Have a good journey!|uGkaL payaNam nanRAka iruka!~uGga payaNam nallA irukkaTTum!|mI prayANaM bAgA jaragAli!|nimma prayANa cennAgirali!
 The baby's skin is soft.|kuzhantaiyin tOl menmaiyAnatu~kozhandeyODa tOlu sAfTA irukku|pApa carmaM mettagA uMdi|maguvina carma mxduvAgide

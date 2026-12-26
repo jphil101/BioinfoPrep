@@ -5,7 +5,7 @@ I like to sing.|enakkup pATap piTikkum~enakku pADa piDikkum|nEnu pATalu iSTapaDa
 Do you understand now?|ippOtu purikiRatA?~ippO puriyudA?|ippuDu arthaM avutuMdA?|Iga arthavAguttidA?
 Flowers for my mother and sister.|en ammAvukkAkavum akkAvukkAkavum pUkkaL~en ammAvukkAgavum akkAvukkAgavum pU|mA amma, akka kOsaM puvvulu|nanna amma mattu akkanigAgi hUvugaLu
 Only this much, nothing more.|ivvaLavu tAn, vERu onRum illai~ivLo dAn, vERa oNNum ille|kEvalaM iMtE, iMkEmI lEdu|kEvala iSTE, bEre EnU illa
-Tea and coffee are available here.|iGkE tEnIrum kApiyum kiTaikkum~iGge TIyum kAppiyum keDaikkum|ikkaDa TI, kAphI dorukutAyi|illi TI hAgU kAphi siguttade
+Tea and coffee are available here.|iGkE tEwIrum kApiyum kiTaikkum~iGge TIyum kAppiyum keDaikkum|ikkaDa TI, kAphI dorukutAyi|illi TI hAgU kAphi siguttade
 The government opened a new school.|aracAGkam putiya paLLiyait tiRantatu~arasAGgam pudu skUl toRandudu|prabhutvaM kotta skUlu tericiMdi|sarkAra hosa skUl tereyitu
 This is the end of the road.|itu cAlaiyin iRuti~idu rODDODa kaDasi|idi rODDu civara|idu rasteya aMtya
 Leave the dog alone.|nAyait taniyAka viTu~nAyye taniyA viDu|kukkanu vadileyyi|nAyiyannu biTTubiDu
@@ -92,7 +92,7 @@ She has respect for her teacher.|avaLukku AciriyariTam mariyAtai uNTu~avaLukku T
 The project will finish next year.|tiTTam aTutta varuTam muTiyum~purAjekT aDutta varusam muDiyum|prAjekTu vaccE saMvatsaraM mugustuMdi|yOjane muMdina varSa mugiyuttade
 The boy jumped over the wall.|paiyan cuvarait tANTik kutittAn~payyan sevutte tANDi kudiccAn|abbAyi gODa mIda nuMci dUkADu|huDuga gODeya mEliMda jigida
 I will prepare dinner.|nAn iravu cAppATu tayAr ceykiREn~nAn rAttiri sAppADu tayAr paNREn|nEnu rAtri bhOjanaM tayAru cEstAnu|nAnu rAtri UTa tayArisuttEne
-The driver stopped the bus.|OTTunar pEruntai niRuttinAr~Draivar basse niRuttunAru|Draivar bassunu ApADu|cAlaka bassannu nillisida
+The driver stopped the bus.|OTTuwar pEruntai niRuttinAr~Draivar basse niRuttunAru|Draivar bassunu ApADu|cAlaka bassannu nillisida
 This is an ancient temple.|itu oru paNTaiya kOvil~idu oru pazhaya kOyil|idi prAcIna guDi|idu prAcIna dEvasthAna
 The view from the hill is a beautiful sight.|kunRiliruntu teriyum kATci azhakAnatu~kunnulerundu teriyuRa kATci azhagA irukku|koMDa nuMci kanipiMcE dxzyaM aMdaMgA uMTuMdi|beTTadiMda kANuva dxzya suMdaravAgide
 The brothers always fight.|cakOtararkaL eppOtum caNTai pOTukiRArkaL~aNNan tambi eppavum saNDe pODuRAGga|annadammulu eppuDU pOrADatAru|aNNa tammaMdiru yAvAgalU hOrADuttAre

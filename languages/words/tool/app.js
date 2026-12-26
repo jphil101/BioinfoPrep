@@ -13,7 +13,8 @@ let db=null,timer={};
 const local=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
 function save(part){local();if(!db)return;clearTimeout(timer[part]);timer[part]=setTimeout(async()=>{try{await db.doc('state/'+part).set(part==='log'?{log:st.log}:{k:st.k[part]})}catch{}},900)}
 async function connect(){try{const d=window.claude?.use&&await window.claude.use('db');if(!d)return;
-  for(const p of ['de','ta','te','kn','log']){const s=await d.doc('state/'+p).get();
+  for(const p of ['de','ta','te','kn','log']){const s=await d.doc('state/'+p).get();if(s.metadata?.fromCache)return; // no answer from the server: keep to this browser rather than overwrite
+    
     if(s.exists){const v=s.data();if(p==='log'){const seen=new Set(v.log.map(x=>x.id));st.log=[...v.log,...st.log.filter(x=>!seen.has(x.id))].sort((a,b)=>a.id-b.id)}else for(const[w,x]of Object.entries(v.k||{}))st.k[p][w]=Math.max(x,st.k[p][w]||0)}}
   db=d;local();head();if(view==='ear-test')show()}catch{}}
 // ---------- data

@@ -84,7 +84,7 @@ place={}  # guid -> {template ord: (deck id, position)}
 def add(dk,m,key,fields,tags,pos):
     g=genanki.guid_for('lang-2000-v1',LG,m.name,key);decks[dk].add_note(genanki.Note(m,fields,guid=g,tags=tags));place[g]=pos
 for i,l in enumerate(D.get('letters',[])):
-    add(90,LETTER,l['c'],[f'{i+1:03d} {l["c"]}',esc(l['c']),esc(l['s']),snd(l.get('a')),''.join(f'<span>{esc(x)}<small>{esc(y)}</small></span>' for x,y in l['tw']),l.get('w',''),esc(l.get('tip',''))],['letter',l['set']],{0:i*2,1:i*2+25})
+    add(90,LETTER,l['c'],[f'{i+1:03d} {l["c"]}',esc(l['c']),esc(l['s']),snd(l.get('a')),''.join(f'<span>{esc(x)}<small>{esc(y)}</small></span>' for x,y in l['tw']),l.get('w',''),esc(l.get('tip',''))],['letter',l['set'].replace(' ','-')],{0:i*2,1:i*2+25})
 KIND={'noun':'noun','verb':'verb'}
 for i,w in enumerate(P):
     b=i//B;j=i%B;base=1000+b*1000

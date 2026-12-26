@@ -48,7 +48,7 @@ for l in LG:
         for w in W:w.pop('rd',None);w.pop('st',None)
         json.dump({k:v for k,v in M.items() if v>=0},open(T/f'data/{l}_forms.json','w'),ensure_ascii=False,separators=(',',':'))
     for i,w in enumerate(W):w['c']=round(c[i]/tot,6)
-    d['cov']=round(sum(c.values())/tot,4);d['covn']={'kn':'a set of Kannada news sentences'}.get(l,'film and series subtitles')
+    d['cov']=round(sum(c.values())/tot,4);d['covn']={'kn':'a set of Kannada news and travel-guide sentences'}.get(l,'film and series subtitles')
     n=[];
     for w in W:
         n+=[w['a'],w.get('spa'),w.get('fa')]+[S[i]['a'] for i in w['s']]

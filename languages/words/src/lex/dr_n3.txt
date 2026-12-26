@@ -17,7 +17,7 @@ judge|nItipati|nyAyamUrti|nyAyAdhIza
 policeman|kAvalar~pOlIskArar|pOlIsu|polIs
 soldier|cippAy~rANuva vIrar|sainikuDu|sainika
 army|rANuvam|sainyaM|sainya
-driver (own words)|OTTunar~Draivar|Draivar|cAlaka
+driver (own words)|OTTuwar~Draivar|Draivar|cAlaka
 shopkeeper|kaTaikkArar~kaDekkArar|dukANadAruDu|aMgaDiyavanu
 merchant|viyApAri|vyApAri|vyApAri
 cook|camaiyalkArar~samaiyalkArar|vaMTavADu|aDugeyavanu

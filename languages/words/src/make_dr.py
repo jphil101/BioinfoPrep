@@ -268,7 +268,8 @@ def sentences_(l,M,W,END):
             for i,rx in SF:
                 if set(re.findall('[a-z]+',W[i]['g'].lower()))&E&{'with','in','at','from','to','by','for','since'} and any(rx.search(x) and len(x)>3 for x in re.findall(RX[l],t+' '+s.get('wr',''))):ids.add(i)
             if not ids:continue
-            s['lv']=max(ids);s['_']=ids;S.append(s);hit|=ids
+            names=len(re.findall(r'(?<=[a-z,] )(?!I\b)[A-Z]',en));odd=sum(k<0 for _,_,k in K)>names # a word outside the 2,000 makes a sentence hard; a name does not
+            s['lv']=len(W)-1 if odd else max(ids);s['_']=ids;S.append(s);hit|=ids
     return S,jobs,hit
 def spans(l,t,M,P=None):
     T=[(m.start(),m.end()) for m in re.finditer(RX[l],t)];K=[];ids=set();j=0

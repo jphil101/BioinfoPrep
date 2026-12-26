@@ -4,7 +4,7 @@ He is a good doctor.|avar oru nalla maruttuvar~avaru oru nalla DAkTar|atanu manc
 That boy is very tall.|anta paiyan mikavum uyaram~anda paiyan romba uyaram|A abbAyi cAlA poDugu|A huDuga tumba ettara
 He said that he will come tomorrow.|avar nALai varuvEn enRu connAr~avaru nALekki varEnnu sonnAru|atanu rEpu vastAnu ani ceppADu|avaru nALe baruttEne anta hELidaru
 I want to come, but there is no time.|enakku vara vENTum, AnAl wEram illai~enakku varaNum, AnA nEram ille|nAku rAvAlani uMdi, kAnI samayaM lEdu|nanage barabEku, Adare samaya illa
-Tea or coffee?|tEnIr allatu kApi?~TIyA kAppiyA?|TI lEdA kAphI?|TI athavA kAphi?
+Tea or coffee?|tEwIr allatu kApi?~TIyA kAppiyA?|TI lEdA kAphI?|TI athavA kAphi?
 Tell me about your life.|uGkaL vAzhkkaiyaip paRRi colluGkaL~uGga vAzhkkeye patti solluGga|mI jIvitaM gurinci ceppaMDi|nimma jIvanada bagge hELi
 Some people like this.|cila makkaLukku itu piTikkum~sila pErukku idu piDikkum|konni prajalaku idi iSTaM|kelavu janarige idu iSTa
 Where do you come from?|nIGkaL eGkiruntu varukiRIrkaL?~nIGga eGgerundu varIGga?|mIru ekkaDi nuNDi vastunnAru?|nIvu ellinda baruttIri?
@@ -46,7 +46,7 @@ There is a reason for that.|ataRku oru kAraNam irukkiRatu~adukku oru kAraNam iru
 Leave me!|ennai viTu!~enne viDu!|nannu vadulu!|nannannu biDu!
 Those are new shoes.|avai putiya kAlaNikaL~adu pudu sUs|avi kotta ceppulu|avu hosa cappaligaLu
 That woman is my teacher.|anta peN en Aciriyar~anda poNNu en TIccar|A strI nA TIcar|A heNNu nanna TIcar
-I drink tea every day.|nAn ovvoru nALum tEnIr kuTippEn~nAn ovvoru nALum TI kuDippEn|nEnu prati rOju TI tAgutAnu|nAnu pratiyondu dinavU TI kuDiyuttEne
+I drink tea every day.|nAn ovvoru nALum tEwIr kuTippEn~nAn ovvoru nALum TI kuDippEn|nEnu prati rOju TI tAgutAnu|nAnu pratiyondu dinavU TI kuDiyuttEne
 There are trees around the house.|vITTaic cuRRi maraGkaL irukkinRana~vITTe sutti maraGga irukku|illu cuTTU ceTlu unnAyi|maneya sutta maragaLu ive
 Do you have another colour?|vERu niRam irukkiRatA?~vERe kalar irukkA?|vErE raMgu uNdA?|bEre baNNa ideyA?
 This is better than that.|atai viTa itu nallatu~ade viDa idu nalladu|dAni kaNTE idi mancidi|adakkinta idu oLLeyadu
@@ -170,6 +170,6 @@ Plants grow fast in the rain.|mazhaiyil ceTikaL vEkamAka vaLarkinRana~mazhela se
 The president gave a speech.|talaivar urai nikazhttinAr~talaivaru pEsunAru|adhyakSuDu prasaMgincADu|adhyakSa bhASaNa mADidaru
 Their son is a doctor.|avarkaLuTaiya makan maruttuvar~avaGgaLODa magan DAkTar|vALLa koDuku DAkTaru|avara maga vaidya
 Other people do not know this.|maRRavarkaLukku itu teriyAtu~mattavaGgaLukku idu teriyAdu|itarulaku idi teliyadu|itararige idu gottilla
-When is your birthday?|uGkaL piRantanAL eppOtu?~uGga poRanda nAL eppO?|mI puTTina rOju eppuDu?|nimma huTTida habba yAvAga?
+When is your birthday?|uGkaL piRantawAL eppOtu?~uGga poRanda nAL eppO?|mI puTTina rOju eppuDu?|nimma huTTida habba yAvAga?
 Cross the road carefully.|cAlaiyaik kavanamAkak kaTaGkaL~rOTTe gavanamA kaDakkaNum|rODDu jAgrattagA dATaMDi|rasteyannu eccarikeyinda dATi
 Hold your breath.|mUccai aTakku~mUcce aDakku|Upiri bigapaTTu|usiru biginiDi
