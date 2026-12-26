@@ -27,7 +27,7 @@ Each deck has 2,000 words, sorted by how useful they are, in blocks of 100. Ever
 
 ## The tool
 
-Open the published page, or serve the folder yourself: `python3 -m http.server -d tool`, then go to `localhost:8000`.
+Open https://claude.ai/artifact/EJ7TThHv1fdMscdJ9P8h4j (private to its owner), or serve the folder yourself: `python3 -m http.server -d tool`, then go to `localhost:8000`.
 
 | Tab | What it does |
 |---|---|
@@ -58,7 +58,7 @@ The Kannada figure is low mostly because that text is formal. Everyday speech sh
 - **No native speaker has checked this.** The Indian word lists, meanings and sentences were written with AI help. I checked them against dictionaries and real text where possible, and corrected what I found.
 - I looked every word up in the real text I had (subtitles, news and assistant commands). 169 of the Tamil words, 283 of the Telugu and 341 of the Kannada did not turn up in the form shown. Many are ordinary verbs, such as Tamil *varu* (to come), that are listed in a dictionary form people rarely use on its own. Others I could not confirm this way.
 - Voices are computer voices. I checked every clip with speech recognition, recorded the weak ones again and kept the best take. About 325 of the 13,480 Indian-language clips still could not be confirmed, mostly one-syllable words and single letters. If a relative says a word differently, trust them.
-- Word order for the three Indian languages is a blend of real frequency counts and how common each meaning is across languages. Everyday words were moved up by hand, so ranks are approximate.
+- Word order for the three Indian languages is a blend of real frequency counts and how common each meaning is across languages. Everyday words were moved up by hand, so ranks are approximate. About 20 words in each of the three have no example sentence.
 - "You already know" notes come only from the sources below. A word without a note may still be related.
 - Library links came from web search and could not be opened from here. Some may have moved.
 
