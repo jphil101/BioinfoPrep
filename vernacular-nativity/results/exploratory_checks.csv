@@ -1,0 +1,6 @@
+check,term,estimate,ci_low,ci_high,p,n,scale
+"E1 residence time, introduced rows, species + language FE (LPM)",log_years,0.142525123372683,0.0381961540229859,0.2468540927223801,0.007785527649364576,2859,risk difference
+E2 H1 with current homelands (colonial ranges included),nat,0.2384353590510992,0.1913582148320532,0.2855125032701452,0.0,736758,risk difference
+E2 H7 with current homelands,nat_x_colonial,-0.21896070047797533,-0.28833039597581595,-0.14959100498013472,3.7712919453980476e-09,736758,risk difference
+"E4 all rows, status-varying species only: native vs absent",nat,0.2548054752012841,0.22579007817047886,0.28382087223208935,0.0,116768,risk difference
+"E4 all rows, status-varying species only: introduced vs absent",intro,0.11306979448628798,0.08230276674653167,0.1438368222260443,1.5289103316717956e-11,116768,risk difference
