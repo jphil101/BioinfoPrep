@@ -1,0 +1,27 @@
+code,language,fishbase_language,wikidata_code,states,wcvp_l3,family,role,notes
+ml,Malayalam,Malayalam,ml,KL;LD,IND;LDV,Dravidian,state,Kerala; Lakshadweep speaks Jeseri (a Malayalam dialect)
+ta,Tamil,Tamil,ta,TN;PY,IND,Dravidian,state,Tamil Nadu and Puducherry
+kn,Kannada,Kannada,kn,KA,IND,Dravidian,state,Karnataka
+te,Telugu,Telugu,te,AP;TG,IND,Dravidian,state,Andhra Pradesh and Telangana (one state until 2014)
+tcy,Tulu,,tcy,KA,IND,Dravidian,regional,Tulu Nadu is coastal Karnataka (plus Kasaragod in Kerala); state-level homeland is Karnataka
+mr,Marathi,Marathi,mr,MH,IND,Indo-Aryan,state,Maharashtra
+gom,Konkani,Konkani,gom,GA,IND,Indo-Aryan,state,Goa (Konkani is also spoken on the Karnataka and Maharashtra coasts)
+gu,Gujarati,Gujarati,gu,GJ;DH,IND,Indo-Aryan,state,Gujarat plus Dadra-Nagar-Haveli and Daman-Diu
+or,Odia,Oriya,or,OR,IND,Indo-Aryan,state,Odisha
+bn,Bengali,Bengali,bn,WB,IND;EHM,Indo-Aryan,state,West Bengal (Darjeeling district is WGSRPD East Himalaya); Bangladesh is outside the India design
+as,Assamese,Assamese,as,AS,ASS,Indo-Aryan,state,Assam
+mni,Meitei,Meitei,mni,MN,ASS,Tibeto-Burman,state,Manipur
+bpy,Bishnupriya Manipuri,,bpy,AS;TR;MN,ASS,Indo-Aryan,regional,Barak valley of Assam and Tripura; historically Manipur
+kha,Khasi,Khasi,,ML,ASS,Austroasiatic,state,Meghalaya (Khasi and Jaintia hills); no Wikidata label set
+lus,Mizo,,lus,MZ,ASS,Tibeto-Burman,state,Mizoram
+hi,Hindi,Hindi,hi,UP;MP;BR;RJ;HR;DL;CT;JH;CH,IND,Indo-Aryan,link,"Hindi belt; Himachal and Uttarakhand left out (Pahari languages); also India's link language, so its homeland is diffuse"
+ur,Urdu,Urdu,ur,UP;DL,IND,Indo-Aryan,link,Hindustani heartland (Delhi and western Uttar Pradesh); a link language
+pa,Punjabi,Punjabi,pa,PB;CH,IND,Indo-Aryan,state,Punjab and Chandigarh (Pakistani Punjab is outside the India design)
+ks,Kashmiri,Kashmiri,ks,JK,WHM,Indo-Aryan,state,Kashmir valley
+mai,Maithili,,mai,BR,IND,Indo-Aryan,regional,Mithila (north Bihar)
+awa,Awadhi,,awa,UP,IND,Indo-Aryan,regional,Awadh (central Uttar Pradesh)
+sat,Santali,,sat,JH;WB;OR,IND,Austroasiatic,regional,Santal Parganas and Chota Nagpur (Jharkhand) and the adjoining districts of West Bengal and Odisha
+ho,Ho,Ho,ho,JH,IND,Austroasiatic,regional,Kolhan (Jharkhand)
+ne,Nepali,Nepali,ne,SK,EHM,Indo-Aryan,outside,Homeland c. 1500 is Nepal; Nepali became Sikkim's majority language through later migration. Excluded from the primary India design; used only in a sensitivity analysis with homeland Sikkim
+sa,Sanskrit,,sa,,,Indo-Aryan,classical,No state homeland; excluded from the state design
+sd,Sindhi,Sindhi,sd,,,Indo-Aryan,outside,Homeland (Sindh) is in Pakistan; excluded
