@@ -31,7 +31,7 @@ Open https://claude.ai/artifact/EJ7TThHv1fdMscdJ9P8h4j (private to its owner), o
 
 | Tab | What it does |
 |---|---|
-| Words | Search, play and mark the 2,000 words. It shows how much ordinary speech your known words cover. |
+| Words | Search, play and mark the 2,000 words. It shows how much ordinary speech your known words cover, and saves or loads a progress backup. |
 | Listen | Sentences without text. Guess the meaning, rebuild the sentence word by word, or record yourself next to the voice. It can pick only sentences with at most one or two new words. |
 | Letters | Trace each sign, then a quiz by ear. For German this tab is Sounds: pairs such as *schon* and *schön*, in several voices. |
 | Check a video | Paste a transcript or open a subtitle file. It shows how many of the words you know and which ones to learn first. |
@@ -39,6 +39,8 @@ Open https://claude.ai/artifact/EJ7TThHv1fdMscdJ9P8h4j (private to its owner), o
 | Endings | The small endings that carry most of the grammar, written and spoken. |
 | Library | Beginner and native material, plus searches by topic in each language. |
 | Ear test | Mark the words you missed in a clip, and follow your score over time. |
+
+Progress is saved in the browser, and in the artifact's private store when the tool runs as the artifact. To move it to another device or to the LanguageLab website, open **Words**, then **Back up or move your progress**. `?l=ta` in the address opens the tool in that language (`de`, `ta`, `te`, `kn`).
 
 ## What the 2,000 words cover
 

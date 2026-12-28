@@ -33,6 +33,9 @@ async function clip(n){const k=lang+n;if(urls[k])return urls[k];const e=D[lang].
   packs[f]??=fetch(f).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()});packs[f].catch(()=>delete packs[f]);
   return urls[k]=URL.createObjectURL(new Blob([(await packs[f]).slice(e[1],e[1]+e[2])],{type:'audio/mpeg'}))}
 async function play(n,rate=1){const me=++playing;try{const u=await clip(n);if(me!==playing)return;au.src=u;au.preservesPitch=true;au.playbackRate=rate;await au.play();await new Promise(r=>{au.onended=au.onpause=r})}catch{note('That clip did not load. Check your connection and try again.')}return me===playing}
+let dnP;const dnl=()=>dnP??=(async()=>{try{return window.claude?.use?await window.claude.use('downloads'):null}catch{return null}})();
+async function saveFile(fn,data){if(window.claude?.use){const dn=await dnl();if(!dn)return note('Saving files is not available here.');return dn.save({filename:fn,data}).catch(()=>note('The file was not saved.'))}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/octet-stream'}));a.download=fn;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 let nt;function note(t){let e=$('#note');if(!e){e=document.createElement('p');e.id='note';e.setAttribute('role','status');e.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;margin:0 auto;max-width:520px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;z-index:9';document.body.append(e)}e.textContent=t;e.hidden=false;clearTimeout(nt);nt=setTimeout(()=>e.hidden=true,3500)}
 const pb=(n,c='')=>n?`<button class="play ${c}" data-play="${esc(n)}" aria-label="Play">${ICON}</button>`:'';
 document.addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(b)play(b.dataset.play,+(b.dataset.rate||ui.rate||1))});
@@ -44,7 +47,7 @@ function head(){const d=D[lang];document.body.dataset.lang=lang;$('#native').tex
   const n=d.words.length;$('#stat').innerHTML=`<b>${c[2].toLocaleString()} of ${n.toLocaleString()} words known</b><div class="bar"><i style="width:${c[2]/n*100}%"></i><i style="width:${c[1]/n*100}%"></i></div>${c[1]} more in learning.${d.cov&&c[2]?` The known ones make up about ${Math.round(cov*100)}% of ${d.covn}.`:''}`;
   $('#foot').innerHTML=esc(d.credit||'')}
 $('#langs').onclick=async e=>{const b=e.target.closest('[data-l]');if(b)go(b.dataset.l)};
-async function go(l){lang=st.lang=l;local();ui={rate:ui.rate};playing++;au.pause();if(view===(l==='de'?'letters':'sounds')){view='words';history.replaceState(null,'','#words')};head();if(!D[l])main.innerHTML='<p class="wait">Loading words…</p>';try{await load(l)}catch{main.innerHTML=`<h2>${LANG[l][0]} did not load</h2><p>Check your connection, then choose the language again.</p>`;return}if(lang===l){head();show()}}
+async function go(l){lang=st.lang=l;local();if(/[?&]l=/.test(location.search))history.replaceState(null,'','?l='+l+location.hash);ui={rate:ui.rate};playing++;au.pause();if(view===(l==='de'?'letters':'sounds')){view='words';history.replaceState(null,'','#words')};head();if(!D[l])main.innerHTML='<p class="wait">Loading words…</p>';try{await load(l)}catch{main.innerHTML=`<h2>${LANG[l][0]} did not load</h2><p>Check your connection, then choose the language again.</p>`;return}if(lang===l){head();show()}}
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);view=TABS.some(t=>t[0]===h)&&h!==(lang==='de'?'letters':'sounds')?h:'words';playing++;au.pause();head();if(D[lang])show()});
 const V={};async function show(){main.innerHTML='';await V[view]();}
 // ---------- word card
@@ -68,6 +71,7 @@ V.words=()=>{const d=D[lang];ui.q??='';ui.f??='all';ui.t??='all';ui.pg??=0;ui.se
   <select id="t" aria-label="Word type"><option value="all">Every type</option>${[...new Set(d.words.map(w=>w.p))].map(p=>`<option>${esc(p)}</option>`).join('')}</select>
   <button class="b" id="run">Play this page</button></div>
   <details class="row"><summary>Mark a whole range</summary><p></p><div class="row"><label>First <input type="number" id="upto" min="1" max="${d.words.length}" value="100" style="width:100px"></label><button class="b" id="markk">words are known</button><button class="b" id="markl">words are in learning</button></div></details>
+  <details class="row"><summary>Back up or move your progress</summary><p>Save the progress for all four languages to a file, then load it on another device or browser. Loading never lowers a mark: each word keeps the higher one, and ear tests are added.</p><div class="row"><button class="b" id="bk">Save a backup</button><button class="b" id="rsb">Load a backup</button><input type="file" id="rs" accept=".json,application/json" hidden></div></details>
   <ul class="list" id="ls"></ul><div class="row" style="margin-top:14px"><button class="b" id="pv">Earlier</button><span id="pn"></span><button class="b" id="nx">Next</button></div></section><aside id="cd"></aside></div>`;
   $('#f').value=ui.f;$('#t').value=ui.t;let L=[];
   const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -81,6 +85,14 @@ V.words=()=>{const d=D[lang];ui.q??='';ui.f??='all';ui.t??='all';ui.pg??=0;ui.se
   $('#pv').onclick=()=>{ui.pg--;pg=draw();$('h2').scrollIntoView()};$('#nx').onclick=()=>{ui.pg++;pg=draw();$('h2').scrollIntoView()};
   $('#ls').addEventListener('click',e=>{const b=e.target.closest('.t');if(b){pick(+b.dataset.w);play(d.words[+b.dataset.w].a);if(innerWidth<861)$('#cd').scrollIntoView({block:'start'})}});
   for(const[id,s]of[['#markk',2],['#markl',1]])$(id).onclick=()=>{const n=Math.min(d.words.length,Math.max(0,+$('#upto').value||0));for(const w of d.words.slice(0,n))if(s===2||!known(w))st.k[lang][w.id]=s;save(lang);head();pg=draw();note(`Marked the first ${n} words.`)};
+  $('#bk').onclick=()=>saveFile(`languagelab-progress-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify({app:'four-lab',v:1,saved:new Date().toISOString(),k:st.k,log:st.log,snd:st.snd}));
+  $('#rsb').onclick=()=>$('#rs').click();
+  $('#rs').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let o;try{o=JSON.parse(await f.text())}catch{}
+    if(o?.app!=='four-lab'||typeof o.k!=='object')return note('That file is not a lab backup.');let n=0;
+    for(const l of Object.keys(LANG))for(const[w,x]of Object.entries(o.k[l]||{}))if((x===1||x===2)&&x>(st.k[l][w]||0)){st.k[l][w]=x;n++}
+    const seen=new Set(st.log.map(x=>x.id)),add=(Array.isArray(o.log)?o.log:[]).filter(x=>x&&x.id!=null&&!seen.has(x.id));st.log=[...st.log,...add].sort((a,b)=>a.id-b.id);
+    for(const[k,v]of Object.entries(o.snd||{}))if(Array.isArray(v)&&v.length>(st.snd[k]||[]).length)st.snd[k]=v.slice(-200);
+    for(const l of Object.keys(LANG))save(l);save('log');head();pg=draw();note(`Backup loaded: ${n} word ${n===1?'mark':'marks'} raised, ${add.length} ear ${add.length===1?'test':'tests'} added.`)};
   let on=0;$('#run').onclick=async e=>{if(on){on=0;playing++;au.pause();e.target.textContent='Play this page';return}on=1;e.target.textContent='Stop';for(const w of pg){if(!on||!$('#run'))break;pick(w.i);if(!await play(w.a))break;await new Promise(r=>setTimeout(r,1300));if(on&&$('#run'))if(!await play(w.a))break;await new Promise(r=>setTimeout(r,900))}on=0;if($('#run'))$('#run').textContent='Play this page'}};
 // ---------- listen
 V.listen=()=>{const d=D[lang];ui.mode??='hear';ui.mx??='any';ui.rate??=1;ui.seen??=new Set();
@@ -135,7 +147,7 @@ V.check=()=>{const d=D[lang];main.innerHTML=`<h2>Will you follow this video?</h2
     const tsv=()=>todo.map(([i])=>{const w=d.words[i],s=w.s.length?d.sents[w.s[0]]:null;return[w.w+(w.r?` (${w.r})`:''),w.g+(s?`<br>${s.t}<br>${s.en}`:'')].map(x=>x.replace(/[\t\n]/g,' ')).join('\t')}).join('\n');
     $('#cp').onclick=async()=>{try{await navigator.clipboard.writeText('#separator:tab\n#html:true\n'+tsv());note('Copied. Save it as a .txt file and import it into Anki.')}catch{note('Copying was blocked by the browser.')}};
     $('#al').onclick=()=>{for(const[i]of todo)if(!known(d.words[i]))st.k[lang][d.words[i].id]=1;save(lang);head();run()};
-    (async()=>{try{const dn=window.claude?.use&&await window.claude.use('downloads');if(dn&&$('#dl')){$('#dl').hidden=false;$('#dl').onclick=()=>dn.save({filename:`${LANG[lang][0].toLowerCase()}-words.txt`,data:'#separator:tab\n#html:true\n'+tsv()}).catch(()=>{})}}catch{}})()};
+    (async()=>{const b=$('#dl');if(!b||window.claude?.use&&!await dnl())return;b.hidden=false;b.onclick=()=>saveFile(`${LANG[lang][0].toLowerCase()}-words.txt`,'#separator:tab\n#html:true\n'+tsv())})()};
   $('#go').onclick=run;$('#fl').onchange=async e=>{const f=e.target.files[0];if(f){$('#tx').value=await f.text();run()}};$('#eg').onclick=()=>{$('#tx').value=[...d.sents].sort(()=>Math.random()-.5).slice(0,14).map(s=>s.t).join(' ');run()};if(ui.tx)run()};
 // ---------- family
 V.family=async()=>{if(lang==='de'){const L=D.de.words.filter(w=>w.h);main.innerHTML=`<h2>${L.length} German words with an English relative</h2><p>These pairs come from the same older word. Often one sound changed the same way every time: t became z or ss (ten, zehn), p became f or pf (ship, Schiff), d became t (day, Tag), th became d (thing, Ding).</p><div class="row"><input type="search" id="q" placeholder="Search" aria-label="Search"></div><table class="stack"><thead><tr><th>German</th><th>English relative</th><th>Meaning</th></tr></thead><tbody id="tb"></tbody></table>`;
@@ -186,7 +198,7 @@ V['ear-test']=()=>{const L=st.log.filter(x=>x.l===lang);main.innerHTML=`<h2>How 
     s.onpointermove=s.onpointerdown=e=>{const q=e.clientX-s.getBoundingClientRect().left,i=L.reduce((b,_,j)=>Math.abs(x(j)-q)<Math.abs(x(b)-q)?j:b,0),r=L[i];cx.setAttribute('x1',x(i));cx.setAttribute('x2',x(i));cx.setAttribute('visibility','visible');tip.hidden=false;tip.innerHTML=`<b>${esc(r.p)}%</b> of ${esc(r.w)} words<br>${esc(r.n)}, ${esc(r.d)}`;tip.style.left=Math.min(Math.max(0,x(i)-70),Math.max(0,W-tip.offsetWidth))+'px'};
     s.onpointerleave=off}};
 // ---------- start
-const boot=d=>{const h=location.hash.slice(1);view=TABS.some(t=>t[0]===h)?h:'words';if(d&&d.ui)ui={...d.ui,seen:undefined};go(d?.lang||st.lang||'de');connect()};
+const boot=d=>{const h=location.hash.slice(1);view=TABS.some(t=>t[0]===h)?h:'words';if(d&&d.ui)ui={...d.ui,seen:undefined};const q=new URLSearchParams(location.search).get('l');go(LANG[q]?q:d?.lang||st.lang||'de');connect()};
 window.claude?.hot?.snapshot?.(()=>({lang,ui:{...ui,seen:undefined}}));
 if(window.claude?.hot?.ready)window.claude.hot.ready(boot);else boot(null);
 }
