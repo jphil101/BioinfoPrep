@@ -6,6 +6,9 @@ from readings import norm,latin,deva,mlym
 from dr_forms import ta_forms,te_forms,kn_forms
 import letters as LT
 from malml import modern,FIX
+from dr_glossfix import FIX as GFIX
+from dr_hookfix import HOOK,HEAD,MLW,MLW_HEAD,HI
+import unicodedata
 H=Path(__file__).resolve().parent;D=H.parent/'data';JOBS=Path(sys.argv[1]) if len(sys.argv)>1 else None
 NAME=dict(ta='Tamil',te='Telugu',kn='Kannada',ml='Malayalam');CONV=dict(ta=tamil,te=telugu,kn=kannada);COL=dict(ta=0,te=1,kn=2)
 LISTS=json.load(open(D/'dr_lists.json'));HK=json.load(open(D/'dr_hooks.json'))
@@ -165,7 +168,7 @@ def build(l):
     out=[];jobs=[];seen=collections.Counter()
     for i,e in enumerate(LISTS[l]):
         c,sp=split(l,e['src']);w=CONV[l](c);pos=e['pos'];x=e['src']
-        o={'w':w,'g':'; '.join(dict.fromkeys(e['g']+SENSE[l].get(c,[]))),'p':pos}
+        o={'w':w,'g':GFIX[l].get(w+'|'+pos) or GFIX[l].get(w) or '; '.join(dict.fromkeys(e['g']+SENSE[l].get(c,[]))),'p':pos}
         k=w+'|'+pos;seen[k]+=1;o['id']=k if seen[k]==1 else k+str(seen[k])
         r,dv,ml=rom(c,l,l=='ta');o.update(r=r,dv=dv,ml=ml)
         F=[]
@@ -186,11 +189,18 @@ def build(l):
             hh=HK[l].get(oldhead(l,x)+'|'+g)
             if hh and set(hh)&{'ml','mlw','hi'}:break
         if hh:
-            f,src=hh.get('ml',('',''));f=FIX.get(f,f)
+            f,src=hh.get('ml',('',''));f=unicodedata.normalize('NFC',FIX.get(f,f));hk=f+'|'+src[5:]
+            if hk in HOOK and HOOK[hk] is None:f=''   # reviewed: not a word in use today
             if f=='tūṅṅuka' and 'sleep' in o['g']:h.append(['ml',modern(f)+' '+f,src+', but there it means to hang'])
-            elif f and f not in DROP|({'mana'} if l=='ta' else set()):h.append(['ml',modern(f,pos=='verb')+' '+f,src])
-            elif 'mlw' in hh:h.append(['ml',re.sub('ല്\u200d','ൽ',re.sub('ന്\u200d','ൻ',re.sub('ര്\u200d','ർ',re.sub('ള്\u200d','ൾ',re.sub('ണ്\u200d','ൺ',hh['mlw']))))),'IndoWordNet'])
-            if 'hi' in hh and hh['hi'] not in('कोट','कड़कड़'):h.append(['hi',hh['hi'],'IndoWordNet'])
+            elif f and f not in DROP|({'mana'} if l=='ta' else set()):
+                f2,scr,nt=(HOOK[hk]+('',))[:3] if hk in HOOK else (f,modern(f,pos=='verb'),'')
+                nt=HEAD.get((l,w),nt);h.append(['ml',scr+' '+f2,src+(f', but there it means {nt}' if nt else '')])
+            elif 'mlw' in hh:
+                mw=re.sub('ല്\u200d','ൽ',re.sub('ന്\u200d','ൻ',re.sub('ര്\u200d','ർ',re.sub('ള്\u200d','ൾ',re.sub('ണ്\u200d','ൺ',hh['mlw'])))))
+                mw=MLW_HEAD[(l,w)] if (l,w) in MLW_HEAD else MLW.get(mw,mw)
+                if mw:mw,nt=(mw,'') if isinstance(mw,str) else mw;h.append(['ml',mw,'IndoWordNet'+(f', but there it means {nt}' if nt else '')])
+            hi=HI.get(hh.get('hi'),hh.get('hi'))
+            if hi and hi not in('कोट','कड़कड़'):h.append(['hi',hi,'IndoWordNet'])
         if h:o['h']=h
         p=R.get((oldhead(l,x),e['g'][0]))
         if p:

@@ -38,13 +38,18 @@ def forms(w,p):
     if k=='möchten':F|={'möchte','möchtest','möchtet','möchten'}
     return {x for x in F if x}
 FM=[forms(w,p) for w,g,p in LST]
+PAIR=collections.defaultdict(set)   # token position -> ids matched as a two-word unit (filled by match)
+LOOSE=collections.defaultdict(set)  # separable verb whose particle is not at the clause end: counts only if the translation agrees
 def toks(s):return re.findall(r"[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*",s)
 IDX=collections.defaultdict(set)
 for i,F in enumerate(FM):
     for f in F:IDX[f].add(i)
 def match(s):
     """returns {token position: [list ids]} for a sentence"""
-    T=toks(s);out=collections.defaultdict(set)
+    T=toks(s);out=collections.defaultdict(set);PAIR.clear();LOOSE.clear()
+    pos,cur=[],0
+    for t in T:i=s.index(t,cur);pos.append(i);cur=i+len(t)
+    start=[j==0 or s[:pos[j]].rstrip()[-1:] in '.!?:"„“»–—-' for j in range(len(T))]
     for j,t in enumerate(T):
         for c in {t,t[0].lower()+t[1:]} if j==0 or True else {t}:
             for i in IDX.get(c,()):
@@ -52,6 +57,7 @@ def match(s):
                 if noun and not t[0].isupper():continue
                 if not noun and t[0].isupper() and j>0 and p in('verb','adjective') and t not in FM[i]:continue
                 if key(w)[0].isupper() and not t[0].isupper():continue
+                if not noun and t[0].isupper() and not start[j] and key(w)[0].islower() and t not in FM[i]:continue
                 out[j].add(i)
     low=[t.lower() for t in T]
     for f,ids in IDX.items():
@@ -60,9 +66,14 @@ def match(s):
             fw=f.lower().split()
             for i in ids:
                 if LST[i][2]=='verb' and len(fw)==2:
-                    if fw[0] in low and fw[1] in low[low.index(fw[0])+1:]:out[low.index(fw[0])].add(i);out[len(low)-1-low[::-1].index(fw[1])].add(i)
-                elif ' '.join(fw) in ' '.join(low):
-                    k=' '.join(low).split(' '.join(fw))[0].count(' ');[out[k+q].add(i) for q in range(len(fw))]
+                    if fw[0] in low and fw[1] in low[low.index(fw[0])+1:]:
+                        x,y=low.index(fw[0]),len(low)-1-low[::-1].index(fw[1])
+                        rest=s[pos[y]+len(T[y]):].lstrip()
+                        out[x].add(i);out[y].add(i)
+                        if rest[:1] in ('','.',',','!','?',';','–') or (y+1<len(low) and low[y+1] in ('und','aber','oder','weil','dass','wenn','als','denn')):PAIR[x].add(i);PAIR[y].add(i)
+                        else:LOOSE[x].add(i);LOOSE[y].add(i)
+                elif ' '+' '.join(fw)+' ' in ' '+' '.join(low)+' ':
+                    k=(' '+' '.join(low)+' ').split(' '+' '.join(fw)+' ')[0].count(' ');[(out[k+q].add(i),PAIR[k+q].add(i)) for q in range(len(fw))]
     return T,out
 def load():return [l.rstrip('\n').split('|') for f in sorted(glob.glob('/home/user/BioinfoPrep/languages/words/src/sent/de?.txt')) for l in open(f) if '|' in l]
 if __name__=='__main__':

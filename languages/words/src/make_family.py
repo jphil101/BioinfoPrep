@@ -4,6 +4,8 @@ from pathlib import Path
 from make_dr import rows,oldhead,split,CONV,rom,HK,COL,DROP,LISTS
 D=Path(__file__).resolve().parent.parent
 from malml import modern,FIX
+from dr_hookfix import HOOK,MLW,MLW_HEAD
+import unicodedata
 rank={}
 for l in COL:
     for i,e in enumerate(LISTS[l]):rank.setdefault((l,e['w']),i)
@@ -15,14 +17,19 @@ for pos,p in rows():
         if x=='-':r.append(None);continue
         c,sp=split(l,x);w=CONV[l](c);k=oldhead(l,x);r.append([w,rom(c,l,l=='ta')[0]]+([CONV[l](sp)] if sp and CONV[l](sp)!=w else []));h=HK[l].get(k+'|'+p[0]) or {}
         if 'dedr' in h:ds[l]=h['dedr']
-        if 'ml' in h and (h['ml'][0] not in DROP or h['ml'][0]=='ammāyi') and (not ml or l=='ta'):ml=h['ml']
-        elif 'mlw' in h and not ml:ml=[re.sub('([ലനരളണ])്\u200d',lambda m:dict(zip('ലനരളണ','ൽൻർൾൺ'))[m[1]],h['mlw']),'IndoWordNet']
+        if 'ml' in h and (h['ml'][0] not in DROP or h['ml'][0]=='ammāyi') and (not ml or l=='ta'):
+            f=unicodedata.normalize('NFC',FIX.get(h['ml'][0],h['ml'][0]));hk=f+'|'+h['ml'][1][5:]
+            if hk not in HOOK:ml=[modern(f,pos=='verb'),f+', '+h['ml'][1]]
+            elif HOOK[hk]:f2,scr,nt=(HOOK[hk]+('',))[:3];ml=[scr,f2+', '+h['ml'][1]+(f', but there it means {nt}' if nt else '')]
+        elif 'mlw' in h and not ml:
+            m=MLW.get(*(lambda x:(x,x))(re.sub('([ലനരളണ])്\u200d',lambda m:dict(zip('ലനരളണ','ൽൻർൾൺ'))[m[1]],h['mlw'])))
+            m=MLW_HEAD[(l,w)] if (l,w) in MLW_HEAD else m
+            if m:ml=[m,'IndoWordNet'] if isinstance(m,str) else [m[0],'IndoWordNet, but there it means '+m[1]]
         ranks.append(rank.get((l,w),2500))
     if sum(x is not None for x in r[1:])<2:continue
     k=tuple(json.dumps(x) for x in r[1:])
     if k in seen:continue
     seen.add(k)
-    if ml and ml[1].startswith('DEDR'):f=FIX.get(ml[0],ml[0]);ml=[modern(f,pos=='verb'),f+', '+ml[1]]
     v=list(ds.values());same=[l for l,d in ds.items() if v.count(d)>1]
     r+=[ml,''.join(l+' ' for l in same).strip()];R.append((sum(ranks)/len(ranks),r))
 R.sort(key=lambda t:t[0]);R=[r for _,r in R if _<2400]

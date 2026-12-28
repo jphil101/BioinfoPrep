@@ -36,7 +36,7 @@ LV=dict(a='a',A='ā',i='i',I='ī',u='u',U='ū',e='e',E='ē',o='o',O='ō',x='ṛ'
 LC=dict(G='ng',c='ch',J='ñ',T='ṭ',D='ḍ',N='ṇ',Z='ḻ',L='ḷ',R='ṟ',z='sh',S='ṣ',M='m',H='ḥ',q='ḵ',f='f')
 def latin(s):
     s=re.sub('Tt','tt',s);o=''
-    s=re.sub('G(?=[kg])','n',s);s=re.sub('J(?=[cj])','n',s);s=re.sub('M(?=[kgcjtdTDnszShlvyr])','n',s);s=re.sub('M(?=[TD])','N',s)
+    s=re.sub('G(?=[kg])','n',s);s=re.sub('J(?=[cj])','n',s);s=re.sub('M(?=[TD])','N',s);s=re.sub('M(?=[kgcjtdn])','n',s)   # before p, b, m, y, r, l, v, s, h it stays m: గ్రామంలో grāmamlō, ಸಿಂಹ simha
     i=0
     while i<len(s):
         c=s[i]

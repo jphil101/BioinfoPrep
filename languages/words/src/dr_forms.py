@@ -9,7 +9,7 @@ IRR_TA = {  # everyday spoken I-do, I-did, I-will, please-do
  'nil':('nikkiREn','ninnEn','nippEn','nilluGga'),'kEL':('kEkkiREn','kETTEn','kEppEn','kELuGga'),'vil':('vikkiREn','vittEn','vippEn','villuGga'),
  'kAN':('kANREn','kaNDEn','kANbEn','kANuGga'),'uTkAr':('ukkArREn','ukkAndEn','ukkAruvEn','ukkAruGga'),'cA':('sAgaREn','settEn','sAvEn',''),
  'cAppiTu':('sAppiDREn','sAppiTTEn','sAppiDuvEn','sAppiDuGga'),'pOTu':('pODREn','pOTTEn','pODuvEn','pODuGga'),'viTu':('viDREn','viTTEn','viDuvEn','viDuGga'),
- 'toTu':('toDREn','toTTEn','toDuvEn','toDuGga'),'Aku':('AgREn','AnEn','AvEn',''),'kUppiTu':('kUppiDREn','kUppiTTEn','kUppiDuvEn','kUppiDuGga'),
+ 'toTu':('toDREn','toTTEn','toDuvEn','toDuGga'),'Aku':('AguREn','AnEn','AvEn',''),'kUppiTu':('kUppiDREn','kUppiTTEn','kUppiDuvEn','kUppiDuGga'),
  'ezhuntiru':('ezhundirikkiREn','ezhundEn','ezhundirippEn','ezhundiriGga'),'eTu':('eDukkiREn','eDuttEn','eDuppEn','eDuGga'),'koTu':('kuDukkiREn','kuDuttEn','kuDuppEn','kuDuGga'),
  'tA':('tarEn','tandEn','taruvEn','tAGga'),'aZu':('azhudREn','azhudEn','azhuvEn','azhuGga'),'pAr':('pAkkiREn','pAttEn','pAppEn','pAruGga'),'vai':('vekkiREn','veccEn','veppEn','veyyiGga')}
 def _last(root):
@@ -69,9 +69,9 @@ def ta_forms(x):
         S=['kkiREn','kkiTTEn','kkuvEn','kkOGga'];q=spoken(j.strip());q=re.sub('k$','',q);q=re.sub('NTu$','NDu',q)
         return W,[q+x for x in S],False
     else:
-        sb=spoken(b);base=re.sub('X$','',spoken(b+'X'))
+        sb=spoken(b);base=re.sub('X$','',spoken(b+'X'))   # the u of -uREn drops only after a single D (ODREn); nambuREn, udavuREn keep it
         cut=base[:-1] if base[-1]=='u' and len(re.findall('[aiueoAIUEO]',base))>1 else base
-        S=[base+'kkiREn' if s else (cut+'REn' if cut[-1] not in 'gkcTtpR' and not re.search('(.)\\1$',cut) else base+'REn'),spoken(pb+'En',True) if not inpast else base[:-1]+'unEn',base+('ppEn' if s else 'vEn'),(base+'Gga' if b[-1]=='a' else spoken(imp).replace('GkaL','Gga').replace('GgaL','Gga'))]
+        S=[base+'kkiREn' if s else (cut+'REn' if re.search('[aiueoAIUEO]D$',cut) else base+'REn'),spoken(pb+'En',True) if not inpast else base[:-1]+'unEn',base+('ppEn' if s else 'vEn'),(base+'Gga' if b[-1]=='a' else spoken(imp).replace('GkaL','Gga').replace('GgaL','Gga'))]
     if not imp:S[3]=''
     J=(' '.join(spoken(t) for t in j.split())+' ') if j else ''
     J=re.sub('[kptc] $',' ',J)

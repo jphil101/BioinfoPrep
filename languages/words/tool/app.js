@@ -45,7 +45,7 @@ function head(){const d=D[lang];document.body.dataset.lang=lang;$('#native').tex
   $('#foot').innerHTML=esc(d.credit||'')}
 $('#langs').onclick=async e=>{const b=e.target.closest('[data-l]');if(b)go(b.dataset.l)};
 async function go(l){lang=st.lang=l;local();ui={rate:ui.rate};playing++;au.pause();if(view===(l==='de'?'letters':'sounds')){view='words';history.replaceState(null,'','#words')};head();if(!D[l])main.innerHTML='<p class="wait">Loading words…</p>';try{await load(l)}catch{main.innerHTML=`<h2>${LANG[l][0]} did not load</h2><p>Check your connection, then choose the language again.</p>`;return}if(lang===l){head();show()}}
-addEventListener('hashchange',()=>{const h=location.hash.slice(1);view=TABS.some(t=>t[0]===h)?h:'words';playing++;au.pause();head();if(D[lang])show()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);view=TABS.some(t=>t[0]===h)&&h!==(lang==='de'?'letters':'sounds')?h:'words';playing++;au.pause();head();if(D[lang])show()});
 const V={};async function show(){main.innerHTML='';await V[view]();}
 // ---------- word card
 const G={der:'m',die:'f',das:'n'},hw=w=>{const a=w.w.split(' ')[0];return lang==='de'&&w.p==='noun'&&G[a]?`<span class="${G[a]}">${esc(w.w)}</span>`:esc(w.w)};

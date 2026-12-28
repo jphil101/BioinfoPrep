@@ -208,7 +208,7 @@ score, point|puLLi|pAyiMTu|aMka
 net|valai|vala|bale
 fishing, hunting|vETTai|vETa|bETe
 camp|mukAm|zibiraM|zibira
-machine part, spare|utiripAkam|vibhAgaM|biDibhAga
+machine part, spare|utiripAkam|viDibhAgaM|biDibhAga
 engine|iJcin~iJjin|iMjan|iMjin
 brake|pirEk|brEku|brEk
 tyre|Tayar|Tairu|Tairu

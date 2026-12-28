@@ -248,7 +248,7 @@ hunger|paci~pasi|Akali|hasivu
 thirst|tAkam|dAhaM|bAyArike
 plate|taTTu|paLLeM|taTTe
 glass, tumbler|TamLar|gAju glAsu|lOTa
-cup|kOppai~kap|kappu|kappu
+cup|kOppai~kap|kappu|kap
 spoon|karaNTi~karaNDi|ceMcA|camaca
 knife|katti|katti|cAku
 pot|pAnai~pAne|kuNDa|maDike

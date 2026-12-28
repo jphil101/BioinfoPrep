@@ -222,7 +222,7 @@ world cup|ulakak kOppai|prapaMca kappu|vizvakap
 team|aNi|jaTTu|taMDa
 competition, match|pOTTi|pOTI|spardhe
 exam hall|tErvu aRai|parIkSa gadi|parIkSe koThaDi
-hall|kUTam~hAl|hAlu|hAlu
+hall|kUTam~hAl|hAlu|hAl
 terrace, roof|moTTai mATi~moTTe mADi|mEDa|mahaDi
 upstairs|mATi~mADi|mEDa|mahaDi
 neighbouring house|pakkattu vITu~pakkattu vIDu|pakka illu|pakkada mane

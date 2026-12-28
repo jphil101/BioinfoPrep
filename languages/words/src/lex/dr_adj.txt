@@ -34,7 +34,7 @@ dirty|azhukkAna|murikigA|koLaku
 beautiful|azhakAna~azhagAna|andamaina|sundara
 handsome, lovely|azhakAna~azhagAna|andamaina|candada
 ugly|acikkamAna~asiGgamAna|andavikAramaina|kurUpi
-easy|eLitAna~Isiyana|sulabhamaina|sulabha
+easy|eLitAna|sulabhamaina|sulabha
 easy (casual)|IciyAna~IsiyAna|tElikaina|sulabha
 difficult|kaSTamAna|kaSTamaina|kaSTa
 hard (not soft)|kaTinamAna~kaDinamAna|gaTTi|gaTTi
@@ -123,7 +123,7 @@ alive|uyiruLLa|bratikunna|jIvanta
 dead|iRanta~settuppOna|canipOyina|satta
 married|kalyANamAna|peLLaina|maduveyAda
 pregnant|karppiNi|garbhavati|garbhiNi
-busy|piciyAna~bisiyAna|bijI|bisi
+busy|piciyAna~bisiyAna|bijI|biji
 ready|tayAr|siddhaM|siddha
 lucky|atirSTamuLLa~adirSTamuLLa|adxSTavantamaina|adxSTavaMta
 main, chief|mukkiya|mukhya|mukhya
