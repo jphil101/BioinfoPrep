@@ -12,7 +12,7 @@ Written December 2026, as the working method for the languages that come next.
 |---|---|---|
 | Learn common words on purpose, early | **Supported** | Input alone teaches words slowly. Across 24 studies, learners picked up only 9–18% of the target words from meaning-focused input [1]. Flashcard-style study gives larger gains [2], and words learned from cards do become fast, usable knowledge [3]. |
 | About 2,000 is the right number | **Roughly, for English** | 2,000–3,000 word *families* give about 95% coverage of informal speech [4]. Most TV needs about 3,000 [5]. The number does not carry over to every language (see below). |
-| Then get lots of input you can follow | **Supported** | Input's central role is the part of Krashen's theory that has held up best [6]. Learners in 34 studies who read extensively did better than those who did not (d ≈ 0.46) [7]. |
+| Then get lots of input you can follow | **Supported** | Input's central role is the part of Krashen's theory that has held up best [6]. Across 34 studies, learners who read extensively beat comparison groups (d ≈ 0.46), though a reanalysis found selection bias inflates such estimates [7]. |
 | *Just* input, with no speaking or grammar | **Not supported** | French-immersion pupils with 6–7 years of input still made many grammar errors [8]. Speaking and writing practice beats comprehension practice for later productive skill [9]. Conversation with feedback has a large effect [10]. Instruction that explains a rule beats instruction that leaves it implicit [11]. |
 
 I also looked for independent results from input-only programmes such as Dreaming Spanish. I found only the programmes' own claims.
@@ -22,9 +22,9 @@ I also looked for independent results from input-only programmes such as Dreamin
 It takes less vocabulary than the usual 95% advice suggests.
 
 - Second-language listeners who knew **90%** of the words in short, informal stories scored 73% on comprehension. At 95% they scored 77%, and at 98%, 82% [4]. Scores at 90% varied a lot from person to person.
-- For TV, a 2024 study put *minimal* adequate comprehension at **80%** word coverage and *optimal* at 95% [12]. Pictures help.
+- For TV, a 2024 study put *minimal* adequate comprehension at **80%** word coverage and *optimal* at 95% [12].
 
-So aim to know 80–90% of the running words, then go on towards 95%. Those tests used clear recordings, and real conversation is faster and messier.
+So aim to know 80–90% of the running words, then go on towards 95%. Those tests used short, clear recordings that listeners could hear more than once. Real conversation is faster and messier.
 
 Vocabulary is not everything, though. Across more than 100 studies it explained roughly a third to under half of the differences in listening skill [13]. You also have to hear known words at full speed, which takes listening practice.
 
@@ -40,6 +40,7 @@ I measured how much running text the most common word *forms* cover, using the `
 | English | 69% | 76% | 85% | 90% |
 | Spanish | 69% | 75% | 83% | 88% |
 | Indonesian | 66% | 75% | 84% | 89% |
+| German | 66% | 72% | 79% | 84% |
 | Bengali | 57% | 67% | 79% | 87% |
 | Turkish | 46% | 54% | 64% | 72% |
 | Tamil | 40% | 49% | 61% | 70% |
@@ -89,7 +90,7 @@ If listening lags behind the words you know, add replayed listening, not more ca
 - The US Foreign Service Institute gives Hindi and Tamil about 1,012 class hours, but that is for professional fluency, far above this goal [21].
 - **My estimate is 300–600 hours**, or about 10 to 20 months at an hour a day. Expect less for languages close to ones you know, more for distant ones.
 
-Your starting points help. Hindi gives you a big head start on Urdu, Punjabi, Gujarati and Marathi. Malayalam gives you one on Tamil, and some on Kannada.
+Your starting points help. Hindi gives you a big head start on Urdu, Punjabi, Gujarati and Marathi. Malayalam gives you one on Tamil, and some on Kannada and Telugu.
 
 ## For Malayalam
 
@@ -115,21 +116,21 @@ You already have what takes everyone else hundreds of hours: the sounds, the wor
 1. Webb, Uchihara & Yanagisawa 2023, *Language Teaching*. 24 studies, 2,771 learners. [doi:10.1017/S0261444822000507](https://doi.org/10.1017/S0261444822000507)
 2. Webb, Yanagisawa & Uchihara 2020, *Modern Language Journal*. 22 studies. [doi:10.1111/modl.12671](https://doi.org/10.1111/modl.12671)
 3. Elgort 2011, *Language Learning*. [doi:10.1111/j.1467-9922.2010.00613.x](https://doi.org/10.1111/j.1467-9922.2010.00613.x)
-4. van Zeeland & Schmitt 2013, *Applied Linguistics*. [doi:10.1093/applin/ams074](https://doi.org/10.1093/applin/ams074)
+4. van Zeeland & Schmitt 2013, *Applied Linguistics*. 40 second-language listeners; mean scores 7.35, 7.65 and 8.22 out of 10. [doi:10.1093/applin/ams074](https://doi.org/10.1093/applin/ams074)
 5. Webb & Rodgers 2009, *Language Learning*. 88 programmes; 3,000 families plus names cover 95.45%. [doi:10.1111/j.1467-9922.2009.00509.x](https://doi.org/10.1111/j.1467-9922.2009.00509.x)
 6. Lichtman & VanPatten 2021, *Foreign Language Annals*. [doi:10.1111/flan.12552](https://doi.org/10.1111/flan.12552)
-7. Nakanishi 2015, *TESOL Quarterly*. A later correction for bias lowered such estimates: Hamada 2020, [PMC7188915](https://pmc.ncbi.nlm.nih.gov/articles/PMC7188915/)
+7. Nakanishi 2015, *TESOL Quarterly*. 34 studies, 3,942 learners. A later correction for bias lowered such estimates: Hamada 2020, [PMC7188915](https://pmc.ncbi.nlm.nih.gov/articles/PMC7188915/)
 8. Swain's research on Canadian French immersion, the basis of the output hypothesis (read in secondary summaries).
 9. Shintani, Li & Ellis 2013, *Language Learning*. Both kinds had large effects; production was ahead on delayed productive tests. [doi:10.1111/lang.12001](https://doi.org/10.1111/lang.12001)
 10. Mackey & Goo 2007, 28 interaction studies (figures read in secondary summaries).
 11. Norris & Ortega 2000 (explicit d = 1.13, implicit 0.54) and Goo et al. 2015 (1.29 and 0.77).
 12. Durbahn, Rodgers, Macis & Peters 2024, *Studies in Second Language Acquisition*. [Article](https://www.cambridge.org/core/product/DFCA6605076705D5762C98F286D16B27)
-13. Zhang & Zhang, meta-analysis of vocabulary and comprehension, *Language Teaching Research*. Corrected r = .56–.67 for listening.
+13. Zhang & Zhang 2020, *Language Teaching Research*. Over 100 studies; corrected r = .56–.67, about 31–45% of the variance. [doi:10.1177/1362168820913998](https://doi.org/10.1177/1362168820913998)
 14. Uchihara, Karas & Thomson, meta-analysis of high-variability phonetic training. 79 perception studies; a companion study found a smaller gain in pronunciation. [Article](https://resolve.cambridge.org/core/journals/studies-in-second-language-acquisition/article/high-variability-phonetic-training-hvpt-a-metaanalysis-of-l2-perceptual-training-studies/6ABB8C1F32D88D53EA8D05A4565E76F6/core-reader)
 15. Wiley & Rapp 2021, *Psychological Science*. 42 adults. [doi:10.1177/0956797621993111](https://doi.org/10.1177/0956797621993111)
-16. Kim & Webb 2022, *Language Learning* 72(1). 3,411 learners. In medical education, trials indexed in PubMed agree: Maye & Hurley 2026, [doi:10.1111/tct.70353](https://doi.org/10.1111/tct.70353); Price et al. 2025, [doi:10.1097/ACM.0000000000005856](https://doi.org/10.1097/ACM.0000000000005856)
+16. Kim & Webb 2022, *Language Learning* 72(1). 3,411 learners. Medical education agrees (via PubMed): a meta-analysis of 14 studies, effect 0.78, Maye & Hurley 2026, [doi:10.1111/tct.70353](https://doi.org/10.1111/tct.70353); a randomised trial with 26,258 physicians, d = 0.62, Price et al. 2025, [doi:10.1097/ACM.0000000000005856](https://doi.org/10.1097/ACM.0000000000005856)
 17. Uchihara, Webb & Yanagisawa 2019, *Language Learning*. Repetition and learning, r = .34. [doi:10.1111/lang.12343](https://doi.org/10.1111/lang.12343)
-18. Captioned and subtitled video meta-analysis, *Systems* 10(5), 133. [Article](https://www.mdpi.com/2079-8954/10/5/133/htm)
-19. Pujadas & Muñoz 2019, *Language Learning Journal*. 106 pupils, 24 episodes. [Record](https://diposit.ub.edu/dspace/handle/2445/165019)
+18. Reynolds, Cui, Kao & Thomas 2022, *Systems* 10(5), 133. 34 studies. [doi:10.3390/systems10050133](https://doi.org/10.3390/systems10050133)
+19. Pujadas & Muñoz 2019, *Language Learning Journal* 47(4). 106 pupils, 24 episodes; the pre-teaching result was read in a secondary summary. [doi:10.1080/09571736.2019.1616806](https://doi.org/10.1080/09571736.2019.1616806)
 20. [Cambridge English, Guided learning hours](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours)
 21. [US Department of State, Foreign Language Training](https://www.state.gov/foreign-language-training/)
