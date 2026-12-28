@@ -268,7 +268,7 @@ Full numbers are in [`extra_tests_raw.csv`](../results/extra_tests_raw.csv) and
 |---|---|---|---|---|
 | G1 | Mantel–Haenszel common OR over species strata | 2.71 [2.38, 3.08]; 532 strata; CMH χ² 298 | 1.38 [1.33, 1.43]; 4,754 strata; χ² 294 | Positive. Smaller than the conditional logit because the MH strata do not adjust for language (deviation 6). Breslow–Day p ≈ 0: the OR varies across species |
 | G2 | Per-language effects, REML random-effects meta-analysis | pooled +28.6 [25.7, 31.5]; τ 0.16; I² 91%; 123/134 positive (107 significant, 2 significantly negative); 95% prediction interval −3 to +60 | pooled +10.1 [8.7, 11.5]; τ 0.07; I² 96%; 107/114 positive (96 significant, 4 significantly negative) | The effect is general across languages but its size varies a lot. Meta-regression: smaller in languages that name many species (fishes −3.5, plants −1.9 points per log named species, both p < 0.005). Colonial status, script and homeland size not significant |
-| G3 | Random slope for nat by language, LR test (mixture χ²) | see §C.1 | see §C.1 | |
+| G3 | Random slope for nat by language, LR test (mixture χ²) | LR 536, p ≈ 10⁻¹¹⁷; slope SD 2.14 log-odds; 94% of languages' predicted slopes > 0 | LR 437, p ≈ 10⁻⁹⁵; slope SD 0.88; 78% > 0 | The effect varies by language (§C.1) |
 | G4 | TOST equivalence (non-rejected secondaries; OR 0.8–1.25 or ±2 points) | H5b (danger × native): not shown equivalent, p_TOST 0.31 | H7: not shown equivalent, p_TOST 0.26 | None of the null secondary results can be called "no effect". They are inconclusive, not negative |
 | G5 | BIC Bayes factors | H1 log₁₀ BF 122 | H1 log₁₀ BF 446 | Decisive for H1. Lindley's paradox at large n: H4b (fishes, commercial × native, p 0.012, n = 662k GLMM rows) gets log₁₀ BF −1.5, "strong for H0" |
 | G6 | E-value, H1 | 3.98 (CI limit 3.51) from LPM RR 2.27; 7.2 from the clogit OR | 2.56 (2.29) from RR 1.59; 3.4 from the clogit OR | An unmeasured confounder would need RR ≥ 3.5 (fishes) or ≥ 2.3 (plants) with both nativity and naming, *within species and language*, to explain the effect away |
@@ -283,7 +283,29 @@ Full numbers are in [`extra_tests_raw.csv`](../results/extra_tests_raw.csv) and
 
 ### C.1 Random slopes (G3)
 
-_Filled in below once the GLMMs finish._
+The binomial GLMM is: `y ~ nat (+ deep-water for fishes) + (1 + nat | Language) + (1 | family)
++ (1 | species)`, fitted with Laplace nAGQ = 0. It is compared with the random-intercept model
+by likelihood ratio, with the p-value from a 50:50 mixture of χ²(1) and χ²(2) because the null
+puts a variance on the boundary.
+
+| | LR | p (mixture) | Fixed OR (nat) | SD of the language slope (log-odds) | corr(intercept, slope) | Languages with predicted slope > 0 | ΔAIC |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Fishes (662,291 rows, 164 languages) | 535.7 | 2 × 10⁻¹¹⁷ | 15.1 | 2.14 | −0.82 | 94% | −532 |
+| Plants (257,513 rows, 114 languages) | 436.5 | 8 × 10⁻⁹⁶ | 1.71 | 0.88 | −0.03 | 78% | −432 |
+
+([`G3_random_slopes_fish.csv`](../results/G3_random_slopes_fish.csv),
+[`G3_random_slopes_plant.csv`](../results/G3_random_slopes_plant.csv))
+
+* **H0 of a common effect is rejected decisively in both taxa.** The native effect is general
+  in sign but not in size.
+* For fishes, the strong **negative intercept–slope correlation (−0.82)** means that languages
+  that name many fishes overall have a smaller native advantage. A language with a big fish
+  vocabulary (Japanese, English, Portuguese) names introduced species too. The G2
+  meta-regression on log named-species count gives the same result independently: −3.5
+  points per log-unit, p = 0.004.
+* For plants the correlation is about 0, and 22% of languages have a predicted slope ≤ 0.
+  The plant effect is less uniform than the fish effect. This matches the smaller Rosenbaum Γ
+  (1.3) and the wider prediction interval in G2 (−4.6 to +24.9 points).
 
 ## D. Threats to validity specific to the India design
 
