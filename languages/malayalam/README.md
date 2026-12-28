@@ -25,7 +25,7 @@ At 20 new cards a day the deck lasts about a month. By the end of lesson 8 you k
 
 ## What to be careful about
 
-- Single words use a computer voice. It was checked by speech recognition, not by a person. If it disagrees with your family, trust your family.
+- Single words use computer voices, checked by speech recognition rather than by a person. Speech recognition is weak on single words, so treat that check as rough. Where the main voice was misheard and a second voice was heard exactly right, the second voice was used (16 words). If a clip disagrees with your family, trust your family.
 - "History" notes are sourced. "Picture it" notes are memory tricks written for this course.
 - Most history sources were read through search extracts, not in full. The course's Sources page says which.
 - Stroke order follows the Nupuram typeface. Other people may write some letters differently.
@@ -48,4 +48,4 @@ Card IDs are fixed, so importing a rebuilt deck updates your cards and keeps you
 - Pen paths: Nupuram typeface, Santhosh Thottingal / SMC (MIT)
 - Sentence recordings: SMC Malayalam Speech Corpus (CC BY-SA 4.0), trimmed and levelled; the clips stay under that licence
 - Fonts: Noto, Manjari, Chilanka (SIL OFL)
-- Word audio: Piper text to speech, voices Arjun and Meera
+- Word audio: Piper text to speech, voices Arjun and Meera; 16 words by AI4Bharat Indic-TTS (MIT)

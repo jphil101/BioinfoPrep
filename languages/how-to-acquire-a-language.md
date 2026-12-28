@@ -30,7 +30,7 @@ Vocabulary is not everything, though. Across more than 100 studies it explained 
 
 ## The 2,000 figure depends on the language
 
-I measured how much running text the most common word *forms* cover, using the `wordfreq` data (`word_coverage.py`) and, for Malayalam, a million words of mostly news and Wikipedia.
+I measured how much running text the most common word *forms* cover, using the `wordfreq` data (`word_coverage.py`) and, for Malayalam, about a million words, 93% of them from one newspaper and the rest from Wikipedia.
 
 | Language | Top 1,000 | Top 2,000 | Top 5,000 | Top 10,000 |
 |---|---|---|---|---|

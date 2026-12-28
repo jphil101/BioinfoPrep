@@ -12,7 +12,9 @@ SOURCES = {
               "https://www.unicode.org/charts/nameslist/n_0D00.html"),
     "core":  ("The Unicode Standard, core specification, chapter 12 (Malayalam)",
               "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/"),
-    "vatt":  ("Vatteluttu, Omniglot", "https://www.omniglot.com/writing/vatteluttu.htm"),
+    "mlwiki": ("Malayalam script, Wikipedia", "https://en.wikipedia.org/wiki/Malayalam_script"),
+    "nnna":  ("Unicode Technical Committee document L2/09-341, annotations for NNNA and TTTA",
+              "https://www.unicode.org/L2/L2009/09341-anno-nnna-ttta.pdf"),
     "brahmi": ("Brahmi script, Wikipedia (summarising Bühler, Salomon and Falk)",
                "https://en.wikipedia.org/wiki/Brahmi_script"),
     "ttha":  ("Ṭha, Wikipedia", "https://en.wikipedia.org/wiki/%E1%B9%ACha"),
@@ -29,7 +31,7 @@ SOURCES = {
 }
 
 GRANTHA_IMPORT = ("Part of the Sanskrit set. Vatteluttu, Kerala's older everyday script, had no letters for voiced "
-                  "or aspirated consonants; these came in with Grantha. [vatt]")
+                  "or aspirated consonants; these came in with Grantha. [mlwiki]")
 
 # ch, lesson, kind, devanagari twin, Manglish, anchor word, look-alike hook, sourced origin, confusable with
 L = []
@@ -39,7 +41,7 @@ def add(ch, les, kind, dev, rom, word, look, origin="", conf=""):
 # ---------------------------------------------------------------- lesson 1: arches
 add("റ", 1, "c", "ऱ", "ra (hard, rolled)", "തറ",
     "A plain open arch, like a doorway. The hard, rolled r of paaRa (rock).",
-    "One of three letters Grantha-based Malayalam writing lacked. Ezhuthachan's texts took it from Vatteluttu, along with ള and ഴ. [icann]", "രഠ")
+    "The poet Ezhuthachan wrote in Arya-eluttu, a Grantha-based script with no letter for this sound, so he took it from Vatteluttu, as he did ള and ഴ. [icann]", "രഠ")
 add("ര", 1, "c", "र", "ra (soft)", "അര",
     "The same arch, but the end curls softly back inside. Soft curl, soft r.", "", "റ")
 add("ന", 1, "c", "न", "na", "ആന",
@@ -56,7 +58,7 @@ add("ആ", 1, "v", "आ", "aa", "ആന",
 # ---------------------------------------------------------------- lesson 2: posts
 add("പ", 2, "c", "प", "pa", "പനി",
     "Small hook, floor, post on the right. Put Hindi प beside it: a cup with a post on the right too.",
-    "Brahmi 𑀧 is the shared ancestor of പ and Hindi प, and the hook-and-cup outline is still visible in both. [brahmi]", "വചഫ")
+    "Brahmi 𑀧, a simple hook, is the shared ancestor of പ and Hindi प. [brahmi]", "വചഫ")
 add("വ", 2, "c", "व", "va", "വാ",
     "പ with a much bigger arch in front. V for vast.", "", "പഖ")
 add("ച", 2, "c", "च", "cha", "ചിരി",
@@ -69,7 +71,7 @@ add("ം", 2, "s", "ं", "m (at the end)", "നിറം",
 # ---------------------------------------------------------------- lesson 3: curls
 add("ക", 3, "c", "क", "ka", "കറി",
     "A pair of spectacles (kannada) on a nose: loop, tall nose, loop.",
-    "In Brahmi, ka was a simple cross, 𑀓. The up-stroke and the cross-stroke are both still there; the pen just stopped lifting between them. [brahmi]")
+    "In Brahmi, ka was a simple cross, 𑀓. [brahmi]")
 add("ല", 3, "c", "ल", "la", "തല",
     "A spiral that starts in the middle and rolls out, like an unfinished @. Hindi ल has the same curl on its left.")
 add("മ", 3, "c", "म", "ma", "മല",
@@ -87,10 +89,10 @@ add("ഉ", 4, "v", "उ", "u", "ഉറി",
     "One big open mouth above the same table line. ഇ has an extra arch; ഉ does not.", "", "ഇള")
 add("എ", 4, "v", "ऎ", "e (short)", "എലി",
     "A rat (eli) seen from the side: small nose on the left, tail looping up over its back.",
-    "Grantha had one letter for short and long e, because Sanskrit has no short e. [icann]", "ഏ")
+    "Grantha had one letter for short and long e, because Sanskrit has no short e. [mlwiki]", "ഏ")
 add("ഒ", 4, "v", "ऒ", "o (short)", "ഒരു",
     "A snail: a curl in front and a shell with a notch behind.",
-    "Same story as എ: Grantha did not separate short and long o. [icann]", "ദള")
+    "Same story as എ: Grantha did not separate short and long o. [mlwiki]", "ദള")
 add("്", 4, "s", "्", "cuts the vowel / tiny ŭ", "അത്",
     "A thin crescent moon; its name, chandrakkala, means just that. Inside a word it works like the Hindi halant. At the end of a word it is the short ŭ you already say in athŭ and veedŭ.")
 
@@ -100,13 +102,13 @@ add("ട", 5, "c", "ट", "ta (hard)", "കട",
     "Its Brahmi ancestor 𑀝 was an open C shape. [brahmi]")
 add("ണ", 5, "c", "ण", "na (hard)", "മണി",
     "The widest n: a curl, then arch after arch. More arches, tongue further back.",
-    "Brahmi 𑀡 was a capital-I shape, the same ancestor as Hindi ण. [brahmi]", "ന")
+    "Brahmi 𑀡 was shaped like a capital I. It is also the ancestor of Hindi ण. [brahmi]", "ന")
 add("ള", 5, "c", "ळ", "la (hard)", "വള",
     "ഒ sitting on a table line.",
-    "Grantha-based Malayalam writing lacked it; Ezhuthachan's texts used the Vatteluttu letter. [icann]", "ഒഉ")
+    "Missing from Arya-eluttu, the Grantha-based script Ezhuthachan wrote in, so he used the Vatteluttu letter. [icann]", "ഒഉ")
 add("ഴ", 5, "c", "ऴ", "zha", "മഴ",
     "A raindrop (mazha) rolling round and sliding off with a tail. No other letter ends in that tail.",
-    "The famous one. Also borrowed from Vatteluttu, because Sanskrit, and so Grantha, had no such sound. [icann]")
+    "The famous one. Also missing from Arya-eluttu, so Ezhuthachan used the Vatteluttu letter. [icann]")
 add("ീ", 5, "s", "ी", "ee", "വീട്",
     "ി with a knot tied in the top. The knot makes it long.", "", "ി")
 add("ൂ", 5, "s", "ू", "oo", "പൂ",
@@ -117,12 +119,12 @@ add("െ", 6, "s", "ॆ", "e (short)", "ചെവി",
     "Stands in front of its letter but is said after it, exactly the trick Hindi ि plays.", "", "േ")
 add("േ", 6, "s", "े", "e (long)", "പേര്",
     "Curls in twice, top and bottom, where െ curls once. Longer to write, longer to say.",
-    "Hermann Gundert added the signs that separate short from long e and o in the mid-1800s. This mark is far younger than the letters around it. [icann]", "െ")
+    "Hermann Gundert added the signs that separate short from long e and o in the mid-1800s. This mark is far younger than the letters around it. [mlwiki]", "െ")
 add("ൊ", 6, "s", "ॊ", "o (short)", "പൊടി",
     "െ in front and ാ behind, hugging the letter. e + aa = o.", "", "ോ")
 add("ോ", 6, "s", "ो", "o (long)", "ചോറ്",
     "േ in front and ാ behind. Long front sign, long o.",
-    "Also from the mid-1800s, by Hermann Gundert. [icann]", "ൊ")
+    "Also from the mid-1800s, by Hermann Gundert. [mlwiki]", "ൊ")
 add("ൈ", 6, "s", "ै", "ai", "കൈ",
     "െ written twice. In kai (hand) you can count the fingers.")
 add("ഏ", 6, "v", "ए", "e (long)", "ഏണി",
@@ -188,14 +190,14 @@ for ch, dev, rom, word, look in [
 # ---------------------------------------------------------------- lesson 10: Sanskrit set, part one
 add("ഗ", 10, "c", "ग", "ga", "ഗുരുവായൂർ",
     "One swing of a rope: down, up and over.",
-    "Brahmi 𑀕 was a plain peak, Λ. The right half of ഗ is that peak, rounded off. " + GRANTHA_IMPORT, "ശ")
+    "Brahmi 𑀕 was a plain peak, Λ. [brahmi] " + GRANTHA_IMPORT, "ശ")
 add("ജ", 10, "c", "ज", "ja", "ജോലി",
     "A dancer: curl of hair, arched back, and a skirt that sweeps out below.", GRANTHA_IMPORT, "ഇ")
 add("ദ", 10, "c", "द", "da", "ദോശ",
     "A dosa folded in half; the notch on the right is the fold.", GRANTHA_IMPORT, "ഭഒ")
 add("ബ", 10, "c", "ब", "ba", "ബസ്",
     "A bus: a curl for the wheel, arches for windows, and a flat front.",
-    "Brahmi 𑀩 was a square box. " + GRANTHA_IMPORT, "ണ")
+    "Brahmi 𑀩 was a square box. [brahmi] " + GRANTHA_IMPORT, "ണ")
 add("ഡ", 10, "c", "ड", "da (hard)", "ഡൽഹി",
     "A hump, then two cups.", GRANTHA_IMPORT, "ധസഢ")
 add("ശ", 10, "c", "श", "sha", "ശരി",
@@ -221,7 +223,7 @@ add("ഢ", 11, "c", "ढ", "ddha (hard)", "ഗൂഢം", "ഡ with its end curl
 add("ഥ", 11, "c", "थ", "thha", "കഥ", "ധ with its right-hand cup roofed over.",
     "Brahmi 𑀣 was a circle with a dot in it. Some scholars connect it with the Aramaic letter teth, but where Brahmi came from is still debated. [brahmi]", "ധ")
 add("ധ", 11, "c", "ध", "dha", "മധുരം", "Two open cups, like the Greek ω.",
-    "Brahmi 𑀥 was a D shape. " + GRANTHA_IMPORT, "ഥയഡ")
+    "Brahmi 𑀥 was a D shape. [brahmi] " + GRANTHA_IMPORT, "ഥയഡ")
 add("ഫ", 11, "c", "फ", "pha / fa", "ഫോൺ", "പ with the right side puffed up and closed. Used for f in loanwords, as Hindi does with फ.", GRANTHA_IMPORT, "പഹ")
 add("ഭ", 11, "c", "भ", "bha", "ഭാഷ", "ദ with one more fold: heavier, like bhaaram (weight).", GRANTHA_IMPORT, "ദ")
 add("ഋ", 11, "v", "ऋ", "ru", "ഋഷി", "A sage (rishi) with two hair buns, sitting cross-legged. Only in Sanskrit words.")
@@ -265,7 +267,7 @@ LESSONS = {
     8: ("Doubles", "A doubled sound gets a joined shape.",
         "Doubling changes meaning and keeps the sound crisp: single ട in കട (kada, shop) is soft, double ട്ട in മുട്ട (mutta, egg) is hard. One surprise: റ്റ is not rra. It is the t of kaattŭ."),
     9: ("Nasal pairs", "njaan, ningal, enthŭ, ente: everyday speech runs on these.",
-        "A stop after a nasal goes soft: പാമ്പ് is paambŭ, എന്ത് is enthŭ. ന്റ looks like nra but is the nt of ente."),
+        "A stop after a nasal goes soft: പാമ്പ് is paambŭ, and എന്ത് (enthŭ, what) is said closer to endhŭ. ന്റ looks like nra but is the nt of ente."),
     10: ("The Sanskrit set", "ga ja da ba, sha sa ha: letters that came with Sanskrit words.",
          "Native Malayalam words mostly get by without these. They appear in Sanskrit loans you know from Hindi, and in English ones such as ബസ്."),
     11: ("Breathy and rare letters", "The aspirates. You already know every one of them from Hindi.",
