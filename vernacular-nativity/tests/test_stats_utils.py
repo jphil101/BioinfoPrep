@@ -53,3 +53,21 @@ def test_fe_lpm_recovers_slope():
     y = 0.7 * x + 0.05 * a - 0.1 * b + rng.normal(size=n)
     beta, _, _ = su.fe_lpm(y, x[:, None], [a, b])
     assert abs(beta[0] - 0.7) < 0.05
+
+
+def test_wild_cluster_boot_matches_crv1_and_holds_size():
+    import pyfixest as pf
+    from stats_utils import wild_cluster_boot
+    rng = np.random.default_rng(0)
+    d = pd.DataFrame([(s, g) for s in range(200) for g in range(10)], columns=["sid", "L"])
+    d["x"] = (rng.random(len(d)) < 0.3).astype(float)
+    d["y"] = (rng.random(len(d)) < 0.2 + 0.1 * d.x).astype(float)
+    t, p, _ = wild_cluster_boot(d, "y", "x", ["sid", "L"], "L", reps=199)
+    m = pf.feols("y ~ x | sid + L", data=d, vcov={"CRV1": "L"}, ssc=pf.ssc(adj=False, G_adj=True))
+    assert abs(t - m.tidy().loc["x", "t value"]) < 1e-6
+    assert p < 0.05
+    ps = []
+    for r in range(20):
+        d["y0"] = (rng.random(len(d)) < 0.2).astype(float)
+        ps.append(wild_cluster_boot(d, "y0", "x", ["sid", "L"], "L", reps=99, seed=r)[1])
+    assert 0.2 < np.mean(ps) < 0.8

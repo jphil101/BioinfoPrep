@@ -114,3 +114,11 @@ India study, as in the main study.
 ## Deviations
 
 Any departure from this addendum will be listed in REPORT.md under "Deviations".
+
+---
+
+**Erratum (added after the analysis, 2026-12-28).** §A1 lists the Nicobar Islands as WGSRPD
+code "NIC". The correct code is **NCB**; NIC is Nicaragua. The analysis code initially used NIC,
+which made Central American plants count as native to India. This was found and corrected
+before the final run; see REPORT_ADDENDUM.md, Deviations, item 1. The text above is left as
+originally committed.

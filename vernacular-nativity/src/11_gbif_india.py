@@ -11,7 +11,7 @@ a record count. Restartable: files already processed are listed in done.txt.
 
 Usage: python 11_gbif_india.py [snapshot, default 2026-12-01] [workers, default 12]
 """
-import os, re, sys, time, threading, urllib.request, urllib.parse
+import os, re, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import pyarrow as pa, pyarrow.parquet as pq, pyarrow.compute as pc
 import fsspec
@@ -72,7 +72,6 @@ def process(key):
 
 def aggregate(t):
     """Collapse to unique (species, place, record type) rows with counts to keep output small."""
-    import pandas as pd
     d = t.to_pandas()
     d = d[d.species.notna() & (d.species != "")]
     d["lat"] = d.decimallatitude.round(3)

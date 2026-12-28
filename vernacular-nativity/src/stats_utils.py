@@ -210,3 +210,72 @@ def _cl_loglik_grad_fb(beta, X, Y, M, K):
     ll = float(((eta * Y).sum(1) - log_ek).sum())
     grad = np.einsum("gnp,gn->p", X, Y - pi)
     return ll, grad
+
+
+def wild_cluster_boot(df, y, x, fe_cols, cluster, reps=999, seed=3):
+    """Wild cluster restricted (WCR) bootstrap-t for one regressor in a multi-way FE LPM.
+
+    Null imposed (beta = 0): the restricted residual is y demeaned by the fixed effects; each
+    draw multiplies it by Webb six-point weights constant within a cluster, re-demeans by all
+    fixed effects and refits. The statistic is the CRV1 t (clustered by `cluster`), the
+    recommended inference with few clusters (MacKinnon & Webb 2017). Returns (t_obs, p, reps)."""
+    rng = np.random.default_rng(seed)
+    groups = [_codes(df[f]) for f in fe_cols]
+    cl = _codes(df[cluster])
+    G = cl.max() + 1
+    yv, xv = df[y].to_numpy(float), df[x].to_numpy(float)
+    Z = demean(np.column_stack([yv, xv]), groups)
+    yt, xt = Z[:, 0], Z[:, 1]
+    sxx = xt @ xt
+
+    def tstat(yy):
+        b = xt @ yy / sxx
+        e = yy - b * xt
+        s = np.bincount(cl, weights=xt * e, minlength=G)
+        v = (s @ s) / sxx ** 2 * G / (G - 1)
+        return b / np.sqrt(v)
+
+    t_obs = tstat(yt)
+    w6 = np.array([-np.sqrt(1.5), -1, -np.sqrt(0.5), np.sqrt(0.5), 1, np.sqrt(1.5)])
+    ts = np.empty(reps)
+    for r in range(reps):
+        v = w6[rng.integers(0, 6, G)][cl]
+        ys = demean(yt * v, groups)[:, 0]
+        ts[r] = tstat(ys)
+    p = (1 + np.sum(np.abs(ts) >= abs(t_obs))) / (reps + 1)
+    return float(t_obs), float(p), reps
+
+
+def reml_tau2(y, v):
+    """REML estimate of the between-language variance (maximises the restricted likelihood)."""
+    from scipy.optimize import minimize_scalar
+
+    def nrl(t2):
+        w = 1 / (v + t2)
+        mu = (w * y).sum() / w.sum()
+        return 0.5 * (np.log(v + t2).sum() + np.log(w.sum()) + (w * (y - mu) ** 2).sum())
+
+    hi = max(10 * np.var(y), 1e-6)
+    r = minimize_scalar(nrl, bounds=(0, hi), method="bounded", options={"xatol": 1e-12})
+    return float(r.x) if nrl(r.x) < nrl(0.0) else 0.0
+
+
+def meta(y, se):
+    """REML random-effects meta-analysis: pooled mean, SE, tau^2, I^2, Cochran Q, 95% prediction interval."""
+    from scipy.stats import norm
+    y, v = np.asarray(y, float), np.asarray(se, float) ** 2
+    k = len(y)
+    w0 = 1 / v
+    mu0 = (w0 * y).sum() / w0.sum()
+    Q = float((w0 * (y - mu0) ** 2).sum())
+    t2 = reml_tau2(y, v)
+    w = 1 / (v + t2)
+    mu = (w * y).sum() / w.sum()
+    se_mu = np.sqrt(1 / w.sum())
+    I2 = max(0.0, (Q - (k - 1)) / Q) if Q > 0 else 0.0
+    from scipy.stats import chi2, t as tdist
+    pQ = chi2.sf(Q, k - 1)
+    tcrit = tdist.ppf(0.975, k - 2)
+    pi = (mu - tcrit * np.sqrt(t2 + se_mu ** 2), mu + tcrit * np.sqrt(t2 + se_mu ** 2))
+    return dict(mu=mu, se=se_mu, tau2=t2, I2=I2, Q=Q, pQ=pQ, k=k, pi_lo=pi[0], pi_hi=pi[1],
+                p=2 * norm.sf(abs(mu / se_mu)))

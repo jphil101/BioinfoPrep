@@ -3,6 +3,12 @@
 Pre-registration: [`PREREGISTRATION.md`](PREREGISTRATION.md), committed (fa0fe76) before any model
 was fitted. All numbers below come from `results/`; the code is in `src/`.
 
+> **Follow-up:** Indian languages at state level, and 14 further tests on these panels
+> (meta-analysis by language, placebo homelands, Rosenbaum bounds, E-values, specification
+> curve, Bayes factors, equivalence tests and others) are in
+> [`REPORT_ADDENDUM.md`](REPORT_ADDENDUM.md), pre-registered in
+> [`PREREGISTRATION_ADDENDUM.md`](PREREGISTRATION_ADDENDUM.md).
+
 ## Answer in brief
 
 **Yes. When the same species is compared with itself across languages, it is far more likely to

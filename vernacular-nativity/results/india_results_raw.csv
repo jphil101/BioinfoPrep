@@ -1,0 +1,74 @@
+study,hypothesis,model,term,estimate,se,ci_low,ci_high,p,n,scale,note
+India fish,descriptive,"raw naming rate, class IE",rate,0.0069444444444444,,,,,288,proportion,
+India fish,descriptive,"raw naming rate, class IS",rate,0.1328125,,,,,128,proportion,
+India fish,descriptive,"raw naming rate, class NE",rate,0.0179689405642735,,,,,36897,proportion,
+India fish,descriptive,"raw naming rate, class NS",rate,0.3095057034220532,,,,,6575,proportion,
+India fish,I1,"two-way FE LPM, SE two-way clustered (species, language)",NS,0.1909662599184331,0.027246053799203,0.1328926709298245,0.2490398489070416,4.216658566758014e-06,43888,risk difference,
+India fish,I1,"two-way FE LPM, SE clustered by species",NS,0.1909662599184331,0.0062570531716219,0.1786972453451532,0.2032352744917129,0.0,43888,risk difference,
+India fish,I1,"two-way FE LPM, SE clustered by language",NS,0.1909662599184331,0.0278703563086098,0.1315620016298577,0.2503705182070085,5.488229931405186e-06,43888,risk difference,
+India fish,I1,"wild cluster restricted bootstrap-t by language (Webb weights, 1999 draws)",NS,7.076667868087982,,,,0.0005,43888,t statistic,16 language clusters; few-cluster-robust p-value
+India fish,I3,"wild cluster restricted bootstrap-t by language (Webb weights, 1999 draws)",NS,7.07399746544796,,,,0.0005,43472,t statistic,16 language clusters; few-cluster-robust p-value
+India fish,I1,"within-species permutation (2000), FE LPM on species whose NS status varies",NS,0.1833517793847403,,-0.0080866925222405,0.0075444475145056,0.0004997501249375,33152,risk difference,CI = permutation null 95% range
+India fish,I1,exact conditional logit (species strata) + language FE,NS,7.841361593672208,,6.820316337625284,9.0152638967075,4.4954746050661323e-184,14992,odds ratio,937 informative strata
+India fish,I1,"FE logit (species + language), SE clustered by species",NS,11.058253594001076,,9.08393739360483,13.46167055657246,0.0,16400,odds ratio,
+India fish,I3,two-way FE LPM on NS + NE rows,NS,0.1910304514568069,0.027264181560727,0.132918224059136,0.2491426788544777,4.232909920576233e-06,43472,risk difference,2072 species with both classes
+India fish,I4,two-way FE LPM on IS + IE rows,IS,0.096760710553814,0.0427190210782767,0.0057072724897625,0.1878141486178654,0.0387502995965622,416,risk difference,22 species with both classes
+India fish,I5a,FE LPM within NS rows: log(1 + records in homeland),lrec,0.1284589011140654,0.0174414745774649,0.0912832780520352,0.1656345241760956,2.3474995294314738e-06,5808,risk difference,
+India fish,I5b,FE LPM within NE rows: log distance (km) to the nearest record,ldist,-0.0073217080488586,0.0015206602543112,-0.0105629186568611,-0.004080497440856,0.0002271892899272,29680,risk difference,
+India fish,I6,placebo homelands: WLS of the I3-type estimate on log distance to the placebo state (k=1..10),log_distance,-0.106271330312014,0.0337270258504555,-0.1723763009789068,-0.0401663596451212,0.0135795162102598,10,risk difference per log km,true-homeland estimate 0.191; nearest-placebo 0.128
+India fish,I6,true homeland minus mean placebo estimate,difference,0.1250971901830023,,,,,10,risk difference,
+India fish,I7,"NS x commercial interaction (NS + NE rows), species + language FE",NS_comm,0.1527179350057843,0.0382206104427979,0.0712526322464654,0.2341832377651031,0.001169511230098,43472,risk difference,
+India fish,I8,"NS x dangerous interaction (NS + NE rows), species + language FE",NS_dang,0.0299793753158384,0.0584142939979259,-0.094527745080236,0.1544864957119129,0.6152730541537919,43472,risk difference,
+India fish,I1-sens,A4.1 state-role languages only,NS,0.210072568939592,0.0263484997960275,0.1531500958354378,0.2669950420437463,2.320924408882874e-06,38402,risk difference,14 languages
+India fish,I1-sens,A4.2 Hindi and Urdu dropped,NS,0.210072568939592,0.0263484997960275,0.1531500958354378,0.2669950420437463,2.320924408882874e-06,38402,risk difference,14 languages
+India fish,I1-sens,A4.3 Nepali added (homeland Sikkim),NS,0.187293886004854,0.0284471230191239,0.1269886791690143,0.2475990928406938,6.287623347089877e-06,46631,risk difference,17 languages
+India fish,I1-sens,A4.5 outcome y_strict (no loanwords),NS,0.1843460553402411,0.0266014501616998,0.127646406481855,0.2410457041986273,4.812849256463636e-06,43888,risk difference,16 languages
+India fish,I1-sens,A4.8 languages with >= 100 named species,NS,0.1762538042819433,0.0372612696290154,0.0850787620379968,0.2674288465258898,0.0032238117580243,19201,risk difference,7 languages
+India fish,I1-sens,A4.4 specimens only (no citizen science),NS,0.2192923734627806,0.0329404758980278,0.1490814110794063,0.2895033358461549,7.645614028550796e-06,43888,risk difference,16 languages
+India fish,I1-sens,A4.7 coordinates only (no stateProvince text),NS,0.2062515787727528,0.0309584178933915,0.1402652730226338,0.2722378845228718,7.580550798635954e-06,43888,risk difference,16 languages
+India fish,I1-sens,A4.6 FishBase-derived GBIF datasets dropped,NS,0.1958694106166076,0.0272681122420781,0.1377488051699572,0.2539900160632581,3.160041092575838e-06,43888,risk difference,16 languages
+India fish,I9,"LPM among named rows: name carries a foreignness marker, language FE, SE by species",intro,0.1050823675379884,0.0768750515186967,-0.0455927334386571,0.255757468514634,0.1716490688613119,2717,risk difference,marker rate 0.105 introduced vs 0.001 native (6 marked names)
+India fish,I9-sens,"as I9, exposure = not native to the language's own region (homeland L3 / state)",intro_home,0.1050823675379884,0.0768750515186967,-0.0455927334386571,0.255757468514634,0.1716490688613119,2717,risk difference,marker rate 0.105 vs 0.001
+India plant,descriptive,"raw naming rate, class IE",rate,0.0215368531102979,,,,,19130,proportion,
+India plant,descriptive,"raw naming rate, class IS",rate,0.2170489558370421,,,,,5842,proportion,
+India plant,descriptive,"raw naming rate, class NE",rate,0.0019880571982129,,,,,276652,proportion,
+India plant,descriptive,"raw naming rate, class NS",rate,0.0937969360168218,,,,,26632,proportion,
+India plant,I1,"two-way FE LPM, SE two-way clustered (species, language)",NS,0.0343244990300419,0.0157406958433901,0.0007740000278533,0.0678749980322305,0.0455471601399013,328256,risk difference,
+India plant,I1,"two-way FE LPM, SE clustered by species",NS,0.0343244990300419,0.0015064033599589,0.0313718284938664,0.0372771695662174,0.0,328256,risk difference,
+India plant,I1,"two-way FE LPM, SE clustered by language",NS,0.0343244990300419,0.0162389664632464,-0.000288038658405,0.0689370367184889,0.0517026074215776,328256,risk difference,
+India plant,I1,"wild cluster restricted bootstrap-t by language (Webb weights, 1999 draws)",NS,2.1830326359027947,,,,0.0075,328256,t statistic,16 language clusters; few-cluster-robust p-value
+India plant,I3,"wild cluster restricted bootstrap-t by language (Webb weights, 1999 draws)",NS,2.2072726992512037,,,,0.008,303284,t statistic,16 language clusters; few-cluster-robust p-value
+India plant,I1,"within-species permutation (2000), FE LPM on species whose NS status varies",NS,0.0310003854534027,,-0.0022197165428893,0.0023089323729851,0.0004997501249375,107936,risk difference,CI = permutation null 95% range
+India plant,I1,exact conditional logit (species strata) + language FE,NS,5.498433588307788,,4.607542703022583,6.561582577454643,1.1625027893013274e-79,17616,odds ratio,1101 informative strata
+India plant,I1,"FE logit (species + language), SE clustered by species",NS,6.8125041026127295,,5.41031874399569,8.578092039331468,0.0,26704,odds ratio,
+India plant,I2,two-way FE LPM on NS + IS rows,NS,0.0567273900198514,0.0464763931577607,-0.0423346970555151,0.155789477095218,0.2410922119300211,29982,risk difference,45 species with both classes
+India plant,I3,two-way FE LPM on NS + NE rows,NS,0.0355082124233634,0.0161030440794223,0.0011853864381496,0.0698310384085773,0.0434734061810868,303245,risk difference,6717 species with both classes
+India plant,I4,two-way FE LPM on IS + IE rows,IS,0.0384788883230079,0.0125289464126646,0.011774071185391,0.0651837054606249,0.0077604389718386,24913,risk difference,758 species with both classes
+India plant,I5a,FE LPM within NS rows: log(1 + records in homeland),lrec,0.0367652098028858,0.0091804627235649,0.0171975167027148,0.0563329029030569,0.0011482342442641,24275,risk difference,
+India plant,I5b,FE LPM within NE rows: log distance (km) to the nearest record,ldist,-0.0007485412838793,0.0004810392762212,-0.0017738522305775,0.0002767696628189,0.140529849109424,168204,risk difference,
+India plant,I6,placebo homelands: WLS of the I3-type estimate on log distance to the placebo state (k=1..10),log_distance,-0.0366946800139155,0.0120279924746308,-0.0602695452641919,-0.0131198147636391,0.0158024597236876,10,risk difference per log km,true-homeland estimate 0.037; nearest-placebo 0.024
+India plant,I6,true homeland minus mean placebo estimate,difference,0.0304562443171537,,,,,10,risk difference,
+India plant,I10,"LPM among species introduced to India: American-only native range; life form, log range, language FE; SE clustered by family",american_only,-0.0237479853201672,0.0078445740407422,-0.0391233504400219,-0.0083726202003125,0.0024673787274705,23360,risk difference,670 American vs 790 other introduced species
+India plant,I11-sens,"as I11, exposure = not native to the language's own region",intro_home,2.465814847148565,,1.8520885218079648,3.282911582694176,6.389846048653195e-10,4970,odds ratio,
+India plant,I11,"logit among labelled rows: has a transliterated-binomial label, language FE, SE by species",intro,1.393560082299313,,1.0330590428403654,1.8798632241179265,0.0297861230457751,4970,odds ratio,rates 0.054 (introduced) vs 0.049 (native)
+India plant,I1-sens,A4.1 state-role languages only,NS,0.0455356061299584,0.0202381037399116,0.0004423008965325,0.0906289113633844,0.0481801646217967,225676,risk difference,11 languages
+India plant,I1-sens,A4.2 Hindi and Urdu dropped,NS,0.0376930933634185,0.017495894795394,-0.0001044893693212,0.0754906760961583,0.0505487620442528,287224,risk difference,14 languages
+India plant,I1-sens,A4.3 Nepali added (homeland Sikkim),NS,0.0317571585702064,0.0144686358649857,0.0010850207275205,0.0624292964128923,0.0432723943638166,348772,risk difference,17 languages
+India plant,I1-sens,A4.5 outcome y_strict (no loanwords),NS,0.0339308363978487,0.015502516599838,0.000888004436091,0.0669736683596064,0.0448491172008274,328256,risk difference,16 languages
+India plant,I1-sens,A4.8 languages with >= 100 named species,NS,0.0395954296928638,0.0182505171335293,-0.0005736876820324,0.0797645470677602,0.0528183955231089,246192,risk difference,12 languages
+India plant,I1-sens,A4.4 specimens only (no citizen science),NS,0.0350122325503399,0.0133123629881815,0.0066376025088535,0.0633868625918262,0.0189304900108762,328256,risk difference,16 languages
+India plant,I1-sens,A4.7 coordinates only (no stateProvince text),NS,0.0429399124685522,0.0196562303850507,0.0010436491469174,0.084836175790187,0.0452082105853717,328256,risk difference,16 languages
+India plant,I9,"LPM among named rows: name carries a foreignness marker, language FE, SE by species",intro,0.0115006800671345,0.0038473237952368,0.0039599254284703,0.0190414347057988,0.0027964716562359,4728,risk difference,marker rate 0.014 introduced vs 0.003 native (32 marked names)
+India plant,I9-sens,"as I9, exposure = not native to the language's own region (homeland L3 / state)",intro_home,0.0103199011313391,0.0034430676274889,0.0035714885814608,0.0170683136812174,0.0027238393946343,4728,risk difference,marker rate 0.012 vs 0.003
+India fish,I1,"per-language conditional logit (log OR), REML pool",pooled,10.254887746541504,,5.722769206630166,18.37619496734726,5.212295790870988e-15,16,odds ratio,"tau=1.13 on log-OR scale, I2=0.91; 14992 rows in 937 informative species"
+India fish,I1,per-language conditional logit: sign test,share_positive,1.0,,0.7940927857921773,1.0,3.0517578125e-05,16,proportion,"16/16 languages with log OR > 0; 16 positive and p<.05, 0 negative and p<.05"
+India fish,I1,leave-one-language-out: smallest estimate,NS,0.17151544606305294,,0.11828520042433122,0.22474569170177466,7.198949488307349e-06,16,risk difference,dropping ml; range 0.172 to 0.206; 16/16 drops keep p<.05
+India fish,I1,cluster-level sign test over per-language within-species estimates,share_positive,0.9375,,0.6976792615654681,0.998418888277234,0.000518798828125,16,proportion,15/16 languages positive
+India fish,I1,cluster-level Wilcoxon signed-rank over per-language estimates,median,0.14693003848023445,,,,0.000213623046875,16,risk difference,
+India fish,I1,REML random-effects pool of per-language estimates,pooled,0.15018179531271642,,0.09157214907285485,0.20879144155257798,5.105139531272223e-07,16,risk difference,"tau=0.116, I2=0.98"
+India plant,I1,"per-language conditional logit (log OR), REML pool",pooled,4.184329618272581,,3.101434496758293,5.6453277903027335,7.4168065955615e-21,16,odds ratio,"tau=0.48 on log-OR scale, I2=0.72; 17616 rows in 1101 informative species"
+India plant,I1,per-language conditional logit: sign test,share_positive,0.9375,,0.6976792615654681,0.998418888277234,0.000518798828125,16,proportion,"15/16 languages with log OR > 0; 13 positive and p<.05, 0 negative and p<.05"
+India plant,I1,leave-one-language-out: smallest estimate,NS,0.018097677452297727,,0.009127527259198236,0.027067827645397217,0.0006959626385205642,16,risk difference,dropping ml; range 0.018 to 0.038; 10/16 drops keep p<.05
+India plant,I1,cluster-level sign test over per-language within-species estimates,share_positive,0.5,,0.24651011149057533,0.7534898885094247,1.0,16,proportion,8/16 languages positive
+India plant,I1,cluster-level Wilcoxon signed-rank over per-language estimates,median,-0.003968936523587949,,,,0.781951904296875,16,risk difference,
+India plant,I1,REML random-effects pool of per-language estimates,pooled,0.0031005800449512197,,-0.04209740610613464,0.048298566196037084,0.8930420638900565,16,risk difference,"tau=0.092, I2=0.99"
