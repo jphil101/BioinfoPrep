@@ -1,0 +1,187 @@
+=== DATA ===
+D-PLACE dplace-data at /home/user/BioinfoPrep/research_notes/Untouchability purity and sanitation/dplace_raw/dplace-data
+SCCS societies: 186  with caste1: 181  EA: 1291  with caste1: 1103
+SCCS region (numbering) vs region via EA id mismatches: 0
+SCCS caste1 counts: {1.0: 153, 2.0: 18, 3.0: 3, 4.0: 7}
+EA caste1 counts: {1.0: 940, 2.0: 103, 3.0: 33, 4.0: 27}
+
+=== SCCS: descriptive (non-outcome) ===
+path_total summary: {'count': 186.0, 'mean': 12.58, 'std': 3.78, 'min': 7.0, '25%': 9.0, '50%': 13.0, '75%': 15.0, 'max': 21.0}
+Spearman path_total vs jh: SignificanceResult(statistic=np.float64(0.2520348173194476), pvalue=np.float64(0.0005577809826678693))
+Spearman path_total vs agri: SignificanceResult(statistic=np.float64(0.3150399392177145), pvalue=np.float64(1.1886838295875563e-05))
+Spearman path_total vs cc_index9: SignificanceResult(statistic=np.float64(0.2969776424984155), pvalue=np.float64(3.851994370470777e-05))
+
+=== POWER (simulation, 1000 reps) ===
+power Y1 n=179 prev=0.156 OR=1.25: 0.175
+power Y1 n=179 prev=0.156 OR=1.5: 0.433
+power Y1 n=179 prev=0.156 OR=2.0: 0.870
+power Y1 n=179 prev=0.156 OR=2.5: 0.986
+power Y1 n=179 prev=0.156 OR=3.0: 0.996
+power Y2 n=169 prev=0.107 OR=1.25: 0.138
+power Y2 n=169 prev=0.107 OR=1.5: 0.322
+power Y2 n=169 prev=0.107 OR=2.0: 0.728
+power Y2 n=169 prev=0.107 OR=2.5: 0.898
+power Y2 n=169 prev=0.107 OR=3.0: 0.964
+
+=== SCCS MODELS ===
+[SCCS | M0 unadjusted | Y1] n=181 ev=28 OR=1.812 95%CI(1.220,2.692) p=0.003244 p_LRT=0.005228 BF01=0.273 AME=0.0743 [ML logit]
+[SCCS | M1 primary | Y1] n=179 ev=28 OR=1.562 95%CI(1.013,2.409) p=0.04367 p_LRT=0.07788 BF01=2.83 AME=0.0501 [ML logit]
+[SCCS | M2 +region FE | Y1] n=179 ev=28 OR=2.059 95%CI(1.177,3.603) p=0.01143 p_LRT=0.03983 BF01=1.62 AME=0.0687 [ML logit]
+[SCCS | M2 +region FE (Firth, as planned) | Y1] n=179 ev=28 OR=1.920 95%CI(0.995,3.966) p=0.05191 p_LRT=0.05191 BF01=2.02 AME=0.0696 [Firth penalised logit (PLR p, profile CI)]
+[SCCS | M3 +settlement+class (overadj?) | Y1] n=179 ev=28 OR=1.671 95%CI(1.049,2.664) p=0.03078 p_LRT=0.04546 BF01=1.81 AME=0.0566 [ML logit]
+[SCCS | M4 complexity index (9 scales) | Y1] n=181 ev=28 OR=1.671 95%CI(1.061,2.632) p=0.0267 p_LRT=0.03508 BF01=1.46 AME=0.0580 [ML logit]
+[SCCS | M5 +abs lat +spatial lag | Y1] n=179 ev=28 OR=1.181 95%CI(0.716,1.948) p=0.5143 p_LRT=0.6721 BF01=12.2 AME=0.0136 [ML logit]
+[SCCS | M6 +language-family lag | Y1] n=179 ev=28 OR=1.500 95%CI(0.985,2.285) p=0.05902 p_LRT=0.1858 BF01=5.58 AME=0.0351 [ML logit]
+[SCCS | M1 Firth (check) | Y1] n=179 ev=28 OR=1.528 95%CI(0.942,2.530) p=0.08595 p_LRT=0.08595 BF01=3.06 AME=0.0495 [Firth penalised logit (PLR p, profile CI)]
+[SCCS | M0 unadjusted | Y2] n=171 ev=18 OR=1.781 95%CI(1.105,2.868) p=0.01769 p_LRT=0.0236 BF01=1.01 AME=0.0526 [ML logit]
+[SCCS | M1 primary | Y2] n=169 ev=18 OR=1.546 95%CI(0.915,2.613) p=0.1034 p_LRT=0.1358 BF01=4.27 AME=0.0378 [ML logit]
+[SCCS | M2 +region FE | Y2] n=169 ev=18 OR=1.825 95%CI(0.872,4.141) p=0.1119 p_LRT=0.1119 BF01=3.68 AME=0.0481 [Firth penalised logit (PLR p, profile CI)]
+[SCCS | M2 +region FE (Firth, as planned) | Y2] n=169 ev=18 OR=1.825 95%CI(0.872,4.141) p=0.1119 p_LRT=0.1119 BF01=3.68 AME=0.0481 [Firth penalised logit (PLR p, profile CI)]
+[SCCS | M3 +settlement+class (overadj?) | Y2] n=169 ev=18 OR=1.829 95%CI(1.012,3.304) p=0.04555 p_LRT=0.04602 BF01=1.78 AME=0.0492 [ML logit]
+[SCCS | M4 complexity index (9 scales) | Y2] n=171 ev=18 OR=1.646 95%CI(0.966,2.804) p=0.06696 p_LRT=0.07703 BF01=2.74 AME=0.0431 [ML logit]
+[SCCS | M5 +abs lat +spatial lag | Y2] n=169 ev=18 OR=1.265 95%CI(0.607,2.634) p=0.5303 p_LRT=0.6268 BF01=11.6 AME=0.0128 [ML logit]
+[SCCS | M6 +language-family lag | Y2] n=169 ev=18 OR=1.481 95%CI(0.863,2.543) p=0.1545 p_LRT=0.3025 BF01=7.64 AME=0.0220 [ML logit]
+[SCCS | M1 Firth (check) | Y2] n=169 ev=18 OR=1.507 95%CI(0.864,2.686) p=0.148 p_LRT=0.148 BF01=4.57 AME=0.0380 [Firth penalised logit (PLR p, profile CI)]
+Holm-adjusted confirmatory p: H1a(Y1)=0.08734  H1b(Y2)=0.1034
+
+=== SCCS ordinal / multinomial ===
+[SCCS ordinal Y3] n=179 OR=1.498 p_model=0.1076 p_cluster=0.04173
+  PO split >=1 vs 0: OR=1.562 (0.945,2.581) events=28
+  PO split 2 vs <=1: OR=1.094 (0.402,2.979) events=7
+  MNLogit caste code 2 vs 1: OR=1.561 p=0.1342 (n events=18)
+  MNLogit caste code 3 vs 1: OR=2.665 p=0.1818 (n events=3)
+  MNLogit caste code 4 vs 1: OR=1.206 p=0.7184 (n events=7)
+
+=== SCCS pathogen components (M1), Holm across 14 ===
+[SCCS | Component leishmanias | Y1] n=179 ev=28 OR=1.205 95%CI(0.778,1.867) p=0.4042 p_LRT=0.383 BF01=9.14 AME=0.0212 [ML logit]
+[SCCS | Component trypanosomes | Y1] n=179 ev=28 OR=0.996 95%CI(0.539,1.843) p=0.991 p_LRT=0.9882 BF01=13.4 AME=-0.0004 [ML logit]
+[SCCS | Component malaria | Y1] n=179 ev=28 OR=1.177 95%CI(0.735,1.886) p=0.497 p_LRT=0.5168 BF01=10.8 AME=0.0186 [ML logit]
+[SCCS | Component schistosomes | Y1] n=179 ev=28 OR=1.667 95%CI(1.202,2.310) p=0.002164 p_LRT=0.01276 BF01=0.602 AME=0.0558 [ML logit]
+[SCCS | Component filariae | Y1] n=179 ev=28 OR=1.244 95%CI(0.744,2.081) p=0.4043 p_LRT=0.3451 BF01=8.57 AME=0.0249 [ML logit]
+[SCCS | Component spirochetes | Y1] n=179 ev=28 OR=1.387 95%CI(0.919,2.092) p=0.1194 p_LRT=0.1902 BF01=5.67 AME=0.0370 [ML logit]
+[SCCS | Component leprosy | Y1] n=179 ev=28 OR=1.202 95%CI(0.758,1.906) p=0.4334 p_LRT=0.4378 BF01=9.9 AME=0.0210 [ML logit]
+[SCCS | Component leishmanias | Y2] n=169 ev=18 OR=1.085 95%CI(0.707,1.665) p=0.7098 p_LRT=0.7483 BF01=12.3 AME=0.0071 [ML logit]
+[SCCS | Component trypanosomes | Y2] n=169 ev=18 OR=0.685 95%CI(0.323,1.453) p=0.3242 p_LRT=0.2458 BF01=6.63 AME=-0.0329 [ML logit]
+[SCCS | Component malaria | Y2] n=169 ev=18 OR=1.120 95%CI(0.702,1.787) p=0.6342 p_LRT=0.7028 BF01=12.1 AME=0.0099 [ML logit]
+[SCCS | Component schistosomes | Y2] n=169 ev=18 OR=2.074 95%CI(1.425,3.019) p=0.0001394 p_LRT=0.002308 BF01=0.125 AME=0.0591 [ML logit]
+[SCCS | Component filariae | Y2] n=169 ev=18 OR=1.583 95%CI(0.957,2.619) p=0.07394 p_LRT=0.1123 BF01=3.68 AME=0.0397 [ML logit]
+[SCCS | Component spirochetes | Y2] n=169 ev=18 OR=1.415 95%CI(0.882,2.271) p=0.1501 p_LRT=0.2302 BF01=6.33 AME=0.0302 [ML logit]
+[SCCS | Component leprosy | Y2] n=169 ev=18 OR=1.010 95%CI(0.594,1.715) p=0.9718 p_LRT=0.9723 BF01=13 AME=0.0008 [ML logit]
+  Y1 leishmanias: OR=1.205 p=0.4042 p_holm=1
+  Y1 trypanosomes: OR=0.996 p=0.991 p_holm=1
+  Y1 malaria: OR=1.177 p=0.497 p_holm=1
+  Y1 schistosomes: OR=1.667 p=0.002164 p_holm=0.02813
+  Y1 filariae: OR=1.244 p=0.4043 p_holm=1
+  Y1 spirochetes: OR=1.387 p=0.1194 p_holm=1
+  Y1 leprosy: OR=1.202 p=0.4334 p_holm=1
+  Y2 leishmanias: OR=1.085 p=0.7098 p_holm=1
+  Y2 trypanosomes: OR=0.685 p=0.3242 p_holm=1
+  Y2 malaria: OR=1.120 p=0.6342 p_holm=1
+  Y2 schistosomes: OR=2.074 p=0.0001394 p_holm=0.001951
+  Y2 filariae: OR=1.583 p=0.07394 p_holm=0.8873
+  Y2 spirochetes: OR=1.415 p=0.1501 p_holm=1
+  Y2 leprosy: OR=1.010 p=0.9718 p_holm=1
+
+=== SCCS sensitivity ===
+[SCCS | S1 excl South Asia | Y1] n=170 ev=24 OR=1.653 95%CI(1.051,2.600) p=0.0296 p_LRT=0.05843 BF01=2.18 AME=0.0532 [ML logit]
+[SCCS | S2 excl sub-Saharan Africa | Y1] n=140 ev=15 OR=1.566 95%CI(0.907,2.703) p=0.1071 p_LRT=0.2128 BF01=5.45 AME=0.0370 [ML logit]
+[SCCS | S3 excl both | Y1] n=131 ev=11 OR=1.557 95%CI(0.906,2.675) p=0.1088 p_LRT=0.2715 BF01=6.25 AME=0.0307 [ML logit]
+[SCCS | S1 excl South Asia | Y2] n=163 ev=17 OR=1.701 95%CI(0.945,3.061) p=0.07628 p_LRT=0.07698 BF01=2.67 AME=0.0451 [ML logit]
+[SCCS | S2 excl sub-Saharan Africa | Y2] n=131 ev=6 OR=0.978 95%CI(0.565,1.693) p=0.9364 p_LRT=0.9649 BF01=11.4 AME=-0.0009 [ML logit]
+[SCCS | S3 excl both | Y2] n=125 ev=5 OR=1.233 95%CI(0.663,2.295) p=0.5083 p_LRT=0.7038 BF01=10.4 AME=0.0078 [ML logit]
+[SCCS | S4 Y1 incl. secondary caste | Y1s] n=179 ev=28 OR=1.562 95%CI(1.013,2.409) p=0.04367 p_LRT=0.07788 BF01=2.83 AME=0.0501 [ML logit]
+[SCCS | S5 occupational caste (2,4) | Y4] n=176 ev=25 OR=1.450 95%CI(0.910,2.310) p=0.1181 p_LRT=0.1599 BF01=4.94 AME=0.0390 [ML logit]
+
+=== Moran's I ===
+Moran SCCS Y1 invdist M1 Pearson residuals: I=0.0237 E[I]=-0.0057 p=0.0095
+Moran SCCS Y1 invdist raw outcome: I=0.0687 E[I]=-0.0058 p=0.0001
+Moran SCCS Y1 invdist pathogen predictor: I=0.2741 E[I]=-0.0057 p=0.0001
+Moran SCCS Y1 knn10 M1 Pearson residuals: I=0.0641 E[I]=-0.0054 p=0.0236
+Moran SCCS Y1 knn10 raw outcome: I=0.1635 E[I]=-0.0057 p=0.0001
+Moran SCCS Y1 knn10 pathogen predictor: I=0.6544 E[I]=-0.0049 p=0.0001
+Moran SCCS Y2 invdist M1 Pearson residuals: I=0.0470 E[I]=-0.0058 p=0.0014
+Moran SCCS Y2 invdist raw outcome: I=0.0845 E[I]=-0.0060 p=0.0001
+Moran SCCS Y2 invdist pathogen predictor: I=0.2788 E[I]=-0.0059 p=0.0001
+Moran SCCS Y2 knn10 M1 Pearson residuals: I=0.1257 E[I]=-0.0063 p=0.0008
+Moran SCCS Y2 knn10 raw outcome: I=0.2183 E[I]=-0.0064 p=0.0001
+Moran SCCS Y2 knn10 pathogen predictor: I=0.6423 E[I]=-0.0060 p=0.0001
+
+=== EA: proxy calibration on SCCS (no outcome used) ===
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         12.5838      0.183     68.650      0.000      12.222      12.945
+temp           0.0068      0.375      0.018      0.985      -0.732       0.746
+precip        -1.0326      0.255     -4.049      0.000      -1.536      -0.529
+npp           -0.0978      0.241     -0.406      0.686      -0.574       0.378
+abs_lat       -3.3007      0.413     -7.997      0.000      -4.115      -2.486
+==============================================================================
+in-sample R2=0.576  adj R2=0.566
+10-fold CV R2 = 0.561
+  Spearman path_total vs temp: rho=0.574
+  Spearman path_total vs precip: rho=0.222
+  Spearman path_total vs npp: rho=0.233
+  Spearman path_total vs abs_lat: rho=-0.655
+
+=== EA MODELS ===
+[EA | EA M0 proxy unadjusted | Y1] n=1094 ev=163 OR=2.772 95%CI(1.489,5.159) p=0.0013 p_LRT=9.21e-20 BF01=3.51e-17 AME=0.1204 [ML logit]
+[EA | EA M1 proxy | Y1] n=1042 ev=153 OR=3.466 95%CI(1.894,6.343) p=5.573e-05 p_LRT=1.764e-19 BF01=6.52e-17 AME=0.1191 [ML logit]
+[EA | EA M2 proxy +region FE | Y1] n=1042 ev=153 OR=4.776 95%CI(3.302,6.909) p=1.027e-16 p_LRT=2.812e-19 BF01=1.03e-16 AME=0.1206 [ML logit]
+[EA | EA M1 temperature only | Y1] n=1051 ev=153 OR=1.942 95%CI(1.025,3.678) p=0.04177 p_LRT=2.029e-06 BF01=0.000408 AME=0.0687 [ML logit]
+[EA | EA M1 -|latitude| only | Y1] n=1051 ev=153 OR=2.154 95%CI(1.399,3.318) p=0.000497 p_LRT=1.697e-09 BF01=4.26e-07 AME=0.0781 [ML logit]
+[EA | EA M5 +spatial lag | Y1] n=1042 ev=153 OR=2.259 95%CI(1.458,3.499) p=0.0002624 p_LRT=1.348e-05 BF01=0.00249 AME=0.0478 [ML logit]
+[EA | EA M6 +family lag | Y1] n=1042 ev=153 OR=2.512 95%CI(2.024,3.117) p=5.947e-17 p_LRT=5.495e-09 BF01=1.33e-06 AME=0.0681 [ML logit]
+[EA | EA S1 excl South Asia | Y1] n=1005 ev=132 OR=4.441 95%CI(2.408,8.189) p=1.796e-06 p_LRT=3.572e-22 BF01=1.39e-19 AME=0.1338 [ML logit]
+[EA | EA S2 excl SSA | Y1] n=658 ev=48 OR=1.789 95%CI(0.938,3.410) p=0.07729 p_LRT=0.007629 BF01=0.73 AME=0.0302 [ML logit]
+[EA | EA S3 excl both | Y1] n=621 ev=27 OR=1.628 95%CI(0.877,3.022) p=0.1224 p_LRT=0.0627 BF01=4.41 AME=0.0177 [ML logit]
+[EA | EA M0 proxy unadjusted | Y2] n=1034 ev=103 OR=3.651 95%CI(1.747,7.630) p=0.0005724 p_LRT=5.53e-18 BF01=1.95e-15 AME=0.1083 [ML logit]
+[EA | EA M1 proxy | Y2] n=985 ev=96 OR=4.599 95%CI(2.114,10.009) p=0.0001199 p_LRT=6.401e-18 BF01=2.2e-15 AME=0.1053 [ML logit]
+[EA | EA M2 proxy +region FE | Y2] n=985 ev=96 OR=4.760 95%CI(3.030,7.908) p=1.929e-14 p_LRT=1.929e-14 BF01=5.9e-12 AME=0.0844 [Firth penalised logit (PLR p, profile CI)]
+[EA | EA M1 temperature only | Y2] n=994 ev=96 OR=1.798 95%CI(0.819,3.947) p=0.1438 p_LRT=0.0004525 BF01=0.0672 AME=0.0449 [ML logit]
+[EA | EA M1 -|latitude| only | Y2] n=994 ev=96 OR=2.129 95%CI(1.162,3.900) p=0.01443 p_LRT=8.991e-07 BF01=0.000181 AME=0.0567 [ML logit]
+[EA | EA M5 +spatial lag | Y2] n=985 ev=96 OR=2.126 95%CI(1.209,3.739) p=0.008849 p_LRT=0.001494 BF01=0.203 AME=0.0285 [ML logit]
+[EA | EA M6 +family lag | Y2] n=985 ev=96 OR=2.664 95%CI(1.533,4.630) p=0.0005122 p_LRT=4.897e-06 BF01=0.000919 AME=0.0470 [ML logit]
+[EA | EA S1 excl South Asia | Y2] n=967 ev=94 OR=4.909 95%CI(2.302,10.467) p=3.82e-05 p_LRT=3.047e-18 BF01=1.05e-15 AME=0.1097 [ML logit]
+[EA | EA S2 excl SSA | Y2] n=629 ev=19 OR=1.173 95%CI(0.439,3.131) p=0.7501 p_LRT=0.6038 BF01=21.9 AME=0.0042 [ML logit]
+[EA | EA S3 excl both | Y2] n=611 ev=17 OR=1.176 95%CI(0.414,3.338) p=0.7609 p_LRT=0.6147 BF01=21.8 AME=0.0040 [ML logit]
+[EA | EA S4 Y1 incl secondary | Y1s] n=1042 ev=153 OR=3.466 95%CI(1.894,6.343) p=5.573e-05 p_LRT=1.764e-19 BF01=6.52e-17 AME=0.1191 [ML logit]
+[EA | EA S5 occupational caste | Y4] n=1012 ev=123 OR=3.264 95%CI(1.648,6.464) p=0.0006921 p_LRT=3.97e-15 BF01=1.26e-12 AME=0.0956 [ML logit]
+[SCCS | SCCS M1 with climate proxy (diagnostic) | Y1] n=178 ev=28 OR=2.444 95%CI(1.334,4.478) p=0.003832 p_LRT=0.004011 BF01=0.213 AME=0.0975 [ML logit]
+[SCCS | SCCS M1 with climate proxy (diagnostic) | Y2] n=168 ev=18 OR=2.870 95%CI(1.277,6.452) p=0.01075 p_LRT=0.005469 BF01=0.273 AME=0.0881 [ML logit]
+[EA ordinal Y3] n=1042 OR=3.102 p_model=1.182e-13 p_cluster=3.72e-05
+
+=== EA Moran's I ===
+Moran EA Y1 invdist M1 Pearson residuals: I=0.0841 E[I]=-0.0010 p=0.0001
+Moran EA Y1 invdist raw outcome: I=0.2042 E[I]=-0.0013 p=0.0001
+Moran EA Y1 invdist pathogen predictor: I=0.4886 E[I]=-0.0010 p=0.0001
+Moran EA Y1 knn10 M1 Pearson residuals: I=0.2891 E[I]=-0.0011 p=0.0001
+Moran EA Y1 knn10 raw outcome: I=0.4950 E[I]=-0.0008 p=0.0001
+Moran EA Y1 knn10 pathogen predictor: I=0.9447 E[I]=-0.0009 p=0.0001
+Moran EA Y2 invdist M1 Pearson residuals: I=0.0721 E[I]=-0.0009 p=0.0022
+Moran EA Y2 invdist raw outcome: I=0.2447 E[I]=-0.0011 p=0.0001
+Moran EA Y2 invdist pathogen predictor: I=0.4939 E[I]=-0.0011 p=0.0001
+Moran EA Y2 knn10 M1 Pearson residuals: I=0.2446 E[I]=-0.0009 p=0.0001
+Moran EA Y2 knn10 raw outcome: I=0.5276 E[I]=-0.0010 p=0.0001
+Moran EA Y2 knn10 pathogen predictor: I=0.9466 E[I]=-0.0010 p=0.0001
+
+=== EA one-per-family resampling (1000 draws) ===
+{'outcome': 'Y1', 'draws_ok': 1000, 'n_per_draw': 161, 'OR_median': np.float64(4.223843578235298), 'OR_2_5': np.float64(2.4981717441359175), 'OR_97_5': np.float64(7.242533218269042), 'share_OR_gt1': np.float64(1.0), 'share_p_lt_05': np.float64(0.986)}
+{'outcome': 'Y2', 'draws_ok': 1000, 'n_per_draw': 159, 'OR_median': np.float64(7.420787916341495), 'OR_2_5': np.float64(3.549008874467552), 'OR_97_5': np.float64(14.596144783568773), 'share_OR_gt1': np.float64(1.0), 'share_p_lt_05': np.float64(0.996)}
+
+=== POST HOC (not pre-registered) ===
+[SCCS | POSTHOC schistosomes +region FE | Y1] n=179 ev=28 OR=1.899 95%CI(1.078,3.345) p=0.02645 p_LRT=0.02762 BF01=1.18 AME=0.0602 [ML logit]
+[SCCS | POSTHOC schistosomes excl SSA | Y1] n=140 ev=15 OR=1.286 95%CI(0.774,2.139) p=0.3314 p_LRT=0.3048 BF01=6.99 AME=0.0208 [ML logit]
+[SCCS | POSTHOC leprosy +region FE | Y1] n=179 ev=28 OR=1.262 95%CI(0.817,1.950) p=0.2944 p_LRT=0.3911 BF01=9.26 AME=0.0229 [ML logit]
+[EA | POSTHOC EA proxy +Murdock subregion FE | Y1] n=1042 ev=153 OR=2.841 95%CI(1.015,8.311) p=0.04679 p_LRT=0.04679 BF01=4.47 AME=0.0758 [Firth penalised logit (PLR p, profile CI)]
+[EA | POSTHOC EA excl all Murdock-Africa | Y1] n=724 ev=100 OR=5.366 95%CI(2.521,11.420) p=1.302e-05 p_LRT=1.461e-21 BF01=4.75e-19 AME=0.1192 [ML logit]
+[EA | POSTHOC EA excl Africa + Circum-Med | Y1] n=601 ev=35 OR=0.643 95%CI(0.304,1.358) p=0.2468 p_LRT=0.1681 BF01=9.48 AME=-0.0170 [ML logit]
+[SCCS | POSTHOC M2 + abs lat | Y1] n=179 ev=28 OR=1.280 95%CI(0.681,2.405) p=0.4436 p_LRT=0.575 BF01=11.4 AME=0.0225 [ML logit]
+[SCCS | POSTHOC schistosomes +region FE | Y2] n=169 ev=18 OR=2.385 95%CI(1.256,4.878) p=0.007342 p_LRT=0.007342 BF01=0.357 AME=0.0644 [Firth penalised logit (PLR p, profile CI)]
+[SCCS | POSTHOC schistosomes excl SSA | Y2] n=131 ev=6 OR=1.481 95%CI(0.934,2.350) p=0.0953 p_LRT=0.2334 BF01=5.63 AME=0.0163 [ML logit]
+[SCCS | POSTHOC leprosy +region FE | Y2] n=169 ev=18 OR=1.141 95%CI(0.622,2.122) p=0.6691 p_LRT=0.6691 BF01=11.9 AME=0.0109 [Firth penalised logit (PLR p, profile CI)]
+[EA | POSTHOC EA proxy +Murdock subregion FE | Y2] n=985 ev=96 OR=1.021 95%CI(0.222,4.604) p=0.9788 p_LRT=0.9788 BF01=31.4 AME=0.0011 [Firth penalised logit (PLR p, profile CI)]
+[EA | POSTHOC EA excl all Murdock-Africa | Y2] n=687 ev=63 OR=7.298 95%CI(2.673,19.926) p=0.0001051 p_LRT=7.161e-20 BF01=2.17e-17 AME=0.1034 [ML logit]
+[EA | POSTHOC EA excl Africa + Circum-Med | Y2] n=576 ev=10 OR=0.165 95%CI(0.026,1.035) p=0.05442 p_LRT=0.003169 BF01=0.309 AME=-0.0249 [ML logit]
+[SCCS | POSTHOC M2 + abs lat | Y2] n=169 ev=18 OR=1.129 95%CI(0.439,2.986) p=0.7993 p_LRT=0.7993 BF01=12.6 AME=0.0095 [Firth penalised logit (PLR p, profile CI)]
+EA proxy coefficients: proxy = const + b*z(temp,precip,npp,abs_lat); see calibration table above
+done

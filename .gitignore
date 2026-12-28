@@ -1,2 +1,5 @@
 __pycache__/
 .pytest_cache/
+
+# D-PLACE raw clone (836 MB): git clone https://github.com/D-PLACE/dplace-data && git -C dplace-data checkout 9bfed2c
+research_notes/**/dplace_raw/

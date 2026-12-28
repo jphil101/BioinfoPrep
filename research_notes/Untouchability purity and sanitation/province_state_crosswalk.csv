@@ -1,0 +1,24 @@
+state2011,region_zonal_council,flu1918_province,flu_mapping,plague_E2a_unit,plague_E2b_unit,plague_mapping,note
+Jammu and Kashmir,Northern,,none,Jammu and Kashmir (state),Jammu and Kashmir (state),dominant,Princely state; no 1918 influenza figure in Guha Table 1
+Himachal Pradesh,Northern,Punjab,mixed,Punjab,Punjab,mixed,Kangra/Shimla were British Punjab; most hill areas were princely Punjab Hill States
+Punjab,Northern,Punjab,dominant,Punjab,Punjab,dominant,Princely Patiala etc. were a minority share
+Haryana,Northern,Punjab,dominant,Punjab,Punjab,dominant,Ambala/Hisar/Rohtak/Karnal/Gurgaon divisions of British Punjab
+Delhi,Northern,Delhi,dominant,Punjab,Delhi,mixed,Delhi was in Punjab until 1912; E2a uses Punjab
+Rajasthan,Northern,,none,Rajputana Agency,Rajputana Agency,dominant,Rajputana princely states; Ajmer-Merwara (British) <5% of population
+Uttar Pradesh,Central,United Provinces,dominant,United Provinces,United Provinces,dominant,"Rampur, Benares, Tehri states small"
+Uttarakhand,Central,United Provinces,dominant,United Provinces,United Provinces,dominant,Kumaon & Dehradun British; Tehri Garhwal princely
+Madhya Pradesh,Central,Central Provinces and Berar,mixed,Central Provinces and Berar,Central Provinces and Berar,mixed,Mahakoshal was CP; Malwa/Gwalior/Bhopal/Bundelkhand/Rewa were Central India Agency (princely)
+Chhattisgarh,Central,Central Provinces and Berar,dominant,Central Provinces and Berar,Central Provinces and Berar,dominant,"Chhattisgarh division of CP; feudatory states (Bastar, Surguja...) were a minority"
+Bihar,Eastern,Bihar and Orissa,dominant,Bengal + Bihar and Orissa (pooled),Bihar and Orissa,dominant,Part of Bengal Presidency until 1912
+Jharkhand,Eastern,Bihar and Orissa,dominant,Bengal + Bihar and Orissa (pooled),Bihar and Orissa,dominant,Chota Nagpur division
+Odisha,Eastern,Bihar and Orissa,mixed,Bengal + Bihar and Orissa (pooled),Bihar and Orissa,mixed,Orissa division + Orissa feudatory states + Ganjam/Koraput from Madras
+West Bengal,Eastern,Bengal,dominant,Bengal + Bihar and Orissa (pooled),Bengal,dominant,Cooch Behar princely small
+Gujarat,Western,Bombay,mixed,Bombay,Bombay,mixed,British districts + Baroda + Kathiawar/Cutch states (large princely share)
+Maharashtra,Western,Bombay,dominant,Bombay,Bombay,dominant,Western Maharashtra/Konkan/Khandesh = Bombay; Vidarbha = CP&Berar; Marathwada = Hyderabad
+Goa,Western,,none,,,none,Portuguese India
+Andhra Pradesh,Southern,Madras,mixed,Madras,Madras,mixed,Undivided AP: coastal Andhra & Rayalaseema = Madras; Telangana = Hyderabad
+Karnataka,Southern,,none,Mysore,Mysore,mixed,Mysore princely state core; N. Karnataka = Bombay; Bellary/S. Kanara = Madras; NE = Hyderabad
+Kerala,Southern,,none,,,none,"Travancore & Cochin (princely, ~2/3) + Malabar (Madras); no princely series"
+Tamil Nadu,Southern,Madras,dominant,Madras,Madras,dominant,Pudukkottai princely small
+Assam,North-Eastern,Assam,dominant,Assam,Assam,dominant,1918 Assam province incl. Sylhet (now Bangladesh)
+Nagaland,North-Eastern,Assam,mixed,Assam,Assam,mixed,Naga Hills district of Assam (excluded area; weak registration)
