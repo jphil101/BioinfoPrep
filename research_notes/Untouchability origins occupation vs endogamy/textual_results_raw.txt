@@ -1,0 +1,186 @@
+=== DATA
+text-level rows: 120; castes: 39; castes with occupation: 24; castes with primary parentage (end_index): 20
+status distribution (caste level): {1: 29, 2: 7, 3: 3}
+occupation contact distribution: {0.0: 8, 1.0: 10, 2.0: 6, nan: 15}
+
+=== PRIMARY FAMILY (caste level)
+--- Primary (pre-registered)
+  P1 tau_b(status, occ_contact) = 0.466, n=24, p=0.01341 [Monte Carlo (200000)]; Spearman rho=0.494
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.4644 [Monte Carlo (200000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.0402, 0.4644, 0.0395, 0.2811]
+  bootstrap 95% CI tau P1: [0.097, 0.739] (9999 valid resamples); P2: [-0.318, 0.608] (9865)
+  MDE (80% power, two-sided .05) for tau: P1 n=24: 0.409; P2 n=20: 0.454
+  Fisher P3 power at OR=10 (n_exposed=6, n_unexposed=18, p0=0.020): 0.063
+  Fisher P4 power at OR=10 (n_exposed=9, n_unexposed=28, p0=0.036): 0.399
+
+=== MODEL COMPARISON on common subset (status, occ and primary parentage all known)
+subset: caste_name_normalized  status_rank  occ  prat  gap
+               Ambastha            1  1.0     0  2.0
+                   Ugra            2  1.0     0  2.0
+                 Nisada            1  1.0     0  3.0
+                   Suta            1  0.0     1  1.0
+                Magadha            1  0.0     1  1.0
+                Ayogava            2  0.0     1  1.0
+                 Ksattr            1  1.0     1  2.0
+              Vaidehaka            1  0.0     1  2.0
+                Candala            3  2.0     1  3.0
+-- ordinal logit
+   M_occ: logLik=-6.400 k=3 AIC=18.80 BIC=19.39 AICw=0.647 BICw=0.684 beta={'occ': np.float64(1.919)} separation/convergence flag=False
+   M_end: logLik=-7.248 k=4 AIC=22.50 BIC=23.28 AICw=0.102 BICw=0.098 beta={'prat': np.float64(0.958), 'gap': np.float64(0.973)} separation/convergence flag=False
+   M_joint: logLik=-5.344 k=5 AIC=20.69 BIC=21.67 AICw=0.252 BICw=0.218 beta={'occ': np.float64(17.333), 'prat': np.float64(0.951), 'gap': np.float64(-15.22)} separation/convergence flag=True
+   Vuong M_occ vs M_end: LR=0.848, z=0.735, p=0.4622; Schwarz-corrected z=1.688, p=0.0914 (positive favours first model)
+-- linear fallback (Gaussian ML)
+   M_occ: logLik=-7.613 k=3 AIC=21.23 BIC=21.82 AICw=0.635 BICw=0.673 beta={'Intercept': np.float64(1.056), 'occ': np.float64(0.583)} separation/convergence flag=False
+   M_end: logLik=-8.485 k=4 AIC=24.97 BIC=25.76 AICw=0.098 BICw=0.094 beta={'Intercept': np.float64(0.361), 'prat': np.float64(0.444), 'gap': np.float64(0.417)} separation/convergence flag=False
+   M_joint: logLik=-6.476 k=5 AIC=22.95 BIC=23.94 AICw=0.268 BICw=0.233 beta={'Intercept': np.float64(1.111), 'occ': np.float64(1.0), 'prat': np.float64(0.444), 'gap': np.float64(-0.333)} separation/convergence flag=False
+   Vuong M_occ vs M_end: LR=0.871, z=0.711, p=0.4770; Schwarz-corrected z=1.608, p=0.1078 (positive favours first model)
+
+=== TEXT-LEVEL SENSITIVITY (cluster-robust SE by caste)
+  status ~ occ: n=30, clusters=24; Intercept=0.993 (SE 0.103, p=0.0000); occ=0.569 (SE 0.185, p=0.0021)
+  status ~ prat + gap: n=89, clusters=23; Intercept=0.237 (SE 0.505, p=0.6391); prat=0.421 (SE 0.282, p=0.1356); gap=0.404 (SE 0.273, p=0.1387)
+  status ~ occ + prat + gap: n=15, clusters=10; Intercept=0.373 (SE 0.660, p=0.5718); occ=0.709 (SE 0.293, p=0.0156); prat=0.509 (SE 0.420, p=0.2247); gap=0.108 (SE 0.285, p=0.7057)
+  status ~ prat + gap + text fixed effects: n=89, clusters=23; Intercept=0.036 (SE 0.646, p=0.9555); prat=0.423 (SE 0.301, p=0.1603); gap=0.408 (SE 0.292, p=0.1628)
+  lowest ~ prat + gap  [check for separation]: n=89, clusters=23; Intercept=-144.297 (SE 3.592, p=0.0000); prat=41.275 (SE 1.269, p=0.0000); gap=41.030 (SE 1.172, p=0.0000)
+  (logit lowest ~ occ not run at text level: all lowest rows with known occupation have occ=2 -> separation; see P3)
+
+=== PRE-REGISTERED SENSITIVITY ANALYSES (20,000 permutations each)
+--- S1 status incl. generic class markers
+  P1 tau_b(status, occ_contact) = 0.128, n=24, p=0.5085 [Monte Carlo (20000)]; Spearman rho=0.146
+  P2 tau_b(status, end_index)   = 0.493, n=20, p=0.016 [Monte Carlo (20000)]; Spearman rho=0.515
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.5085, 0.048, 0.0395, 0.2811]
+--- S2 secondary mixtures via pratiloma_lineage
+  P1 tau_b(status, occ_contact) = 0.466, n=24, p=0.01385 [Monte Carlo (20000)]; Spearman rho=0.494
+  P2 tau_b(status, end_index)   = 0.206, n=37, p=0.1892 [Monte Carlo (20000)]; Spearman rho=0.222
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.0415, 0.2811, 0.0395, 0.2811]
+--- S3a medicine coded 0
+  P1 tau_b(status, occ_contact) = 0.494, n=24, p=0.0071 [Monte Carlo (20000)]; Spearman rho=0.521
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.4642 [Monte Carlo (20000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.0284, 0.4642, 0.0296, 0.2811]
+--- S3b medicine coded 2
+  P1 tau_b(status, occ_contact) = 0.415, n=24, p=0.02715 [Monte Carlo (20000)]; Spearman rho=0.439
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.4698 [Monte Carlo (20000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 4], [0, 17]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=27.22, p=0.01729
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.0814, 0.4698, 0.0692, 0.2811]
+--- S4 minimum occupation code
+  P1 tau_b(status, occ_contact) = 0.494, n=24, p=0.0081 [Monte Carlo (20000)]; Spearman rho=0.521
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.4661 [Monte Carlo (20000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.0324, 0.4661, 0.0324, 0.2811]
+--- S5 inferred occupations set to NA
+  P1 tau_b(status, occ_contact) = 0.436, n=23, p=0.02735 [Monte Carlo (20000)]; Spearman rho=0.457
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.466 [Monte Carlo (20000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 2], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=51.80, p=0.005647
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.082, 0.466, 0.0226, 0.2811]
+--- S6 Manu only (own parentage, occupation, status)
+  P1 tau_b(status, occ_contact) = 0.466, n=24, p=0.01355 [Monte Carlo (20000)]; Spearman rho=0.494
+  P2 tau_b(status, end_index)   = 0.166, n=9, p=0.6786 [exact enumeration (362880)]; Spearman rho=0.207
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[1, 5], [2, 18]], OR(Haldane)=2.02, p=1
+  Holm-adjusted p (P1..P4): [0.0406, 1.0, 0.0395, 1.0]
+--- S7 VERIFIED rows only
+  P1 tau_b(status, occ_contact) = 0.466, n=24, p=0.0109 [Monte Carlo (20000)]; Spearman rho=0.494
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.4634 [Monte Carlo (20000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 8], [1, 26]], OR(Haldane)=5.20, p=0.1718
+  Holm-adjusted p (P1..P4): [0.0395, 0.4634, 0.0395, 0.3436]
+--- S8 status from mixed-caste chapters only (post-plan addition: search effort was asymmetric)
+  P1 tau_b(status, occ_contact) = 0.451, n=24, p=0.01985 [Monte Carlo (20000)]; Spearman rho=0.483
+  P2 tau_b(status, end_index)   = 0.159, n=20, p=0.4675 [Monte Carlo (20000)]; Spearman rho=0.175
+  P3 Fisher lowest vs occ==2: table [[3, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=37.00, p=0.009881
+  P4 Fisher lowest vs pratiloma_major: table [[2, 7], [1, 27]], OR(Haldane)=6.11, p=0.1405
+  Holm-adjusted p (P1..P4): [0.0595, 0.4675, 0.0395, 0.2811]
+--- Influence: drop Candala
+  P1 tau_b(status, occ_contact) = 0.407, n=23, p=0.03825 [Monte Carlo (20000)]; Spearman rho=0.429
+  P2 tau_b(status, end_index)   = -0.074, n=19, p=0.7932 [Monte Carlo (20000)]; Spearman rho=-0.077
+  P3 Fisher lowest vs occ==2: table [[2, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=26.43, p=0.03953
+  P4 Fisher lowest vs pratiloma_major: table [[1, 7], [1, 27]], OR(Haldane)=3.67, p=0.4
+  Holm-adjusted p (P1..P4): [0.153, 0.8, 0.153, 0.8]
+--- Influence: drop Candala+Svapaka
+  P1 tau_b(status, occ_contact) = 0.331, n=22, p=0.1177 [Monte Carlo (20000)]; Spearman rho=0.346
+  P2 tau_b(status, end_index)   = -0.074, n=19, p=0.7976 [Monte Carlo (20000)]; Spearman rho=-0.077
+  P3 Fisher lowest vs occ==2: table [[1, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=15.86, p=0.1818
+  P4 Fisher lowest vs pratiloma_major: table [[1, 7], [0, 27]], OR(Haldane)=11.00, p=0.2286
+  Holm-adjusted p (P1..P4): [0.4708, 0.7976, 0.5455, 0.5455]
+--- Influence: drop Candala+Svapaka+Antyavasayin
+  P1 tau_b(status, occ_contact) = 0.228, n=21, p=0.2916 [Monte Carlo (20000)]; Spearman rho=0.238
+  P2 tau_b(status, end_index)   = -0.074, n=19, p=0.7931 [Monte Carlo (20000)]; Spearman rho=-0.077
+  P3 Fisher lowest vs occ==2: table [[0, 3], [0, 18]] (rows: exposed/unexposed; cols: lowest/not), OR(Haldane)=5.29, p=1
+  P4 Fisher lowest vs pratiloma_major: table [[0, 7], [0, 27]], OR(Haldane)=3.67, p=1
+  Holm-adjusted p (P1..P4): [1.0, 1.0, 1.0, 1.0]
+
+=== STABILITY: parentage vs occupation across texts (descriptive)
+castes with >=3 text rows: 14; mean share of rows agreeing with modal parentage = 0.697; castes with >1 parentage variant: 11/14
+castes with occupation in >=2 texts: ['Ayogava', 'Candala', 'Magadha', 'Pulkasa', 'Suta', 'Vaidehaka']
+  Ayogava: occupation by text: M=carpentry(0); Vi=stage performance(0) | parentage by same texts: M=Sudra x Vaisya; Vi=Sudra x Vaisya
+  Candala: occupation by text: M=corpse/execution(2); Vi=corpse/execution(2) | parentage by same texts: M=Sudra x Brahmin; Vi=Sudra x Brahmin
+  Magadha: occupation by text: M=trade(0); Vi=praise/bard(0) | parentage by same texts: M=Vaisya x Ksatriya; Vi=Sudra x Ksatriya
+  Pulkasa: occupation by text: M=hunting/trapping(1); Vi=hunting/trapping(1) | parentage by same texts: M=Nisada x Sudra; Vi=Vaisya x Ksatriya
+  Suta: occupation by text: M=chariot/horses(0); Vi=chariot/horses(0) | parentage by same texts: M=Ksatriya x Brahmin; Vi=Ksatriya x Brahmin
+  Vaidehaka: occupation by text: M=attending women(0); Vi=keeping women(0) | parentage by same texts: M=Vaisya x Brahmin; Vi=Vaisya x Brahmin
+
+=== CHRONOLOGY (candala_chronology.csv): earliest attestation of each kind of definition
+-- all groups; all rows
+   birth (any)                           : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: karmic/hereditary              : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: mixed parentage                : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   birth: pratiloma parentage            : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   impurity/avoidance rule               : earliest by lower-bound dates -600 (C12 Gautama Dharmasutra 14.30; 15.24; 16.19); by upper-bound dates -150 (C09 Apastamba Dharmasutra 2.2.8-9)
+   occupation (any)                      : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   occupation: corpse/execution/burial   : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   residence segregation                 : earliest by lower-bound dates -300 (C21 Arthasastra 2.4.23); by upper-bound dates 300 (C21 Arthasastra 2.4.23)
+-- all groups; excl. UNVERIFIED
+   birth (any)                           : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: karmic/hereditary              : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: mixed parentage                : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   birth: pratiloma parentage            : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   impurity/avoidance rule               : earliest by lower-bound dates -600 (C12 Gautama Dharmasutra 14.30; 15.24; 16.19); by upper-bound dates -150 (C09 Apastamba Dharmasutra 2.2.8-9)
+   occupation (any)                      : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   occupation: corpse/execution/burial   : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   residence segregation                 : earliest by lower-bound dates -300 (C21 Arthasastra 2.4.23); by upper-bound dates 300 (C21 Arthasastra 2.4.23)
+-- all groups; VERIFIED only
+   birth (any)                           : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: karmic/hereditary              : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: mixed parentage                : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   birth: pratiloma parentage            : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   impurity/avoidance rule               : earliest by lower-bound dates -600 (C12 Gautama Dharmasutra 14.30; 15.24; 16.19); by upper-bound dates -150 (C09 Apastamba Dharmasutra 2.2.8-9)
+   occupation (any)                      : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   occupation: corpse/execution/burial   : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   residence segregation                 : earliest by lower-bound dates -300 (C21 Arthasastra 2.4.23); by upper-bound dates 300 (C21 Arthasastra 2.4.23)
+-- Candala rows only; all rows
+   birth (any)                           : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: karmic/hereditary              : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: mixed parentage                : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   birth: pratiloma parentage            : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   impurity/avoidance rule               : earliest by lower-bound dates -600 (C12 Gautama Dharmasutra 14.30; 15.24; 16.19); by upper-bound dates -150 (C09 Apastamba Dharmasutra 2.2.8-9)
+   occupation (any)                      : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   occupation: corpse/execution/burial   : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   residence segregation                 : earliest by lower-bound dates -300 (C21 Arthasastra 2.4.23); by upper-bound dates 300 (C21 Arthasastra 2.4.23)
+-- Candala rows only; excl. UNVERIFIED
+   birth (any)                           : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: karmic/hereditary              : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: mixed parentage                : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   birth: pratiloma parentage            : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   impurity/avoidance rule               : earliest by lower-bound dates -600 (C12 Gautama Dharmasutra 14.30; 15.24; 16.19); by upper-bound dates -150 (C09 Apastamba Dharmasutra 2.2.8-9)
+   occupation (any)                      : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   occupation: corpse/execution/burial   : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   residence segregation                 : earliest by lower-bound dates -300 (C21 Arthasastra 2.4.23); by upper-bound dates 300 (C21 Arthasastra 2.4.23)
+-- Candala rows only; VERIFIED only
+   birth (any)                           : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: karmic/hereditary              : earliest by lower-bound dates -700 (C02 Chandogya Upanisad 5.10.7); by upper-bound dates -400 (C02 Chandogya Upanisad 5.10.7)
+   birth: mixed parentage                : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   birth: pratiloma parentage            : earliest by lower-bound dates -600 (C11 Gautama Dharmasutra 4.17; 4.28); by upper-bound dates -150 (C11 Gautama Dharmasutra 4.17; 4.28)
+   impurity/avoidance rule               : earliest by lower-bound dates -600 (C12 Gautama Dharmasutra 14.30; 15.24; 16.19); by upper-bound dates -150 (C09 Apastamba Dharmasutra 2.2.8-9)
+   occupation (any)                      : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   occupation: corpse/execution/burial   : earliest by lower-bound dates -200 (C25 Manusmrti 10.55-56); by upper-bound dates 300 (C25 Manusmrti 10.55-56)
+   residence segregation                 : earliest by lower-bound dates -300 (C21 Arthasastra 2.4.23); by upper-bound dates 300 (C21 Arthasastra 2.4.23)

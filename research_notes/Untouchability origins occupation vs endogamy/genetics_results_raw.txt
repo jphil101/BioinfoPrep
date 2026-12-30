@@ -1,0 +1,110 @@
+==============================================================================
+DATASET
+==============================================================================
+rows: 83   papers: 5
+caste_category
+brahmin         7
+middle_obc     23
+other           5
+other_upper    10
+sc_dalit       14
+st_tribal      24
+
+rows with ANI%: 18 | with IBD score: 14 | with Y+mtDNA: 7
+
+==============================================================================
+G1  SEPARATE-ORIGIN TEST (Risley T3) — |ΔANI%| within- vs between-region
+==============================================================================
+groups with ANI%: 16  states: 8
+  within-region pairs n=24 mean|dANI|=7.08  between-region pairs n=96 mean|dANI|=11.16
+  observed (between - within) = +4.09 ANI points;  permutation p = 0.0867
+  -> positive means groups from the SAME state are more similar in ancestry than groups from different states
+
+  Risley contrast: SC-SC across regions n=5 mean=13.02  vs  SC-nonSC same region n=10 mean=7.54
+  difference = +5.48 ANI points (T3 predicts strongly NEGATIVE);  Mann-Whitney p = 0.2544
+  !! n1=5, n2=10 — smallest two-sided p a rank test could ever return with these n is 0.001; treat as DESCRIPTIVE ONLY
+
+  ANI% by caste category (Reich 2009 Table 2 groups):
+    brahmin      n= 1  mean ANI = 70.6%  range 70.6-70.6
+    middle_obc   n= 3  mean ANI = 46.9%  range 44.5-49.9
+    other_upper  n= 4  mean ANI = 56.0%  range 50.1-62.6
+    sc_dalit     n= 4  mean ANI = 45.7%  range 38.8-60.3
+    st_tribal    n= 4  mean ANI = 44.5%  range 40.7-51.0
+    upper (n=5, mean 58.9%) vs middle+SC (n=7, mean 46.2%): one-sided Mann-Whitney p = 0.0088
+
+==============================================================================
+G2  TIMING OF ENDOGAMY ONSET vs TEXTUAL CODIFICATION
+==============================================================================
+  Basu et al. 2016 endogamy onset = 70 generations before present
+  Monte-Carlo calendar date (g~U[25,32] y, 70 gens +-15%): median 24 CE (50% CI -204 to 245; 95% CI -657 to 640)   [negative = BCE]
+    P(onset BEFORE Dharmasutras c.300 BCE) = 0.171    P(after) = 0.829
+    P(onset BEFORE Manusmrti c.150 CE) = 0.648    P(after) = 0.352
+    P(onset BEFORE Faxian's eyewitness report c.400 CE) = 0.879    P(after) = 0.121
+  Moorjani et al. 2013 ANI-ASI admixture range: 1,900-4,200 years ago = 110 BCE to 2190 BCE (sampling ~2010)
+  Arunkumar et al. 2012 (Tamil Nadu, Y-chromosome BATWING): stratification 6-4 kya; no detectable
+    admixture across groups in the last ~3 kya
+  Narasimhan et al. 2019: Kalash ANI admixture 110 +- 12 generations (DATES)
+  NOTE: 70 generations is an onset of ENDOGAMY (cessation of mixing); 1,900-4,200 ya is the
+    ANI-ASI MIXTURE epoch. They are different events: mixing happened, then stopped.
+
+==============================================================================
+G3  FOUNDER-EVENT (IBD) STRENGTH BY CASTE CATEGORY / PATHOGEN CONTACT
+==============================================================================
+  N groups with IBD score = 14  (Nakatsuka 2017 Table 1)
+  !! SELECTION: Table 1 lists ONLY groups with census >1M AND IBD score above both Finns and
+     Ashkenazi Jews. Conditioning on a high IBD score makes this NOT a valid test of whether
+     founder-event strength differs by caste. Full 263-group list (Supp. Table 5) unavailable.
+  SC-Dalit groups in Table 1: 1  (Arunthathiyar)
+    SC median 1.30  vs non-SC median 2.30 (n=13)
+    NOT ESTIMABLE: with n1=1, n2=13 the smallest two-sided p a rank test could return is 0.143; no test performed (pre-registered rule).
+  pathogen-contact >=1: n=1   contact 0: n=13
+    NOT ESTIMABLE (pre-registered rule: need n>=3 per arm)
+  Minimum detectable effect: with n1=1-2 vs n2=12-13, even a 10-fold difference in IBD score
+    cannot reach p<0.05 in a rank test. Any null result here is a statement about the data, not the world.
+
+  PROXY (better powered): group-specific drift D from Reich 2009 Table 2, all Cline groups
+    brahmin      n= 1  median D = 0.0019
+    middle_obc   n= 3  median D = 0.0027
+    other        n= 2  median D = 0.0005
+    other_upper  n= 4  median D = 0.0023
+    sc_dalit     n= 4  median D = 0.0021
+    st_tribal    n= 4  median D = 0.0012
+    SC (n=4) vs rest (n=14): p = 0.7097
+
+==============================================================================
+G4  SEX-BIASED GENE FLOW (anuloma hypergamy)
+==============================================================================
+  N rank-aggregated units = 7 (Watkins 2008 Table 6; POOLED units, not jatis)
+  group_label                    region_state caste_category  y_fst_to_europeans  mtdna_fst_to_europeans  auto_dsw_to_europeans
+  Tamil Upper                      Tamil Nadu    other_upper              0.1730                  0.2059                 0.0026
+    NTS Upper Tamil Nadu (non-Tamil-speaking)    other_upper              0.1947                  0.2640                 0.0046
+ Tamil Middle                      Tamil Nadu     middle_obc              0.2737                  0.1861                 0.0037
+  Tamil Lower                      Tamil Nadu       sc_dalit              0.3652                  0.5951                 0.0052
+ Andhra Upper                  Andhra Pradesh    other_upper              0.1992                  0.3124                 0.0023
+Andhra Middle                  Andhra Pradesh     middle_obc              0.2527                  0.2401                 0.0041
+ Andhra Lower                  Andhra Pradesh       sc_dalit              0.2693                  0.3264                 0.0053
+  Spearman(rank, distance to Europeans) on Y          rho = +0.869  p = 0.0110  (n=7)
+  Spearman(rank, distance to Europeans) on mtDNA      rho = +0.472  p = 0.2844  (n=7)
+  Spearman(rank, distance to Europeans) on autosomal  rho = +0.756  p = 0.0493  (n=7)
+  (positive rho = lower-ranked groups are genetically further from West Eurasians)
+
+  Lower-vs-upper distance ratio within each state:
+    Tamil: Y lower/upper = 2.11x   mtDNA = 2.89x   autosomal = 2.00x
+    Andhra: Y lower/upper = 1.35x   mtDNA = 1.04x   autosomal = 2.30x
+
+  Wilcoxon signed-rank, Y vs mtDNA distance to Europeans across the 7 units: p = 0.2188
+    mean Y = 0.247  mean mtDNA = 0.304
+  CONFOUND (pre-declared): Y effective population size is ~1/4 of autosomal, so Y FST is inflated by drift
+    regardless of any social process. Only the DIRECTION of the rank correlation is interpretable.
+  Published values quoted for context (Watkins Table 9, Spearman rho of distance with caste rank,
+    Tamil-speaking castes): Y = 0.26, mtDNA = 0.10, 45 autosomal STRs = 0.06 (all p<0.01).
+  Watkins Table 7 AMOVA among-caste variance: Y 5.06%, mtDNA 2.41%, autosomal STRs 0.85%.
+
+==============================================================================
+MULTIPLE TESTING (Holm-Bonferroni over the pre-registered primary family)
+==============================================================================
+  G1b upper-vs-lower ANI           raw p = 0.0088   Holm-adjusted = 0.0265   SIGNIFICANT
+  G1 region permutation            raw p = 0.0867   Holm-adjusted = 0.1734   n.s.
+  G4 Y vs mtDNA                    raw p = 0.2188   Holm-adjusted = 0.2188   n.s.
+  G3a IBD by caste                 NOT ESTIMABLE (reported as a data gap, not as a null result)
+  G3b IBD by pathogen contact      NOT ESTIMABLE (reported as a data gap, not as a null result)

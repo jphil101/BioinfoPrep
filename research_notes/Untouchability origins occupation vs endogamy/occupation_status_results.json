@@ -1,0 +1,568 @@
+{
+ "H_occ1_table[[c2&U,c2&notU],[notc2&U,notc2&notU]]": [
+  [
+   7,
+   0
+  ],
+  [
+   29,
+   105
+  ]
+ ],
+ "H_occ1": {
+  "OR_cond": Infinity,
+  "CI": [
+   4.797573460503321,
+   Infinity
+  ],
+  "p_two": 4.417352429055628e-05,
+  "p_one": 4.417352429055628e-05,
+  "sensitivity": 0.19444444444444445,
+  "specificity": 1.0,
+  "PPV": 1.0,
+  "NPV": 0.7835820895522388
+ },
+ "by_contact_level": [
+  {
+   "c": 0.0,
+   "count": 126,
+   "sum": 27,
+   "rate": 0.21428571428571427,
+   "cp_lo": 0.1462167908781344,
+   "cp_hi": 0.29624789221692666
+  },
+  {
+   "c": 1.0,
+   "count": 8,
+   "sum": 2,
+   "rate": 0.25,
+   "cp_lo": 0.031854026249944226,
+   "cp_hi": 0.6508557944128242
+  },
+  {
+   "c": 2.0,
+   "count": 7,
+   "sum": 7,
+   "rate": 1.0,
+   "cp_lo": 0.5903836027749966,
+   "cp_hi": 1.0
+  }
+ ],
+ "trend_perm_within_region": {
+  "r": 0.351393915366259,
+  "p_one": 0.0012
+ },
+ "H_occ1_perm_within_region": {
+  "T_obs": 7.0,
+  "E_null": 2.5178,
+  "p_one": 0.0003,
+  "p_two": 0.0003
+ },
+ "H_occ1_MH": {
+  "n_strata": 3,
+  "OR": Infinity,
+  "CI": [
+   NaN,
+   NaN
+  ],
+  "p": 0.0003241632902630798
+ },
+ "H_occ1_firth_regionFE": {
+  "logOR": 3.9957279201592724,
+  "OR": 54.36539989462096,
+  "wald_lo": 2.4775030790093058,
+  "wald_hi": 1192.9739788189995,
+  "pen_LR": 15.803528176890737,
+  "p": 7.027134923748628e-05,
+  "n": 141
+ },
+ "H_occ1_firth_regionFE_3level": {
+  "logOR": 3.9349332292373522,
+  "OR": 51.15873393493252,
+  "wald_lo": 2.2856775970487266,
+  "wald_hi": 1145.0504048359983,
+  "pen_LR": 14.68258688239709,
+  "p": 0.00012721617660500244,
+  "n": 141
+ },
+ "H_occ1_BF10_BIC": 900.9545823694748,
+ "H_occ1_BF_MLE_converged": false,
+ "H_occ1_GEE": {
+  "OR": NaN,
+  "CI": [
+   NaN,
+   NaN
+  ],
+  "p": NaN,
+  "n_clusters": 6
+ },
+ "H_occ1_leave_one_region_out": {
+  "CP": [
+   Infinity,
+   0.4739557415932813,
+   Infinity
+  ],
+  "KERALA": [
+   Infinity,
+   6.3329943452081,
+   Infinity
+  ],
+  "MADRAS": [
+   Infinity,
+   3.391866956409179,
+   Infinity
+  ],
+  "NWP": [
+   Infinity,
+   3.052411264526132,
+   Infinity
+  ],
+  "BENGAL": [
+   Infinity,
+   4.813532730642672,
+   Infinity
+  ],
+  "BOMBAY": [
+   Infinity,
+   4.956776357330481,
+   Infinity
+  ]
+ },
+ "H_occ2_sets": [
+  {
+   "occupation": "agri_labour",
+   "regions": "CP:1/1[0];KERALA:3/3[-1];MADRAS:3/3[0]",
+   "cross_region_discordant_U": false,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "artisan",
+   "regions": "BENGAL:0/2[2];CP:3/15[0,1,2,NA];KERALA:1/1[-1]",
+   "cross_region_discordant_U": true,
+   "within_region_mixed": true
+  },
+  {
+   "occupation": "barbering",
+   "regions": "CP:0/1[2];MADRAS:0/2[NA]",
+   "cross_region_discordant_U": false,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "carcass_hide",
+   "regions": "CP:2/2[0];MADRAS:2/2[0];NWP:1/1[0]",
+   "cross_region_discordant_U": false,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "cultivation",
+   "regions": "CP:0/36[1,2,3];KERALA:0/1[2];NWP:0/1[3]",
+   "cross_region_discordant_U": false,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "entertainment",
+   "regions": "CP:0/4[1,3];KERALA:1/1[-1]",
+   "cross_region_discordant_U": true,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "fishing",
+   "regions": "CP:0/1[2];MADRAS:0/1[NA]",
+   "cross_region_discordant_U": false,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "laundering",
+   "regions": "CP:0/1[1];KERALA:1/1[0];NWP:1/1[0]",
+   "cross_region_discordant_U": true,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "night_soil",
+   "regions": "CP:1/1[0];NWP:1/1[0]",
+   "cross_region_discordant_U": false,
+   "within_region_mixed": false
+  },
+  {
+   "occupation": "other",
+   "regions": "CP:4/18[0,1,2,3];KERALA:1/1[-1];NWP:0/3[2]",
+   "cross_region_discordant_U": true,
+   "within_region_mixed": true
+  },
+  {
+   "occupation": "priesthood",
+   "regions": "CP:0/9[1,3];KERALA:1/2[-1,3]",
+   "cross_region_discordant_U": true,
+   "within_region_mixed": true
+  },
+  {
+   "occupation": "weaving",
+   "regions": "BENGAL:1/2[0,2];BOMBAY:1/1[0];CP:6/6[0];MADRAS:1/1[0]",
+   "cross_region_discordant_U": true,
+   "within_region_mixed": true
+  }
+ ],
+ "H_occ2_n_sets": 12,
+ "H_occ2_n_discordant": 6,
+ "H_occ2_n_within_mixed": 4,
+ "H_occ2_perm": {
+  "n": 136,
+  "WSS_obs": 83.35548496910725,
+  "WSS_null_mean": 117.68670601128488,
+  "p_occ_more_homogeneous": 0.0
+ },
+ "H_occ2_LMM_ordinal": {
+  "n": 136,
+  "var_occ": 0.3465246661448685,
+  "var_region": 0.40955538849260725,
+  "var_resid": 0.5938998866120209,
+  "ICC_occ": 0.2566887518522214,
+  "ICC_region": 0.30337886955085897
+ },
+ "H_occ2_LMM_boot": {
+  "reps": 1000,
+  "ICC_occ_CI": [
+   0.14741414656720114,
+   0.5262811577698824
+  ],
+  "ICC_region_CI": [
+   0.02752272374530702,
+   0.5746983740516775
+  ]
+ },
+ "H_occ2_GLMM_binary_latent": {
+  "var_occ": 10.688314035097159,
+  "var_region": 2.769698862218229,
+  "ICC_occ": 0.6381890350967828,
+  "ICC_region": 0.16537607695502568
+ },
+ "H_beef_n": 29,
+ "H_beef_firth": {
+  "logOR": 4.164188080734199,
+  "OR": 64.34042200251027,
+  "wald_lo": 2.0017404856185337,
+  "wald_hi": 2068.0452502223097,
+  "pen_LR": 10.02318958808657,
+  "p": 0.0015458154226422759,
+  "n": 29
+ },
+ "H_beef_firth_noRegion": {
+  "logOR": 4.294365696115368,
+  "OR": 73.28571428570783,
+  "wald_lo": 2.8892171396529096,
+  "wald_hi": 1858.9104448589858,
+  "pen_LR": 16.498523558757263,
+  "p": 4.868797292894816e-05,
+  "n": 29
+ },
+ "H_beef_BF10_BIC": 162.30020292183465,
+ "H_beef_BF_MLE_converged": false,
+ "H_beef_MH_by_contact": {
+  "n_strata": 1,
+  "OR": Infinity,
+  "p": 0.0006362077962216439
+ },
+ "H_beef_perm_within_region": {
+  "T_obs": 13.0,
+  "E_null": 9.2151,
+  "p_one": 0.0002,
+  "p_two": 0.0002
+ },
+ "H_beef_bound_NA->N": {
+  "logOR": 4.469283863302102,
+  "OR": 87.29418605346163,
+  "wald_lo": 4.322578893509985,
+  "wald_hi": 1762.9001358836094,
+  "pen_LR": 20.120108396972185,
+  "p": 7.2728005426332254e-06,
+  "n": 141
+ },
+ "H_beef_bound_NA->Y": {
+  "logOR": 0.09486359353344234,
+  "OR": 1.0995088647773157,
+  "wald_lo": 0.2562183643414229,
+  "wald_hi": 4.718318091020827,
+  "pen_LR": 0.6406114190395442,
+  "p": 0.42348948018531174,
+  "n": 141
+ },
+ "H_beef_incl_tribes_no_occ_control": {
+  "table": {
+   "0": {
+    "0": 15,
+    "1": 4
+   },
+   "1": {
+    "0": 3,
+    "1": 14
+   }
+  },
+  "logOR": 2.5216382624155766,
+  "OR": 12.448974654060086,
+  "wald_lo": 1.703550979994685,
+  "wald_hi": 90.97289823279253,
+  "pen_LR": 7.955481347478788,
+  "p": 0.004794195676465604,
+  "n": 36
+ },
+ "H_tribe_table": {
+  "0": {
+   "0": 98,
+   "1": 27
+  },
+  "1": {
+   "0": 42,
+   "1": 5
+  }
+ },
+ "H_tribe_firth_region": {
+  "logOR": -0.4865202754272349,
+  "OR": 0.6147618785961859,
+  "wald_lo": 0.179409075594996,
+  "wald_hi": 2.106538736246924,
+  "pen_LR": 1.7677516860724438,
+  "p": 0.18366057051141974,
+  "n": 172
+ },
+ "Holm": {
+  "raw": [
+   0.0003,
+   0.0,
+   0.0015458154226422759
+  ],
+  "adjusted": [
+   0.0006,
+   0.0,
+   0.0015458154226422759
+  ],
+  "reject": [
+   true,
+   true,
+   true
+  ],
+  "labels": [
+   "H_occ1 within-region perm",
+   "H_occ2 perm",
+   "H_beef Firth LR"
+  ]
+ },
+ "H_occ1_sensitivity": [
+  {
+   "label": "(a) CP Dhobi/Kumhar=untouchable, Basor=not",
+   "n": 141,
+   "table": [
+    [
+     7,
+     0
+    ],
+    [
+     30,
+     104
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    4.603512820447164,
+    Infinity
+   ],
+   "p": 5.4480679958352746e-05,
+   "sens": 0.1891891891891892,
+   "spec": 1.0
+  },
+  {
+   "label": "(b) hunting=contact 1",
+   "n": 141,
+   "table": [
+    [
+     7,
+     0
+    ],
+    [
+     29,
+     105
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    4.797573460503321,
+    Infinity
+   ],
+   "p": 4.417352429055628e-05,
+   "sens": 0.19444444444444445,
+   "spec": 1.0
+  },
+  {
+   "label": "(c) tribal-origin castes excluded",
+   "n": 132,
+   "table": [
+    [
+     7,
+     0
+    ],
+    [
+     27,
+     98
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    4.781219098726024,
+    Infinity
+   ],
+   "p": 4.5647740754332824e-05,
+   "sens": 0.20588235294117646,
+   "spec": 1.0
+  },
+  {
+   "label": "(d) SECONDARY rows included",
+   "n": 142,
+   "table": [
+    [
+     7,
+     0
+    ],
+    [
+     30,
+     105
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    4.648290132349703,
+    Infinity
+   ],
+   "p": 5.179501263646212e-05,
+   "sens": 0.1891891891891892,
+   "spec": 1.0
+  },
+  {
+   "label": "(e) inferred statuses excluded",
+   "n": 135,
+   "table": [
+    [
+     6,
+     0
+    ],
+    [
+     26,
+     103
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    4.267765598998326,
+    Infinity
+   ],
+   "p": 0.00012063516797780393,
+   "sens": 0.1875,
+   "spec": 1.0
+  },
+  {
+   "label": "(f) CP only (Russell precedence table)",
+   "n": 109,
+   "table": [
+    [
+     3,
+     0
+    ],
+    [
+     14,
+     92
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    2.4055646916391784,
+    Infinity
+   ],
+   "p": 0.003239113245115131,
+   "sens": 0.17647058823529413,
+   "spec": 1.0
+  },
+  {
+   "label": "(g) cross-regional reports excluded",
+   "n": 135,
+   "table": [
+    [
+     7,
+     0
+    ],
+    [
+     27,
+     101
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    4.929377870372935,
+    Infinity
+   ],
+   "p": 3.8860941277948906e-05,
+   "sens": 0.20588235294117646,
+   "spec": 1.0
+  },
+  {
+   "label": "(h) secondary occupation with contact 2 counts",
+   "n": 141,
+   "table": [
+    [
+     9,
+     0
+    ],
+    [
+     27,
+     105
+    ]
+   ],
+   "OR": Infinity,
+   "CI": [
+    6.989083600440676,
+    Infinity
+   ],
+   "p": 2.01261933138434e-06,
+   "sens": 0.25,
+   "spec": 1.0
+  }
+ ],
+ "power_fisher_realised_margins": {
+  "n": 141,
+  "n_contact2": 7,
+  "base_rate_nonc2": 0.21641791044776118,
+  "power": {
+   "2": 0.1445,
+   "4": 0.3975,
+   "7": 0.6855,
+   "15": 0.907
+  }
+ },
+ "ordinal_logit": {
+  "c1": {
+   "coef": 0.29356097228531386,
+   "p": 0.7366044934229892
+  },
+  "c2": {
+   "coef": -3.099612481406645,
+   "p": 0.0012381432639726239
+  },
+  "reg_BENGAL": {
+   "coef": 0.518244557176123,
+   "p": 0.5793533043450739
+  },
+  "reg_BOMBAY": {
+   "coef": -3.6942376762322002,
+   "p": 0.1120937696734946
+  },
+  "reg_KERALA": {
+   "coef": -6.335424745632759,
+   "p": 5.728945780625954e-07
+  },
+  "reg_MADRAS": {
+   "coef": -2.5979259635757463,
+   "p": 0.006496311165922711
+  },
+  "reg_NWP": {
+   "coef": 0.7207557845227837,
+   "p": 0.3667170040947023
+  }
+ }
+}

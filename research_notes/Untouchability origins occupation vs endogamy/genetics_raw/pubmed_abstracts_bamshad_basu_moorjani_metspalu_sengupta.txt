@@ -1,0 +1,223 @@
+1. Genome Res. 2001 Jun;11(6):994-1004. doi: 10.1101/gr.gr-1733rr.
+
+Genetic evidence on the origins of Indian caste populations.
+
+Bamshad M(1), Kivisild T, Watkins WS, Dixon ME, Ricker CE, Rao BB, Naidu JM, 
+Prasad BV, Reddy PG, Rasanayagam A, Papiha SS, Villems R, Redd AJ, Hammer MF, 
+Nguyen SV, Carroll ML, Batzer MA, Jorde LB.
+
+Author information:
+(1)Department of Pediatrics, University of Utah, Salt Lake City, Utah 84112, 
+USA. mike@genetics.utah.edu
+
+The origins and affinities of the approximately 1 billion people living on the 
+subcontinent of India have long been contested. This is owing, in part, to the 
+many different waves of immigrants that have influenced the genetic structure of 
+India. In the most recent of these waves, Indo-European-speaking people from 
+West Eurasia entered India from the Northwest and diffused throughout the 
+subcontinent. They purportedly admixed with or displaced indigenous 
+Dravidic-speaking populations. Subsequently they may have established the Hindu 
+caste system and placed themselves primarily in castes of higher rank. To 
+explore the impact of West Eurasians on contemporary Indian caste populations, 
+we compared mtDNA (400 bp of hypervariable region 1 and 14 restriction site 
+polymorphisms) and Y-chromosome (20 biallelic polymorphisms and 5 short tandem 
+repeats) variation in approximately 265 males from eight castes of different 
+rank to approximately 750 Africans, Asians, Europeans, and other Indians. For 
+maternally inherited mtDNA, each caste is most similar to Asians. However, 
+20%-30% of Indian mtDNA haplotypes belong to West Eurasian haplogroups, and the 
+frequency of these haplotypes is proportional to caste rank, the highest 
+frequency of West Eurasian haplotypes being found in the upper castes. In 
+contrast, for paternally inherited Y-chromosome variation each caste is more 
+similar to Europeans than to Asians. Moreover, the affinity to Europeans is 
+proportionate to caste rank, the upper castes being most similar to Europeans, 
+particularly East Europeans. These findings are consistent with greater West 
+Eurasian male admixture with castes of higher rank. Nevertheless, the 
+mitochondrial genome and the Y chromosome each represents only a single haploid 
+locus and is more susceptible to large stochastic variation, bottlenecks, and 
+selective sweeps. Thus, to increase the power of our analysis, we assayed 40 
+independent, biparentally inherited autosomal loci (1 LINE-1 and 39 Alu 
+elements) in all of the caste and continental populations (approximately 600 
+individuals). Analysis of these data demonstrated that the upper castes have a 
+higher affinity to Europeans than to Asians, and the upper castes are 
+significantly more similar to Europeans than are the lower castes. Collectively, 
+all five datasets show a trend toward upper castes being more similar to 
+Europeans, whereas lower castes are more similar to Asians. We conclude that 
+Indian castes are most likely to be of proto-Asian origin with West Eurasian 
+admixture resulting in rank-related and sex-specific differences in the genetic 
+affinities of castes to Asians and Europeans.
+
+DOI: 10.1101/gr.gr-1733rr
+PMCID: PMC311057
+PMID: 11381027 [Indexed for MEDLINE]
+
+
+2. Proc Natl Acad Sci U S A. 2016 Feb 9;113(6):1594-9. doi: 
+10.1073/pnas.1513197113. Epub 2016 Jan 25.
+
+Genomic reconstruction of the history of extant populations of India reveals 
+five distinct ancestral components and a complex structure.
+
+Basu A(1), Sarkar-Roy N(2), Majumder PP(3).
+
+Author information:
+(1)National Institute of BioMedical Genomics, NetajiSubhas Sanatorium 
+(Tuberculosis Hospital), Kalyani 741251, West Bengal, India; ppm1@nibmg.ac.in 
+ab1@nibmg.ac.in.
+(2)National Institute of BioMedical Genomics, NetajiSubhas Sanatorium 
+(Tuberculosis Hospital), Kalyani 741251, West Bengal, India;
+(3)National Institute of BioMedical Genomics, NetajiSubhas Sanatorium 
+(Tuberculosis Hospital), Kalyani 741251, West Bengal, India; Human Genetics 
+Unit, Indian Statistical Institute, Kolkata 700108, West Bengal, India 
+ppm1@nibmg.ac.in ab1@nibmg.ac.in.
+
+Comment in
+    Proc Natl Acad Sci U S A. 2016 Apr 19;113(16):E2215-7. doi: 
+10.1073/pnas.1602697113.
+
+India, occupying the center stage of Paleolithic and Neolithic migrations, has 
+been underrepresented in genome-wide studies of variation. Systematic analysis 
+of genome-wide data, using multiple robust statistical methods, on (i) 367 
+unrelated individuals drawn from 18 mainland and 2 island (Andaman and Nicobar 
+Islands) populations selected to represent geographic, linguistic, and ethnic 
+diversities, and (ii) individuals from populations represented in the Human 
+Genome Diversity Panel (HGDP), reveal four major ancestries in mainland India. 
+This contrasts with an earlier inference of two ancestries based on limited 
+population sampling. A distinct ancestry of the populations of Andaman 
+archipelago was identified and found to be coancestral to Oceanic populations. 
+Analysis of ancestral haplotype blocks revealed that extant mainland populations 
+(i) admixed widely irrespective of ancestry, although admixtures between 
+populations was not always symmetric, and (ii) this practice was rapidly 
+replaced by endogamy about 70 generations ago, among upper castes and 
+Indo-European speakers predominantly. This estimated time coincides with the 
+historical period of formulation and adoption of sociocultural norms restricting 
+intermarriage in large social strata. A similar replacement observed among 
+tribal populations was temporally less uniform.
+
+DOI: 10.1073/pnas.1513197113
+PMCID: PMC4760789
+PMID: 26811443 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.
+
+
+3. Am J Hum Genet. 2013 Sep 5;93(3):422-38. doi: 10.1016/j.ajhg.2013.07.006. Epub
+ 2013 Aug 8.
+
+Genetic evidence for recent population mixture in India.
+
+Moorjani P(1), Thangaraj K, Patterson N, Lipson M, Loh PR, Govindaraj P, Berger 
+B, Reich D, Singh L.
+
+Author information:
+(1)Department of Genetics, Harvard Medical School, Boston, MA 02115, USA. 
+moorjani@genetics.med.harvard.edu
+
+Most Indian groups descend from a mixture of two genetically divergent 
+populations: Ancestral North Indians (ANI) related to Central Asians, Middle 
+Easterners, Caucasians, and Europeans; and Ancestral South Indians (ASI) not 
+closely related to groups outside the subcontinent. The date of mixture is 
+unknown but has implications for understanding Indian history. We report 
+genome-wide data from 73 groups from the Indian subcontinent and analyze linkage 
+disequilibrium to estimate ANI-ASI mixture dates ranging from about 1,900 to 
+4,200 years ago. In a subset of groups, 100% of the mixture is consistent with 
+having occurred during this period. These results show that India experienced a 
+demographic transformation several thousand years ago, from a region in which 
+major population mixture was common to one in which mixture even between closely 
+related groups became rare because of a shift to endogamy.
+
+Copyright © 2013 The American Society of Human Genetics. Published by Elsevier 
+Inc. All rights reserved.
+
+DOI: 10.1016/j.ajhg.2013.07.006
+PMCID: PMC3769933
+PMID: 23932107 [Indexed for MEDLINE]
+
+
+4. Am J Hum Genet. 2011 Dec 9;89(6):731-44. doi: 10.1016/j.ajhg.2011.11.010.
+
+Shared and unique components of human population structure and genome-wide 
+signals of positive selection in South Asia.
+
+Metspalu M(1), Romero IG, Yunusbayev B, Chaubey G, Mallick CB, Hudjashov G, 
+Nelis M, Mägi R, Metspalu E, Remm M, Pitchappan R, Singh L, Thangaraj K, Villems 
+R, Kivisild T.
+
+Author information:
+(1)Evolutionary Biology Group, Estonian Biocentre, Tartu, Estonia. mait@ebc.ee
+
+Erratum in
+    Am J Hum Genet. 2012 Feb 10;90(2):378-9.
+
+South Asia harbors one of the highest levels genetic diversity in Eurasia, which 
+could be interpreted as a result of its long-term large effective population 
+size and of admixture during its complex demographic history. In contrast to 
+Pakistani populations, populations of Indian origin have been underrepresented 
+in previous genomic scans of positive selection and population structure. Here 
+we report data for more than 600,000 SNP markers genotyped in 142 samples from 
+30 ethnic groups in India. Combining our results with other available 
+genome-wide data, we show that Indian populations are characterized by two major 
+ancestry components, one of which is spread at comparable frequency and 
+haplotype diversity in populations of South and West Asia and the Caucasus. The 
+second component is more restricted to South Asia and accounts for more than 50% 
+of the ancestry in Indian populations. Haplotype diversity associated with these 
+South Asian ancestry components is significantly higher than that of the 
+components dominating the West Eurasian ancestry palette. Modeling of the 
+observed haplotype diversities suggests that both Indian ancestry components are 
+older than the purported Indo-Aryan invasion 3,500 YBP. Consistent with the 
+results of pairwise genetic distances among world regions, Indians share more 
+ancestry signals with West than with East Eurasians. However, compared to 
+Pakistani populations, a higher proportion of their genes show regionally 
+specific signals of high haplotype homozygosity. Among such candidates of 
+positive selection in India are MSTN and DOK5, both of which have potential 
+implications in lipid metabolism and the etiology of type 2 diabetes.
+
+Copyright © 2011 The American Society of Human Genetics. Published by Elsevier 
+Inc. All rights reserved.
+
+DOI: 10.1016/j.ajhg.2011.11.010
+PMCID: PMC3234374
+PMID: 22152676 [Indexed for MEDLINE]
+
+
+5. Am J Hum Genet. 2006 Feb;78(2):202-21. doi: 10.1086/499411. Epub 2005 Dec 16.
+
+Polarity and temporality of high-resolution y-chromosome distributions in India 
+identify both indigenous and exogenous expansions and reveal minor genetic 
+influence of Central Asian pastoralists.
+
+Sengupta S(1), Zhivotovsky LA, King R, Mehdi SQ, Edmonds CA, Chow CE, Lin AA, 
+Mitra M, Sil SK, Ramesh A, Usha Rani MV, Thakur CM, Cavalli-Sforza LL, Majumder 
+PP, Underhill PA.
+
+Author information:
+(1)Human Genetics Unit, Indian Statistical Institute, Kolkata, India.
+
+Although considerable cultural impact on social hierarchy and language in South 
+Asia is attributable to the arrival of nomadic Central Asian pastoralists, 
+genetic data (mitochondrial and Y chromosomal) have yielded dramatically 
+conflicting inferences on the genetic origins of tribes and castes of South 
+Asia. We sought to resolve this conflict, using high-resolution data on 69 
+informative Y-chromosome binary markers and 10 microsatellite markers from a 
+large set of geographically, socially, and linguistically representative ethnic 
+groups of South Asia. We found that the influence of Central Asia on the 
+pre-existing gene pool was minor. The ages of accumulated microsatellite 
+variation in the majority of Indian haplogroups exceed 10,000-15,000 years, 
+which attests to the antiquity of regional differentiation. Therefore, our data 
+do not support models that invoke a pronounced recent genetic input from Central 
+Asia to explain the observed genetic variation in South Asia. R1a1 and R2 
+haplogroups indicate demographic complexity that is inconsistent with a recent 
+single history. Associated microsatellite analyses of the high-frequency R1a1 
+haplogroup chromosomes indicate independent recent histories of the Indus Valley 
+and the peninsular Indian region. Our data are also more consistent with a 
+peninsular origin of Dravidian speakers than a source with proximity to the 
+Indus and with significant genetic input resulting from demic diffusion 
+associated with agriculture. Our results underscore the importance of marker 
+ascertainment for distinguishing phylogenetic terminal branches from basal nodes 
+when attributing ancestral composition and temporality to either indigenous or 
+exogenous sources. Our reappraisal indicates that pre-Holocene and 
+Holocene-era--not Indo-European--expansions have shaped the distinctive South 
+Asian Y-chromosome landscape.
+
+DOI: 10.1086/499411
+PMCID: PMC1380230
+PMID: 16400607 [Indexed for MEDLINE]

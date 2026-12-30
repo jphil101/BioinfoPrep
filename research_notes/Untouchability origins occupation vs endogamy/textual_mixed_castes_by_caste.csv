@@ -1,0 +1,40 @@
+caste_name_normalized,n_rows,n_texts,texts,modal_father,modal_mother,n_parentage_variants,parentage_agreement,union_type_modal,varna_gap,pratiloma_share,pratiloma_major,end_index,pratiloma_lineage,end_index_S2,occupation_pathogen_contact,occ_contact_min,occ_contact_noninferred,occ_is_medicine,occupation_categories,status_rank,status_chapter_only,status_with_generic,status_manu,occ_manu,share_verified
+Savarna_G,1,1,G,Brahmin,Ksatriya,1,1.0,anuloma,1.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,1,nan,nan,1.0
+Ambastha,6,6,G; B; Va; M; Y; N,Brahmin,Vaisya,4,0.5,anuloma,2.0,0.0,0,0.0,nan,0.0,1.0,1.0,1.0,1,medicine,1,1,2,1,1.0,1.0
+Ugra,7,7,G; B; Va; A; M; Y; N,Ksatriya,Sudra,3,0.5714285714285714,anuloma,2.0,0.0,0,0.0,nan,0.0,1.0,1.0,1.0,0,hunting/trapping,2,2,2,2,1.0,0.8571428571428571
+Nisada,6,6,G; B; Va; M; Y; N,Brahmin,Sudra,3,0.6666666666666666,anuloma,3.0,0.0,0,0.0,nan,0.0,1.0,1.0,1.0,0,fishing,1,1,2,1,1.0,1.0
+Dausyanta,2,2,G; N,Ksatriya,Sudra,2,0.5,anuloma,2.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,2,nan,nan,1.0
+Parasava,5,4,G; Gs; Bs; Va; N,Brahmin,Sudra,1,1.0,anuloma,3.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,2,2,2,nan,nan,1.0
+Suta,9,8,G; Gs; B; Va; A; M; Y; N; Vi,Ksatriya,Brahmin,1,1.0,pratiloma,1.0,1.0,1,1.0,nan,1.0,0.0,0.0,0.0,0,chariot/horses,1,1,2,1,0.0,0.8888888888888888
+Magadha,8,7,G; Gs; B; A; M; Y; N; Vi,Vaisya,Ksatriya,4,0.625,pratiloma,1.0,1.0,1,1.0,nan,1.0,0.0,0.0,0.0,0,praise/bard; trade,1,1,2,1,0.0,0.875
+Ayogava,7,7,G; B; A; M; Y; N; Vi,Sudra,Vaisya,2,0.8571428571428571,pratiloma,1.0,1.0,1,1.0,nan,1.0,0.0,0.0,0.0,0,carpentry; stage performance,2,2,2,2,0.0,0.8571428571428571
+Ksattr,6,6,G; B; A; M; Y; N,Sudra,Ksatriya,2,0.8333333333333334,pratiloma,2.0,1.0,1,2.0,nan,2.0,1.0,1.0,1.0,0,hunting/trapping,1,1,2,1,1.0,0.8333333333333334
+Vaidehaka,8,7,G; Gs; B; A; M; Y; N; Vi,Vaisya,Brahmin,3,0.75,pratiloma,2.0,1.0,1,2.0,nan,2.0,0.0,0.0,0.0,0,attending women; keeping women,1,1,2,1,0.0,0.875
+Candala,9,8,G; Gs; B; Va; A; M; Y; N; Vi,Sudra,Brahmin,1,1.0,pratiloma,3.0,1.0,1,3.0,nan,3.0,2.0,2.0,2.0,0,corpse/execution,3,3,3,3,2.0,0.8888888888888888
+Murdhavasikta,2,2,Gs; Y,Brahmin,Ksatriya,1,1.0,anuloma,1.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,1,nan,nan,1.0
+Dhivara,1,1,Gs,Vaisya,Ksatriya,1,1.0,pratiloma,1.0,1.0,1,1.0,nan,1.0,nan,nan,nan,0,,1,1,2,nan,nan,1.0
+Pulkasa,7,6,Gs; B; Va; A; M; Vi,Nisada,Sudra,5,0.2857142857142857,secondary mixture,nan,0.42857142857142855,0,nan,0.0,0.0,1.0,1.0,1.0,0,hunting/trapping,2,1,2,2,1.0,0.8571428571428571
+Bhrjyakantha,1,1,Gs,Brahmin,Vaisya,1,1.0,anuloma,2.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,1,nan,nan,1.0
+Mahisya,2,2,Gs; Y,Ksatriya,Vaisya,1,1.0,anuloma,1.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,1,nan,nan,1.0
+Yavana,1,1,Gs,Ksatriya,Sudra,1,1.0,anuloma,2.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,2,nan,nan,1.0
+Karana,2,2,Gs; Y,Vaisya,Sudra,1,1.0,anuloma,1.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,2,nan,nan,1.0
+Rathakara,2,2,B; Y,Vaisya,Sudra,2,0.5,anuloma,1.0,0.0,0,0.0,nan,0.0,nan,nan,nan,0,,1,1,2,nan,nan,1.0
+Svapaka,4,3,B; A; M,Ugra,Ksattr,3,0.5,secondary mixture,nan,0.0,0,nan,1.0,2.0,2.0,2.0,2.0,0,corpse/execution,3,3,3,3,2.0,0.75
+Vena,4,3,B; Va; M,Vaidehaka,Ambastha,3,0.5,secondary mixture,nan,0.25,0,nan,1.0,2.0,0.0,0.0,0.0,0,drums/music,1,1,2,1,0.0,1.0
+Kukkuta,3,2,B; M,Sudra,Nisada,2,0.6666666666666666,secondary mixture,nan,0.0,0,nan,1.0,2.0,nan,nan,nan,0,,1,1,2,1,nan,1.0
+Antyavasayin,2,2,Va; M,Candala,Nisada,2,0.5,secondary mixture,nan,0.5,1,nan,1.0,2.0,2.0,2.0,2.0,0,burial-ground work,3,3,3,3,2.0,1.0
+Ramaka,1,1,Va,Vaisya,Brahmin,1,1.0,pratiloma,2.0,1.0,1,2.0,nan,2.0,nan,nan,nan,0,,1,1,2,nan,nan,1.0
+Avrta,1,1,M,Brahmin,Ugra,1,1.0,secondary mixture,nan,0.0,0,nan,0.0,0.0,nan,nan,nan,0,,1,1,1,1,nan,1.0
+Abhira,1,1,M,Brahmin,Ambastha,1,1.0,secondary mixture,nan,0.0,0,nan,0.0,0.0,nan,nan,nan,0,,1,1,1,1,nan,1.0
+Dhigvana,1,1,M,Brahmin,Ayogava,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,2.0,2.0,2.0,0,leather,1,1,1,1,2.0,1.0
+Sairandhra,1,1,M,Dasyu,Ayogava,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,1.0,0.0,1.0,0,service/snaring,1,1,2,1,1.0,1.0
+Maitreyaka,1,1,M,Vaidehaka,Ayogava,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,0.0,0.0,0.0,0,praise/bard,1,1,2,1,0.0,1.0
+Margava,1,1,M,Nisada,Ayogava,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,0.0,0.0,0.0,0,boat work,1,1,2,1,0.0,1.0
+Karavara,1,1,M,Nisada,Vaidehaka,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,2.0,2.0,2.0,0,leather,1,1,1,1,2.0,1.0
+Andhra,1,1,M,Vaidehaka,Karavara (per Buhler bracket),1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,1.0,1.0,1.0,0,hunting/trapping,2,2,2,2,1.0,1.0
+Meda,1,1,M,Vaidehaka,Nisada (per Buhler bracket),1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,1.0,1.0,1.0,0,hunting/trapping,2,2,2,2,1.0,1.0
+Pandusopaka,1,1,M,Candala,Vaidehaka,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,0.0,0.0,0.0,0,cane trade,1,1,1,1,0.0,1.0
+Ahindika,1,1,M,Nisada,Vaidehaka,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,nan,nan,nan,0,,1,1,1,1,nan,1.0
+Sopaka,1,1,M,Candala,Pulkasa,1,1.0,secondary mixture,nan,0.0,0,nan,1.0,2.0,2.0,2.0,nan,0,corpse/execution (inferred from father),2,2,2,2,2.0,1.0
+Cuncu,1,1,M,,,0,nan,unspecified,nan,nan,nan,nan,nan,nan,1.0,1.0,1.0,0,hunting/trapping,1,1,1,1,1.0,1.0
+Madgu,1,1,M,,,0,nan,unspecified,nan,nan,nan,nan,nan,nan,1.0,1.0,1.0,0,hunting/trapping,1,1,1,1,1.0,1.0

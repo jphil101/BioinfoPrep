@@ -1,0 +1,131 @@
+## Table 1 Description of the 31 tribal and non-tribal endogamous populations studied.
+Major Group | Codeh | Population Name | Linguistic Family | Native Language | Social Rankj | Mode of Subsistence | Codeh | Sampled District | Coordinatesk (latitude/longitude) | # | Census
+HTF-Hill Tribe Foragers | PNY | Paniya | DR | Tamil/Malayalam | Tribe | Foragers/Cultivators | PNY | Nilgiris | 10.6055 ; 77.4056 | 72 | 9121a
+ | PLN | Paliyan | DR | Tamil | Tribe | Honey Gatherers | PLN | Theni | 9.671 ; 77.2472 | 95 | 3,052a
+ | PLY | Pulayar | DR | Tamil/Malayalam | Tribe | Foragers | PLY | Coimbatore | 10.3514 ; 76.9068 | 63 | 8,406a
+ | IRL | Irula | DR | Tamil | Tribe | Foragers | IRL | Nilgiris | 10.6138 ; 77.4056 | 80 | 155,606a
+ | KDR | Kadar | DR | Tamil | Tribe | Foragers | KDR | Coimbatore | 10.2808 ; 76.9639 | 28 | 568a
+HTC-Hill Tribe Cremating | KNK | Kanikaran | DR | Malayalam | Tribe | Foragers/Shifting Cultivation | KNK | Tirunelveli | 9.0952 ; 77.3203 | 17 | 3,136a
+ | THD | Thoda | DR | Toda | Tribe | Domestication | THD | Nilgiris | 11.1721 ; 77.029 | 26 | 1,560a
+ | KOT | Kota | DR | Tamil | Tribe | Domestication/Metallurgy | KOT | Nilgiris | 11.1469 ; 76.9713 | 62 | 1,140a
+HTK-Hill Tribe Kannada | BTK | Betta Kurumba | DR | Kannada | Tribe | Honey Gatherers | BTK | Nilgiris | 11.6623 ; 76.5278 | 17 | 34,747b
+ | KTK | Kattunaickan | DR | Kannada | Tribe | Foragers | KTK | Nilgiris | 11.6124 ; 76.9349 | 46 | 45,227a
+ | KMB | Kurumba | DR | Kannada | Tribe | Honey Gatherers | KMB | Nilgiris | 11.7766 ; 76.9754 | 35 | 5,498a
+ | MKB | Mullukurumba | DR | Kannada | Tribe | Foragers | MKB | Nilgiris | 11.7081 ; 77.1066 | 29 | 4,354b
+SC-Schedule Caste | PRN | Parayar NTN | DR | Tamil | Low | Agriculture Labourers | PRN | N.Arcot | 12.4194 ; 79.1179 | 52 | 1,860,519a
+ | PRY | Parayar | DR | Tamil | Low | Agriculture Labourers | PRY | Madurai | 9.9392 ; 78.2544 | 24 | 1,117,197c
+ | PLR | Pallar | DR | Tamil | Low | Agriculture Labourers | PLR | Tirunelveli | 10.0183 ; 78.0292 | 51 | 2,272,265a
+ | PRV | Paravar | DR | Tamil | Low | Coastal Fishermen | PRV | Trichendur | 8.9904 ; 78.1978 | 27 | 2,035d
+DLF-Dry Land Farmers | YDV | Yadhava | DR | Tamil | Middle | DLF/Cattle keepers | YDV | Madurai | 9.8705 ; 78.1316 | 107 | 760,041c
+ | VNR | Vanniyar | DR | Tamil | Middle | DLF | VNR | Erode | 12.187 ; 78.837 | 21 | 760,041c , g
+ | VNN | Vanniyar NTN | DR | Tamil | Middle | DLF | VNN | N.Arcot | 12.3596 ; 79.2876 | 96 | 760,041c , g
+ | NDT | Nadar TNV | DR | Tamil | Middle | DLF/Toddy Tapping | NDT | Tirunelveli | 8.7659 ; 77.4824 | 59 | 603,189e , g
+ | NDC | Nadar Cape | DR | Tamil | Middle | DLF/Toddy Tapping | NDC | Kanyakumari | 8.1717 ; 77.6037 | 98 | 603,189e , g
+ | PLK | Piramalai Kallar | DR | Tamil | Middle | DLF | PLK | Madurai | 9.6733 ; 77.7706 | 53 | 260,000b
+ | MRV | Maravar | DR | Tamil | Middle | DLF | MRV | Ramnad | 9.3365 ; 78.8015 | 80 | 423,012c
+AW-Artisan&Warriors | VLR | Valayar | DR | Tamil | Low | Net Weavers/Hunter Gatherers | VLR | Madurai | 9.7465 ; 78.335 | 95 | 300,000d
+ | TML | Tamil Jains | DR | Tamil | Middle | Weavers of Mats/Wet Land Agriculture | TML | N.Arcot | 12.1719 ; 79.0377 | 100 | 100,000d
+ | EZV | Ezhava | DR | Tamil | Middle | Warriors/Toddy Tapping | EZV | Kanyakumari | 8.1554 ; 77.4322 | 95 | 300,000d
+ | MKV | Mukkuvar | DR | Tamil | Low | Fishnet Weaving/Fishing | MKV | Kanyakumari | 8.2144 ; 77.2772 | 17 | 100,000d
+BRH-Brahmins | SRT | Sourashtra | IE | Saurashtri | Middle | Wet Land Agriculture/Weavers | SRT | Madurai | 9.8777 ; 77.9301 | 40 | 87,149d
+ | BHC | Brahacharanam | IE | Sanskriti | High | Wet Land Agriculture/Priests | BHC | Tirunelveli | 8.525 ; 77.4361 | 21 | 494,721c , f , g
+ | IGR | Iyengar | IE | Sanskriti | High | Wet Land Agriculture/Priests | IGR | Madurai | 8.6117 ; 77.6522 | 11 | 494,721c , f , g
+ | VDM | Vadama | IE | Sanskriti | High | Wet Land Agriculture/Priests | VDM | Tirunelveli | 8.5854 ; 77.7261 | 63 | 494,721c , f , g
+FOOT: a- 2001 Census, Government of India, http://censusindia.gov.in/.b-1981 Indian Census.c-1931 Indian Census.d- Estimated census size.e-1901 Indian Census.f- All Brahmin-related castes in Tamil Nadu,g-No information available.h-Population code used in PCA & MDS plots,i-Sanskrit is the language of scriptures and ceremonies, but populations quickly adopted local cultures and languages.j-Lower, Middle & Higher social ranks are self-perceived/assigned classifications.k-Approximate coordinates.NTN (North Tamil Nadu),TNV (Tirunelveli).DR (Dravidian), IE (Indo-European).
+## Table 2 Y chromosome haplogroup frequencies (%) in the 31 populations from Tamil Nadu.
+POPULATIONS | N | C-M130 | E-M96 | F-M89 | G-M201 | H-M69 | H1-M52 | H1a-M197 | H2-Apt | J-M304 | J2-M172 | J2a1-M47 | J2a3-M68 | K-M9 | L1-M27 | L3-M357 | O-M175 | P-M45 | Q-M242 | R-M207 | R1a1-M17 | R2-M124 | Nei Gene Diversity (SD)
+HTF-Hill Tribe Foragers |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Paniya |  | 72 | 15.28 | 0.00 | 75.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.39 | 1.39 | 0.00 | 0.00 | 0.00 | 1.39 | 1.39 | 2.78 | 1.39 | 0.418 (0.067) | 0.00
+Paliyan |  | 95 | 10.53 | 0.00 | 55.79 | 2.11 | 2.11 | 11.58 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 2.11 | 3.16 | 0.00 | 0.00 | 0.00 | 0.00 | 3.16 | 0.00 | 0.659 (0.049) | 9.47
+Pulayar |  | 63 | 1.59 | 0.00 | 57.14 | 0.00 | 6.35 | 11.11 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.59 | 1.59 | 0.00 | 1.59 | 3.17 | 0.00 | 0.00 | 0.00 | 0.640 (0.060) | 15.87
+Irula |  | 80 | 6.25 | 0.00 | 36.25 | 0.00 | 18.75 | 7.50 | 0.00 | 8.75 | 0.00 | 0.00 | 0.00 | 0.00 | 16.25 | 0.00 | 0.00 | 0.00 | 1.25 | 1.25 | 0.00 | 2.50 | 0.799 (0.028) | 1.25
+Kadar |  | 28 | 10.71 | 0.00 | 28.57 | 0.00 | 0.00 | 32.14 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.749 (0.032) | 28.57
+ | HTF Total | 338 | 8.88 | 0.00 | 53.25 | 0.59 | 6.21 | 9.76 | 0.00 | 2.07 | 0.00 | 0.00 | 0.00 | 0.30 | 5.03 | 1.18 | 0.00 | 0.30 | 1.18 | 0.59 | 1.48 | 0.89 | 0.687 (0.025) | 8.28
+HTC-Hill Tribe Cremating |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Kanikaran |  | 17 | 0.00 | 0.00 | 11.76 | 5.88 | 0.00 | 29.41 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 23.53 | 0.00 | 0.00 | 0.00 | 5.88 | 5.88 | 5.88 | 5.88 | 0.875 (0.058) | 5.88
+Thoda |  | 26 | 7.69 | 0.00 | 3.85 | 0.00 | 0.00 | 11.54 | 0.00 | 0.00 | 0.00 | 0.00 | 38.46 | 0.00 | 7.69 | 3.85 | 3.85 | 3.85 | 0.00 | 0.00 | 0.00 | 11.54 | 0.834 (0.061) | 7.69
+Kota |  | 62 | 0.00 | 0.00 | 8.06 | 0.00 | 1.61 | 30.65 | 0.00 | 0.00 | 0.00 | 0.00 | 6.45 | 1.61 | 0.00 | 0.00 | 0.00 | 0.00 | 4.84 | 4.84 | 22.58 | 19.35 | 0.815 (0.026) | 0.00
+ | HTC Total | 105 | 1.9 | 0.00 | 7.62 | 0.95 | 0.95 | 25.71 | 0.00 | 0.00 | 0.00 | 0.00 | 13.33 | 0.95 | 5.71 | 0.95 | 0.95 | 0.95 | 3.81 | 3.81 | 14.29 | 15.24 | 0.867 (0.016) | 2.86
+HTK-Hill Tribe Kannada |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Betta Kurumba |  | 17 | 0.00 | 0.00 | 58.82 | 0.00 | 0.00 | 11.76 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 17.65 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 5.88 | 5.88 | 0.640 (0.116) | 0.00
+Kattunaickan |  | 46 | 2.17 | 0.00 | 21.74 | 0.00 | 17.39 | 41.3 | 0.00 | 0.00 | 2.17 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 2.17 | 4.35 | 0.00 | 4.35 | 0.761 (0.044) | 4.35
+Kurumba |  | 35 | 2.86 | 0.00 | 11.43 | 0.00 | 2.86 | 65.71 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 2.86 | 5.71 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 2.86 | 5.71 | 0.561 (0.096) | 0.00
+Mullukurumba |  | 29 | 0.00 | 0.00 | 20.69 | 0.00 | 0.00 | 34.48 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 3.45 | 24.14 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 17.24 | 0.776 (0.036) | 0.00
+ | HTK Total | 127 | 1.57 | 0.00 | 23.62 | 0.00 | 7.09 | 42.52 | 0.00 | 0.00 | 0.79 | 0.00 | 0.00 | 1.57 | 9.45 | 0.00 | 0.00 | 0.00 | 0.79 | 1.57 | 1.57 | 7.87 | 0.748 (0.028) | 1.57
+SC-Schedule Caste |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Parayar NTN |  | 52 | 7.69 | 0.00 | 3.85 | 1.92 | 3.85 | 34.62 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 9.62 | 1.92 | 1.92 | 0.00 | 1.92 | 1.92 | 3.85 | 9.62 | 0.836 (0.037) | 17.31
+Parayar |  | 24 | 4.17 | 0.00 | 0.00 | 8.33 | 0.00 | 20.83 | 0.00 | 0.00 | 4.17 | 0.00 | 0.00 | 0.00 | 12.50 | 4.17 | 4.17 | 0.00 | 0.00 | 8.33 | 12.50 | 8.33 | 0.920 (0.029) | 12.50
+Pallar |  | 51 | 1.96 | 0.00 | 5.88 | 7.84 | 5.88 | 11.76 | 0.00 | 1.96 | 0.00 | 0.00 | 1.96 | 0.00 | 15.69 | 5.88 | 0.00 | 0.00 | 1.96 | 1.96 | 13.73 | 9.80 | 0.914 (0.015) | 13.73
+Paravar |  | 27 | 0.00 | 0.00 | 3.70 | 0.00 | 0.00 | 14.81 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 18.52 | 0.00 | 7.41 | 0.00 | 0.00 | 3.70 | 3.70 | 11.11 | 0.815 (0.052) | 37.04
+ | SC Total | 154 | 3.9 | 0.00 | 3.90 | 4.55 | 3.25 | 21.43 | 0.00 | 0.65 | 0.65 | 0.00 | 0.65 | 0.00 | 13.64 | 3.25 | 2.60 | 0.00 | 1.30 | 3.25 | 8.44 | 9.74 | 0.880 (0.012) | 18.83
+DLF-Dry Land Farmers |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Yadhava |  | 107 | 2.80 | 0.00 | 5.61 | 1.87 | 3.74 | 19.63 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 1.87 | 20.56 | 0.00 | 0.93 | 0.00 | 0.00 | 0.93 | 14.95 | 10.28 | 0.860 (0.013) | 16.82
+Vanniyar |  | 21 | 0.00 | 0.00 | 9.52 | 4.76 | 0.00 | 4.76 | 0.00 | 0.00 | 0.00 | 0.00 | 9.52 | 0.00 | 28.57 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 14.29 | 14.29 | 0.876 (0.043) | 14.29
+Vanniyar NTN |  | 96 | 7.29 | 1.04 | 8.33 | 3.13 | 3.13 | 13.54 | 0.00 | 3.13 | 0.00 | 0.00 | 2.08 | 0.00 | 23.96 | 2.08 | 2.08 | 0.00 | 0.00 | 2.08 | 11.46 | 9.38 | 0.889 (0.016) | 7.29
+Nadar TNV |  | 59 | 0.00 | 0.00 | 8.47 | 8.47 | 11.86 | 15.25 | 0.00 | 1.69 | 0.00 | 0.00 | 0.00 | 0.00 | 28.81 | 0.00 | 0.00 | 0.00 | 3.39 | 0.00 | 6.78 | 10.17 | 0.861 (0.025) | 5.08
+Nadar Cape |  | 98 | 4.08 | 4.08 | 5.10 | 9.18 | 7.14 | 7.14 | 0.00 | 1.02 | 0.00 | 0.00 | 1.02 | 0.00 | 23.47 | 0.00 | 1.02 | 1.02 | 9.18 | 1.02 | 12.24 | 4.08 | 0.895 (0.015) | 9.18
+Piramalai Kallar |  | 53 | 9.43 | 0.00 | 5.66 | 3.77 | 3.77 | 16.98 | 0.00 | 1.89 | 0.00 | 0.00 | 0.00 | 1.89 | 47.17 | 1.89 | 0.00 | 0.00 | 0.00 | 0.00 | 1.89 | 3.77 | 0.745 (0.055) | 1.89
+Maravar |  | 80 | 0.00 | 0.00 | 3.75 | 8.75 | 5.00 | 10.00 | 1.25 | 1.25 | 0.00 | 0.00 | 0.00 | 3.75 | 10.00 | 0.00 | 1.25 | 0.00 | 2.50 | 7.50 | 16.25 | 15.00 | 0.904 (0.011) | 13.75
+ | DLF Total | 514 | 3.70 | 0.97 | 6.23 | 5.64 | 5.25 | 13.23 | 0.19 | 1.36 | 0.00 | 0.00 | 0.97 | 1.17 | 24.12 | 0.58 | 0.97 | 0.19 | 2.53 | 1.95 | 11.67 | 9.14 | 0.881 (0.007) | 10.12
+AW-Artisan Warriors |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Valayar |  | 95 | 6.32 | 0.00 | 12.63 | 2.11 | 8.42 | 10.53 | 0.00 | 1.05 | 0.00 | 0.00 | 0.00 | 0.00 | 8.42 | 2.11 | 0.00 | 2.11 | 1.05 | 1.05 | 20 | 15.79 | 0.890 (0.012) | 8.42
+Tamil Jains |  | 100 | 4.00 | 0.00 | 2.00 | 2.00 | 3.00 | 22.00 | 0.00 | 3.00 | 0.00 | 0.00 | 0.00 | 1.00 | 9.00 | 2.00 | 2.00 | 0.00 | 1.00 | 0.00 | 18.00 | 20.00 | 0.862 (0.015) | 11.00
+Ezhava |  | 95 | 0.00 | 0.00 | 2.11 | 3.16 | 5.26 | 25.26 | 0.00 | 0.00 | 0.00 | 1.05 | 0.00 | 0.00 | 20.00 | 1.05 | 0.00 | 0.00 | 0.00 | 0.00 | 24.21 | 5.26 | 0.823 (0.017) | 12.63
+Mukkuvar |  | 17 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 17.65 | 0.00 | 11.76 | 0.00 | 0.00 | 0.00 | 0.00 | 5.88 | 0.00 | 0.00 | 0.00 | 0.00 | 11.76 | 11.76 | 23.53 | 0.890 (0.040) | 17.65
+ | AW Total | 307 | 3.26 | 0.00 | 5.21 | 2.28 | 5.21 | 19.22 | 0.00 | 1.95 | 0.00 | 0.33 | 0.00 | 0.33 | 12.05 | 1.63 | 0.65 | 0.65 | 0.65 | 0.98 | 20.20 | 14.33 | 0.870 (0.007) | 11.07
+BRH-Brahmins |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Sourashtra |  | 40 | 7.50 | 0.00 | 0.00 | 0.00 | 0.00 | 25.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 20.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 40.00 | 5.00 | 0.747 (0.041) | 2.50
+Brahacharanam |  | 21 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 9.52 | 0.00 | 9.52 | 0.00 | 0.00 | 0.00 | 0.00 | 4.76 | 0.00 | 0.00 | 4.76 | 0.00 | 19.05 | 33.33 | 4.76 | 0.848 (0.054) | 14.29
+Iyengar |  | 11 | 0.00 | 0.00 | 0.00 | 27.27 | 0.00 | 9.09 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 9.09 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 36.36 | 0.00 | 0.818 (0.083) | 18.18
+Vadama |  | 63 | 3.17 | 0.00 | 1.59 | 4.76 | 0.00 | 7.94 | 0.00 | 3.17 | 0.00 | 0.00 | 0.00 | 1.59 | 14.29 | 1.59 | 3.17 | 0.00 | 0.00 | 6.35 | 47.62 | 0.00 | 0.746 (0.052) | 4.76
+ | BRH Total | 135 | 3.70 | 0.00 | 0.74 | 4.44 | 0.00 | 13.33 | 0.00 | 2.96 | 0.00 | 0.00 | 0.00 | 1.48 | 13.33 | 0.74 | 1.48 | 0.74 | 0.00 | 5.93 | 42.22 | 2.22 | 0.779 (0.030) | 6.67
+31 populations TOTAL | 1680 | 4.4 | 0.3 | 16.25 | 3.10 | 4.70 | 17.38 | 0.06 | 1.49 | 0.12 | 9.35 | 0.06 | 1.19 | 0.77 | 13.99 | 1.13 | 0.83 | 0.36 | 1.55 | 2.02 | 12.74 | 8.21 | 0.886 (0.003) | 
+FOOT: SD (Standard Deviation).
+## Table 3 Analysis of molecular variance (AMOVA).
+Populations Grouping | No of groups | Among groups (Fct) | Among populations within groups (Fsc) | Within populations (Fst)
+ |  | SNPs | STRs | SNPa | STRa | SNPa | STRa
+All 31 populations | 1 |  |  |  |  | 0.103 | 0.093
+Geography | 9 | 0.025c | 0.035b | 0.083 | 0.063 | 0.106 | 0.096
+Socio-Cultural Factors |  |  |  |  |  |  | 
+7 Major Populations Groups (MPG) | 7 | 0.082a | 0.065a | 0.036 | 0.040 | 0.114 | 0.102
+HTF excluded | 6 | 0.035a | 0.026a | 0.027 | 0.034 | 0.061 | 0.060
+BRH excluded | 6 | 0.077a | 0.059a | 0.037 | 0.042 | 0.111 | 0.099
+HTK excluded | 6 | 0.082a | 0.062a | 0.031 | 0.039 | 0.111 | 0.099
+Caste vs Tribe | 2 | 0.075a | 0.062b | 0.069 | 0.065 | 0.139 | 0.124
+TR-UP-MID-LOW | 4 | 0.057a | 0.047a | 0.065 | 0.063 | 0.119 | 0.107
+Tribes Only |  |  |  |  |  |  | 
+HTF-HTK-HTC | 3 | 0.110c | 0.095a | 0.081 | 0.079 | 0.182 | 0.167
+Non-tribes (Castes) Only |  |  |  |  |  |  | 
+UP-MID-LOW | 3 | 0.019b | 0.015b | 0.024 | 0.030 | 0.042 | 0.044
+SC-DLF-AW-BRH | 4 | 0.023a | 0.015b | 0.017 | 0.026 | 0.039 | 0.041
+SC -DLF-AW | 3 | 0.009c | 0.004d | 0.016 | 0.027 | 0.025 | 0.031
+FOOT: a P<0.00001.b P<0.001.c P<0.01.d No Significant, P<0.2.TR (Tribes), HTF (Hill Tribe Foragers), BRH (Brahmins), HTK (Hill Tribe Kannada speakers), SC (Schedule Castes), DLF (Dry Land Farmers), AW (Artisan & Warriors).HG, MID, LOW – High, Middle and Low caste-rank hierarchy as described in Table 1.Endogamous populations were grouped based on geography, tribe-caste dichotomy, caste-rank hierarchy, and socio-cultural features mainly reflecting subsistence (7 Major Population Groups, MPG). The maximal genetic variation among groups (FCT) and the minimal variation among populations within groups (FSC) was observed when populations were grouped based on the 7 MPG classification.
+## Table 4 Haplogroup variances and age estimates based on 17 microsatellite loci.
+Haplogroup |  | All MPG | HTF | HTK | HTC | SC | DLF | AW | BRH
+C-M130 | Var (SE) | 0.801 (0.176) | 0.805 (0.220) |  |  | 0.682 (0.207) | 0.885 (0.181) | 0.474 (0.202) | 0.394 (0.076)
+ | Age (SD) | 29,029 (6,387) | 29,156 (7,987) |  |  | 24,723 (7,518) | 32,057 (6,571) | 17,175 (7,308) | 14,280 (2,752)
+F-M89 | Var (SE) | 0.810 (0.142) | 0.687 (0.126) | 0.674 (0.136) | 0.525 (0.207) | 0.704 (0.204) | 0.851 (0.194) | 0.773 (0.158) | 
+ | Age (SD) | 29,345 (5,137) | 24,895 (4,560) | 24,418 (4,946) | 19,017 (7,515) | 25,504 (7,410) | 30,827 (7,021) | 28,026 (5,721) | 
+G-M201 | Var (SE) | 0.829 (0.182) |  |  |  | 0.939 (0.318) | 0.536 (0.124) | 1.048 (0.317) | 0.820 (0.267)
+ | Age (SD) | 30,037 (6,602) |  |  |  | 34,009 (11,531) | 19,413 (4,495) | 37,957 (11,488) | 29,696 (9,660)
+H-M69 | Var (SE) | 1.327 (0.591) | 0.608 (0.226) | 0.550 (0.227) |  | 1.456 (0.521) | 0.906 (0.376) | 1.182 (0.372) | 
+ | Age (SD) | 48,073 (21,408) | 22,048 (8,177) | 20,641 (8,224) |  | 52,749 (18,888) | 32,822 (13,629) | 42,817 (13,479) | 
+H1-M52 | Var (SE) | 0.413 (0.078) | 0.342 (0.096) | 0.294 (0.080) | 0.203 (0.039) | 0.27 (0.063) | 0.508 (0.113) | 0.508 (0.108) | 0.593 (0.122)
+ | Age (SD) | 14,961 (2,814) | 12,390 (3,475) | 10,652 (2,905) | 7,343 (1,423) | 9,782 (2,301) | 18411 (4,090) | 18,397 (3,921) | 21,483 (4,432)
+H2-Apt | Var (SE) | 0.594 (0.106) | 0.328 (0.176) |  |  |  | 0.441 (0.113) | 0.480 (0.226) | 0.672 (0.206)
+ | Age (SD) | 21,524 (3,825) | 11,874 (6,382) |  |  |  | 15,964 (4,107) | 17,405 (8,172) | 24,332 (7,475)
+J2-M172 | Var (SE) | 0.734 (0.101) | 0.420 (0.102) |  |  | 0.717 (0.131) | 0.687 (0.119) | 0.998 (0.136) | 0.762 (0.172)
+ | Age (SD) | 26,598 (3,654) | 15,205 (3,706) |  |  | 25,979 (4,748) | 24,898 (4,321) | 36,176 (4,946) | 27,605 (6,244)
+J2a3-M68 | Var (SE) | 0.289 (0.109) |  |  | 0.266 (0.140) |  | 0.229 (0.114) |  | 
+ | Age (SD) | 10,461 (3,937) |  |  | 9,629 (5,069) |  | 8,312 (4,119) |  | 
+L1-M27 | Var (SE) | 0.414 (0.095) | 0.354 (0.124) | 0.218 (0.104) | 0.309 (0.117) | 0,464 (0.13) | 0.420 (0.099) | 0.416 (0.097) | 0.458 (0.132)
+ | Age (SD) | 15,007 (3,460) | 12,812 (4,483) | 7,890 (3,755) | 11,189 (4,242) | 16,811 (4,710) | 15,236 (3,585) | 15,090 (3,531) | 16,601 (4,781)
+L3-M357 | Var (SE) | 0.220 (0.056) | 0.348 (0.153) |  |  | 0.176 (0.062) |  | 0.182 (0.071) | 
+ | Age (SD) | 7,982 (2,021) | 12,610 (5,542) |  |  | 6,394 (2,252) |  | 6,607 (2,585) | 
+R-M207 | Var (SE) | 0.972 (0.183) |  |  | 0.730 (0.191) | 0.582 (0.126) | 1.254 (0.396) |  | 0.985 (0.204)
+ | Age (SD) | 35,203 (6,633) |  |  | 26,463 (6,921) | 21,099 (4,558) | 45,444 (14,351) |  | 35,691 (7,382)
+R1a1-M17 | Var (SE) | 0.413 (0.060) | 0.335 (0.073) |  | 0.387 (0.088) | 0.500 (0.135) | 0.456 (0.074) | 0.365 (0.047) | 0.369 (0.062)
+ | Age (SD) | 14,974 (2,169) | 12,148 (2,653) |  | 14,006 (3,200) | 18,124 (4,878) | 16,510 (2,684) | 13,229 (1,721) | 13,387 (2,261)
+R2-M124 | Var (SE) | 0.652 (0.111) |  | 1.048 (0.237) | 0.328 (0.137) | 0.584 (0.121) | 0.597 (0.115) | 0.642 (0.171) | 
+ | Age (SD) | 23,638 (4,023) |  | 37,960 (8,588) | 11,880 (4,975 | 21,164 (4,401) | 21,622 (4,182) | 23,246 (6,211) | 
+FOOT: Var (Variance), SE (Standard Error), SD (Standard Deviation).Haplogroup age estimates are given in years; groups with less than 5 STRs (samples) were excluded from calculations. Non-tribal groups (castes) displayed the oldest age estimates for most of the Y chromosome haplogroups.

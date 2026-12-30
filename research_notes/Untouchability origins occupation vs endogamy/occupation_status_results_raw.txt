@@ -1,0 +1,47 @@
+N confirmatory rows (VERIFIED, untouchable coded, occupation coded): 141
+        count  sum
+region            
+BENGAL      4    1
+BOMBAY      1    1
+CP        109   17
+KERALA     10    8
+MADRAS     10    6
+NWP         7    3
+H_occ1 2x2 [[7, 0], [29, 105]] {'OR_cond': inf, 'CI': [4.797573460503321, inf], 'p_two': np.float64(4.417352429055628e-05), 'p_one': np.float64(4.417352429055628e-05), 'sensitivity': np.float64(0.19444444444444445), 'specificity': np.float64(1.0), 'PPV': np.float64(1.0), 'NPV': np.float64(0.7835820895522388)}
+     count  sum      rate     cp_lo     cp_hi
+c                                            
+0.0    126   27  0.214286  0.146217  0.296248
+1.0      8    2  0.250000  0.031854  0.650856
+2.0      7    7  1.000000  0.590384  1.000000
+perm {'r': np.float64(0.351393915366259), 'p_one': 0.0012} {'T_obs': 7.0, 'E_null': 2.5178, 'p_one': 0.0003, 'p_two': 0.0003}
+MH/Firth/GEE/LORO {'n_strata': 3, 'OR': inf, 'CI': [nan, nan], 'p': 0.0003241632902630798} {'logOR': np.float64(3.9957279201592724), 'OR': 54.36539989462096, 'wald_lo': 2.4775030790093058, 'wald_hi': 1192.9739788189995, 'pen_LR': np.float64(15.803528176890737), 'p': np.float64(7.027134923748628e-05), 'n': 141} {'OR': nan, 'CI': [nan, nan], 'p': nan, 'n_clusters': 6} {'CP': [inf, 0.4739557415932813, inf], 'KERALA': [inf, 6.3329943452081, inf], 'MADRAS': [inf, 3.391866956409179, inf], 'NWP': [inf, 3.052411264526132, inf], 'BENGAL': [inf, 4.813532730642672, inf], 'BOMBAY': [inf, 4.956776357330481, inf]}
+       occupation                                                regions  cross_region_discordant_U  within_region_mixed
+0     agri_labour                 CP:1/1[0];KERALA:3/3[-1];MADRAS:3/3[0]                      False                False
+1         artisan         BENGAL:0/2[2];CP:3/15[0,1,2,NA];KERALA:1/1[-1]                       True                 True
+2       barbering                               CP:0/1[2];MADRAS:0/2[NA]                      False                False
+3    carcass_hide                     CP:2/2[0];MADRAS:2/2[0];NWP:1/1[0]                      False                False
+4     cultivation                CP:0/36[1,2,3];KERALA:0/1[2];NWP:0/1[3]                      False                False
+5   entertainment                             CP:0/4[1,3];KERALA:1/1[-1]                       True                False
+6         fishing                               CP:0/1[2];MADRAS:0/1[NA]                      False                False
+7      laundering                     CP:0/1[1];KERALA:1/1[0];NWP:1/1[0]                       True                False
+8      night_soil                                   CP:1/1[0];NWP:1/1[0]                      False                False
+9           other             CP:4/18[0,1,2,3];KERALA:1/1[-1];NWP:0/3[2]                       True                 True
+10     priesthood                           CP:0/9[1,3];KERALA:1/2[-1,3]                       True                 True
+11        weaving  BENGAL:1/2[0,2];BOMBAY:1/1[0];CP:6/6[0];MADRAS:1/1[0]                       True                 True
+H_occ2 {'n': 136, 'WSS_obs': np.float64(83.35548496910725), 'WSS_null_mean': 117.68670601128488, 'p_occ_more_homogeneous': 0.0} {'n': 136, 'var_occ': np.float64(0.3465246661448685), 'var_region': np.float64(0.40955538849260725), 'var_resid': np.float64(0.5938998866120209), 'ICC_occ': np.float64(0.2566887518522214), 'ICC_region': np.float64(0.30337886955085897)} {'reps': 1000, 'ICC_occ_CI': [0.14741414656720114, 0.5262811577698824], 'ICC_region_CI': [0.02752272374530702, 0.5746983740516775]} {'var_occ': np.float64(10.688314035097159), 'var_region': np.float64(2.769698862218229), 'ICC_occ': np.float64(0.6381890350967828), 'ICC_region': np.float64(0.16537607695502568)}
+H_beef complete-case n 29 beef   0     1
+u      0  1  1
+c             
+0.0   13  3  9
+2.0    0  0  4
+H_beef {'logOR': np.float64(4.164188080734199), 'OR': 64.34042200251027, 'wald_lo': 2.0017404856185337, 'wald_hi': 2068.0452502223097, 'pen_LR': np.float64(10.02318958808657), 'p': np.float64(0.0015458154226422759), 'n': 29} {'n_strata': 1, 'OR': inf, 'p': 0.0006362077962216439} {'T_obs': 13.0, 'E_null': 9.2151, 'p_one': 0.0002, 'p_two': 0.0002} {'logOR': np.float64(4.469283863302102), 'OR': 87.29418605346163, 'wald_lo': 4.322578893509985, 'wald_hi': 1762.9001358836094, 'pen_LR': np.float64(20.120108396972185), 'p': np.float64(7.2728005426332254e-06), 'n': 141} {'logOR': np.float64(0.09486359353344234), 'OR': 1.0995088647773157, 'wald_lo': 0.2562183643414229, 'wald_hi': 4.718318091020827, 'pen_LR': np.float64(0.6406114190395442), 'p': np.float64(0.42348948018531174), 'n': 141} {'table': {0: {0: 15, 1: 4}, 1: {0: 3, 1: 14}}, 'logOR': np.float64(2.5216382624155766), 'OR': 12.448974654060086, 'wald_lo': 1.703550979994685, 'wald_hi': 90.97289823279253, 'pen_LR': np.float64(7.955481347478788), 'p': np.float64(0.004794195676465604), 'n': 36}
+Holm {'raw': [0.0003, 0.0, np.float64(0.0015458154226422759)], 'adjusted': [0.0006, 0.0, 0.0015458154226422759], 'reject': [True, True, True], 'labels': ['H_occ1 within-region perm', 'H_occ2 perm', 'H_beef Firth LR']}
+{'label': '(a) CP Dhobi/Kumhar=untouchable, Basor=not', 'n': 141, 'table': [[7, 0], [30, 104]], 'OR': inf, 'CI': [4.603512820447164, inf], 'p': 5.4480679958352746e-05, 'sens': 0.1891891891891892, 'spec': 1.0}
+{'label': '(b) hunting=contact 1', 'n': 141, 'table': [[7, 0], [29, 105]], 'OR': inf, 'CI': [4.797573460503321, inf], 'p': 4.417352429055628e-05, 'sens': 0.19444444444444445, 'spec': 1.0}
+{'label': '(c) tribal-origin castes excluded', 'n': 132, 'table': [[7, 0], [27, 98]], 'OR': inf, 'CI': [4.781219098726024, inf], 'p': 4.5647740754332824e-05, 'sens': 0.20588235294117646, 'spec': 1.0}
+{'label': '(d) SECONDARY rows included', 'n': 142, 'table': [[7, 0], [30, 105]], 'OR': inf, 'CI': [4.648290132349703, inf], 'p': 5.179501263646212e-05, 'sens': 0.1891891891891892, 'spec': 1.0}
+{'label': '(e) inferred statuses excluded', 'n': 135, 'table': [[6, 0], [26, 103]], 'OR': inf, 'CI': [4.267765598998326, inf], 'p': 0.00012063516797780393, 'sens': 0.1875, 'spec': 1.0}
+{'label': '(f) CP only (Russell precedence table)', 'n': 109, 'table': [[3, 0], [14, 92]], 'OR': inf, 'CI': [2.4055646916391784, inf], 'p': 0.003239113245115131, 'sens': 0.17647058823529413, 'spec': 1.0}
+{'label': '(g) cross-regional reports excluded', 'n': 135, 'table': [[7, 0], [27, 101]], 'OR': inf, 'CI': [4.929377870372935, inf], 'p': 3.8860941277948906e-05, 'sens': 0.20588235294117646, 'spec': 1.0}
+{'label': '(h) secondary occupation with contact 2 counts', 'n': 141, 'table': [[9, 0], [27, 105]], 'OR': inf, 'CI': [6.989083600440676, inf], 'p': 2.01261933138434e-06, 'sens': 0.25, 'spec': 1.0}
+power {'n': 141, 'n_contact2': 7, 'base_rate_nonc2': 0.21641791044776118, 'power': {2: np.float64(0.1445), 4: np.float64(0.3975), 7: np.float64(0.6855), 15: np.float64(0.907)}}

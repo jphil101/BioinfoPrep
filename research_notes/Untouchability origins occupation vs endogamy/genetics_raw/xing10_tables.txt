@@ -1,0 +1,75 @@
+## Table 1 Genetic diversity in continental groups and populations
+ | nInd | S | Sp | θ | π (π10-5) | H (π10-5) | Hap Het | Tajima's D | P
+Continent |  |  |  |  |  |  |  |  | 
+India | 152 | 533 | 237 | 84.70 (82.72-86.68) | 83.68 (79.20-88.17) | 77.53 | 0.89 | -0.04 | 0.97
+Africa | 152 | 656 | 416 | 104.25 (101.82-106.68) | 85.28 (80.71-89.86) | 78.03 | 0.95 | -0.57 | 0.57
+Europe | 152 | 535 | 205 | 85.02 (83.03-87.01) | 74.64 (70.63-78.65) | 67.95 | 0.88 | -0.38 | 0.70
+East Asia | 152 | 436 | 186 | 69.29 (67.66-70.92) | 73.61 (69.66-77.57) | 73.10 | 0.90 | 0.19 | 0.85
+Population |  |  |  |  |  |  |  |  | 
+Brahmin | 23 | 287 | 16 | 65.30 (59.72-70.88) | 75.08 (64.51-85.64) | 60.02 | 0.79 | 0.55 | 0.58
+GIH | 24 | 282 | 47 | 63.54 (58.27-68.81) | 72.41 (62.45-82.38) | 60.96 | 0.87 | 0.51 | 0.61
+Irula | 23 | 292 | 20 | 66.44 (60.76-72.12) | 82.77 (71.13-94.40) | 95.12 | 0.89 | 0.90 | 0.37
+Mala/Madiga | 24 | 342 | 46 | 77.06 (70.69-83.43) | 84.46 (72.85-96.07) | 89.33 | 0.87 | 0.35 | 0.73
+Yadava | 22 | 317 | 28 | 72.87 (66.45-79.29) | 88.94 (76.15-101.73) | 92.82 | 0.95 | 0.81 | 0.42
+LWK | 24 | 359 | 85 | 80.89 (74.21-87.57) | 82.51 (71.17-93.86) | 85.81 | 0.96 | 0.07 | 0.94
+YRI | 24 | 349 | 91 | 78.64 (72.14-85.14) | 82.03 (70.75-93.31) | 76.86 | 0.95 | 0.16 | 0.88
+CEU | 24 | 262 | 43 | 59.04 (54.13-63.94) | 70.64 (60.91-80.37) | 77.68 | 0.85 | 0.72 | 0.47
+TSI | 24 | 298 | 58 | 67.15 (61.58-72.71) | 73.95 (63.78-84.13) | 72.54 | 0.89 | 0.37 | 0.71
+CHB | 24 | 254 | 34 | 57.23 (52.47-61.99) | 76.49 (65.97-87.01) | 78.88 | 0.90 | 1.23 | 0.22
+CHD | 24 | 212 | 24 | 47.77 (43.78-51.76) | 69.87 (60.24-79.49) | 72.34 | 0.81 | 1.68 | 0.09
+JPT | 24 | 236 | 34 | 53.18 (48.75-57.61) | 73.66 (63.52-83.80) | 62.88 | 0.88 | 1.40 | 0.16
+FOOT: nInd, number of individuals; S, number of segregating sites; Sp, number of private segregating sites; θ, estimated theta (4Neu) from S; π, nucleotide diversity; H, observed heterozygosity; Hap Het, averaged haplotype diversity over ten 10-kb windows; Tajima's D, Tajima's D; P, P-value for Tajima's D test. Confidence intervals of θ and π are shown in parentheses.
+## Table 2 Pairwise FSTvalues (%) between and among continental groups
+ | Africa | Europe | India | East Asia
+Africa | 12.7 |  |  | 
+Europe | 28.9 | 8.2 |  | 
+India | 30.3 | 6.1 | 6.7 | 
+East Asia | 31.5 | 10.9 | 7.8 | 3.3
+FOOT: The within continent (among populations) FST values are shown on the diagonal line.
+## Table 3 Pairwise FSTvalues (%) between Indian and HapMap non-Indian populations
+ | LWK | YRI | CEU | TSI | CHB | CHD | JPT
+Brahmin | 35.1 | 37.6 | 12.3 | 9.5 | 18.0 | 13.0 | 17.0
+GIH | 32.6 | 34.9 | 11.5 | 6.2 | 11.5 | 5.9 | 10.0
+Mala/Madiga | 31.7 | 34.3 | 10.4 | 6.7 | 12.8 | 8.1 | 11.8
+Yadava | 31.8 | 34.5 | 12.8 | 9.1 | 12.9 | 8.9 | 12.2
+Irula | 33.2 | 35.4 | 15.8 | 11.5 | 8.3 | 6.2 | 8.0
+## Table 4 ∂a∂iinferred parameters for the three-population out-of-Africa model
+Continent 1 | Africa | Africa | Africa
+Continent 2 | East Asia | India | India
+Continent 3 | Europe | East Asia | Europe
+NA | 13,107 | 13,647 | 13,390
+NAf | 18,976 (15,077-22,673) | 18,036 (15,277-20,401) | 18,387 (14,948-20,674)
+NB | 12,624 (7,360-21,768) | 18,923 (8,230-32,825) | 21,371 (13,078-31,684)
+N1_0 | 1,563 (903-2,760) | 4,073 (1,791-27,445) | 1,829 (1,055-5,463)
+N1 | 40,488 (20,734-77,945) | 36,425 (11,976-86,661) | 75,961 (20,902-137,972)
+N2_0 | 25,543 (6,101-29,016) | 1,504 (780-3,702) | 3,471 (1,813-25,273)
+N2 | 18,400 (14,733-52,112) | 39,580 (18,835-91,179) | 70,960 (17,890-139,643)
+TAf (kya) | 115.4 (62.9-219.7) | 112.0 (72.0-728.2) | 113.7 (77.0-411.0)
+TB (kya) | 88.4 (62.5-125.4) | 111.5 (72.0-150.2) | 103.9 (76.8-134.5)
+T1-2 (kya) | 39.2 (29.8-55.8) | 39.3 (29.7-59.1) | 26.6 (20.8-40.8)
+Maximum likelihood | -1,232.6 | -1,272.6 | -1,276.0
+FOOT: Confidence intervals are shown in parentheses.
+## Table 5 ∂a∂iinferred parameters for the four-population out-of-Africa model
+ | Model
+ | 
+ | East Asia first | India first
+ |  | 
+Continent 1 | East Asia | India
+Continent 2 | India | East Asia
+Continent 3 | Europe | Europe
+NA | 13,195 | 13,483
+NAfa | 19,023 | 19,438
+NBa | 12,081 | 12,345
+N1_0 | 2,003 (1,198-3,529) | 11,410 (4,568-28,665)
+N1 | 31,020 (16,773-54,561) | 18,182 (9,643-45,162)
+NC | 77,786 (25,900-143,596) | 171 (14-127,200)
+N2_0 | 1,881 (1,160-5,214) | 1,735 (891-2,571)
+N2 | 77,285 (21,282-135,595) | 33,571 (20,084-66,737)
+N3_0 | 2,029 (1,552-6,314) | 11,689 (3,309-27,864)
+N3 | 131,889 (26,976-142,541) | 28,370(15,869-64,163)
+TAf (kya)a | 119.6 | 117.8
+TB (kya)a | 92.2 | 89.8
+TC (kya) | 43.9 (25.9-69.3) | 40.5 (30.9-56.2)
+T2-3 (kya) | 23.9 (18.2-35.6) | 40.3 (31.0-44.6)
+Maximum likelihood | -1,278.9 | -1,278.7
+FOOT: aNAf , NB, TAf, and TB were fixed in the model based on the best parameters from the three-population model. Confidence intervals are shown in parentheses.

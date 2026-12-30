@@ -1,0 +1,16 @@
+## Table 1 South Asian groups with estimated census sizes over 1 million and IBD scores significantly greater than those of Ashkenazi Jews and FinnsFourteen South Asian groups with IBD scores significantly higher than that of Finns, census sizes over 1 million, and sample sizes of at least 3 that are of particularly high interest for founder event disease gene mapping studies. For reference, Finns and Ashkenazi Jews (on the Human Origins array) would have IBD scores of 1.0 and 0.9, IBD ranks of 121 and 135, and FST ranks of 109 and 129, respectively (the group-specific drift is difficult to compare for groups with significantly different histories, so they were not calculated for Finns or Ashkenazi Jews).
+Group | Sample Size | IBD Score | IBD Rank | FST Rank | Drift Rank | Census Size | Location
+Gujjar | 5 | 11.6 | 19 | 33 | 46 | 10,78,719 | Jammu and Kashmir
+Baniyas | 7 | 9.6 | 24 | 22 | 18 | 42,00,000 | Uttar Pradesh
+Pattapu_Kapu | 4 | 9.5 | 25 | 24 | 21 | 1,36,97,000 | Andhra Pradesh
+Vadde | 3 | 9.2 | 26 | 30 | 26 | 36,95,000 | Andhra Pradesh
+Yadav | 12 | 4.4 | 48 | 87 | 67 | 11,24,864 | Puducherry
+Kshatriya_Aqnikula | 4 | 2.4 | 75 | 109 | NA | 1,28,09,000 | Andhra Pradesh
+Naga | 4 | 2.3 | 76 | NA | NA | 18,34,483 | Nagaland
+Kumhar | 27 | 2.3 | 77 | 35 | 197 | 31,44,000 | Uttar Pradesh
+Reddy | 7 | 2 | 84 | 129 | 106 | 2,25,00,000 | Telangana
+Brahmin_Nepal | 4 | 1.9 | 86 | 63 | 141 | 42,06,235 | Nepal
+Kallar | 27 | 1.7 | 94 | 87 | 73 | 24,26,929 | Tamil Nadu
+Brahmin_Manipuri | 17 | 1.6 | 99 | NA | NA | 15,44,296 | Manipur
+Arunthathiyar | 18 | 1.3 | 108 | 109 | 81 | 11,92,578 | Tamil Nadu
+Vysya | 39 | 1.2 | 110 | 46 | 35 | 32,00,000 | Telangana
