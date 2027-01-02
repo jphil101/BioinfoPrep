@@ -1,5 +1,6 @@
 """Data for the web tool.  make_tool.py <audio root> <hermitdave content/2018> [lang ...]   writes ../tool/data and ../tool/audio"""
 import json,re,sys,collections
+import dedupe_sents
 from pathlib import Path
 H=Path(__file__).resolve().parent;D=H.parent/'data';T=H.parent/'tool'
 AU=Path(sys.argv[1]);FQ=Path(sys.argv[2]);LG=sys.argv[3:] or ['de','ta','te','kn']
@@ -28,7 +29,7 @@ def pack(l,names,size=3_600_000):
 def uniq(a):return list(dict.fromkeys(x for x in a if x))
 CRED={'de':'Word ranking from FrequencyWords (OpenSubtitles 2018, CC BY-SA 4.0). Noun and verb forms from german-nouns (CC BY-SA 4.0) and german-verbs-dict (Apache 2.0). English relatives from CogNet (CC BY-NC-SA 4.0) and IE-CoR (CC BY 4.0). Sentences written with AI help. Computer voices: Piper (Thorsten, Kerstin, Ramona, Karlsson, Eva K).'}
 for l in LG:
-    d=json.load(open(D/f'{l}.json'));W=d['words'];S=d['sents'];d['credit']=d.get('credit') or CRED.get(l,'')
+    d=json.load(open(D/f'{l}.json'));dedupe_sents.dedupe(d);W=d['words'];S=d['sents'];d['credit']=d.get('credit') or CRED.get(l,'')
     if l=='de':
         import de_match
         F={f:min(s,key=lambda i:(de_match.key(W[i]['w'])!=f,i)) for f,s in de_match.IDX.items() if ' ' not in f}

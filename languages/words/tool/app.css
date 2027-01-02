@@ -14,7 +14,7 @@ h1{font-size:20px;font-weight:600;margin:0}h2{font-size:28px;line-height:1.15;fo
 .hero{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding-block:14px 18px}
 #native{font-size:clamp(64px,15vw,150px);line-height:1.25;font-weight:600}#stat{flex:1 1 280px;max-width:460px}#stat b{font-size:34px;line-height:1.1;font-weight:600;display:block}
 .bar{height:12px;border-radius:6px;background:#ffffff3d;overflow:hidden;display:flex;margin:8px 0}.bar i{display:block;height:100%;background:#fff}.bar i+i{background:#ffffff8c}
-#tabs{display:flex;gap:4px;padding-bottom:10px}#tabs a{text-decoration:none;display:flex;align-items:center;white-space:nowrap}#tabs a[aria-current]{background:#ffffff33;font-weight:600}
+#tabs{display:flex;gap:4px;padding-bottom:10px}#tabs a{text-decoration:none;display:flex;align-items:center;white-space:nowrap}#tabs a[aria-current]{background:#ffffff1f;font-weight:600}
 main{padding-block:26px 40px;min-height:60vh}footer{border-top:1px solid var(--line);padding-block:16px 40px;color:var(--mute);font-size:14px}a{color:var(--act)}
 button,select,input,textarea{font:inherit;color:inherit}button.b,select,input[type=search],input[type=text],input[type=number],input[type=date],textarea{min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 14px}
 button.b{cursor:pointer;overflow-wrap:normal}td button.b{padding:8px 10px;white-space:nowrap}button.b:hover{border-color:var(--act)}button.p{background:var(--act);border-color:var(--act);color:var(--bg);font-weight:600}button:disabled{opacity:.45;cursor:default}
